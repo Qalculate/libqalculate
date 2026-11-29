@@ -375,7 +375,7 @@ bool compare_name_with_error(const string &name, const string &str, const size_t
 	return true;
 }
 
-const char *internal_signs[] = {SIGN_PLUSMINUS, "\b", "+/-", "\b", "⊻", "\a", "∠", "\x1c", "⊼", "\x1d", "⊽", "\x1e", "⊕", "\x1f", "⨯", "\x15", "∥", "\x14", "...", "\x12", "∪", "\x0""1", "∩", "\x10""2", "∖", "\x10""3", "⊖", "\x10""4", "∈", "\x10""5", "∉", "\x10""6", "∋", "\x10""7", "∌", "\x10""8", "⊊", "\x10""9", "⊆", "\x10""0", "⊋", "\x10""+", "⊇", "\x10""-"};
+const char *internal_signs[] = {SIGN_PLUSMINUS, "\b", "+/-", "\b", "⊻", "\a", "∠", "\x1c", "⊼", "\x1d", "⊽", "\x1e", "⊕", "\x1f", "⨯", "\x15", "∥", "\x14", "...", "\x12", "∪", "\x10""1", "∩", "\x10""2", "∖", "\x10""3", "⊖", "\x10""4", "∈", "\x10""5", "∉", "\x10""6", "∋", "\x10""7", "∌", "\x10""8", "⊊", "\x10""9", "⊆", "\x10""0", "⊋", "\x10""+", "⊇", "\x10""-"};
 #define INTERNAL_UPOW "\x13"
 #define INTERNAL_UPOW_CH '\x13'
 #define INTERNAL_SIGNS_COUNT 44
