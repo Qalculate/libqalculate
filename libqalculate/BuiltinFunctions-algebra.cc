@@ -51,85 +51,103 @@ int SumFunction::calculate(MathStructure &mstruct, const MathStructure &vargs, c
 		if(!m3.number().imaginaryPartIsNonZero() && m3.number().imaginaryPart().isFraction()) m3.number().clearImaginary();
 	}
 	if(m3.isNumber() && m3.number().isPlusInfinity()) {
-		if(vargs[1].isOne() || vargs[1].isZero()) {
-			UnknownVariable *var = new UnknownVariable("", format_and_print(vargs[3]));
-			Assumptions *ass = new Assumptions();
-			ass->setType(ASSUMPTION_TYPE_INTEGER);
-			ass->setSign(vargs[1].isZero() ? ASSUMPTION_SIGN_NONNEGATIVE : ASSUMPTION_SIGN_POSITIVE);
-			var->setAssumptions(ass);
-			MathStructure mvar(var);
-			var->destroy();
-			mstruct = vargs[0];
-			mstruct.replace(vargs[3], mvar);
-			mstruct.eval(eo);
-			mstruct.replace(mvar, vargs[3]);
-			if(mstruct.isMultiplication() && mstruct.size() >= 2 && mstruct[0].isNumber()) {
-				mstruct[1].transform(this);
-				mstruct[1].addChild(vargs[1]);
-				mstruct[1].addChild(m3);
-				mstruct[1].addChild(vargs[3]);
-				return 1;
-			} else if(mstruct.isAddition()) {
-				for(size_t i = 0; i < mstruct.size(); i++) {
-					mstruct[i].transform(this);
-					mstruct[i].addChild(vargs[1]);
-					mstruct[i].addChild(m3);
-					mstruct[i].addChild(vargs[3]);
-				}
-				return 1;
-			}
-			if(vargs[1].isZero()) {
-				mstruct = vargs[0];
-				mstruct.eval(eo);
-				if(mstruct.isPower()) {
-					if(mstruct[1] == vargs[3] && mstruct[0].representsFraction()) {
-						mstruct.setToChild(1, true);
-						mstruct.negate();
-						mstruct += m_one;
-						mstruct.inverse();
-						return 1;
+		UnknownVariable *var = new UnknownVariable("", format_and_print(vargs[3]));
+		Assumptions *ass = new Assumptions();
+		ass->setType(ASSUMPTION_TYPE_INTEGER);
+		if(vargs[1].isZero()) ass->setSign(ASSUMPTION_SIGN_NONNEGATIVE);
+		else if(vargs[1].number().isPositive()) ass->setSign(ASSUMPTION_SIGN_POSITIVE);
+		var->setAssumptions(ass);
+		MathStructure mvar(var);
+		var->destroy();
+		mstruct = vargs[0];
+		mstruct.replace(vargs[3], mvar);
+		mstruct.eval(eo);
+		mstruct.replace(mvar, vargs[3]);
+		MathStructure m(mstruct);
+		MathStructure mbase;
+		bool b = false;
+		if(mstruct.isPower()) {
+			if(mstruct[1] == vargs[3] && mstruct[0].representsFraction() && !mstruct[0].contains(vargs[3])) {
+				mstruct.setToChild(1, true);
+				mstruct.negate();
+				mstruct += m_one;
+				mstruct.inverse();
+				b = true;
+			} else if(mstruct[0] == vargs[3] && vargs[1].number().isPositive() && mstruct[1].compare(m_minus_one) == COMPARISON_RESULT_GREATER && !mstruct[1].contains(vargs[3])) {
+				mstruct.setToChild(2, true);
+				mstruct.negate();
+				mstruct.transformById(FUNCTION_ID_ZETA);
+				b = true;
+				mbase = m_one;
+			} else if(mstruct[1].isMinusOne()) {
+				if(vargs[1].number().isPositive() && mstruct[0].isAddition() && mstruct[0].size() == 2 && mstruct[0][0].isPower() && mstruct[0][0][0] == vargs[3] && mstruct[0][0][1].isNumber() && mstruct[0][0][1].number().isTwo()) {
+					if(mstruct[0][1] == vargs[3]) {
+						mstruct.set(m_one, true);
+						b = true;
+						mbase = m_one;
+					} else if(mstruct[0][1].isMultiplication() && mstruct[0][1].size() == 2 && mstruct[0][1][1] == vargs[3] && mstruct[0][1][0].isInteger() && mstruct[0][1][0].number().isPositive()) {
+						MathStructure m_k(mstruct[0][1][0]);
+						UnknownVariable *var_k = new UnknownVariable("", "k");
+						MathStructure mvar(var_k);
+						var_k->destroy();
+						MathStructure mharm(this, &mvar, &m_one, &m_k, &mvar, NULL);
+						mharm[0].inverse();
+						mstruct.set(mharm, true);
+						mstruct.divide(m_k);
+						b = true;
+						mbase = m_one;
 					}
-				} else if(mstruct.isMultiplication()) {
-					for(size_t i = 0; i < mstruct.size(); i++) {
-						if(mstruct[i].isPower() && mstruct[i][1] == vargs[3] && mstruct[i][0].representsFraction()) {
-							MathStructure m_r(mstruct[i][0]);
-							mstruct.delChild(i + 1, true);
-							if(mstruct.contains(vargs[3])) return 0;
-							m_r.negate();
-							m_r += m_one;
-							mstruct /= m_r;
-							return 1;
-						}
-					}
-				}
-			} else if(vargs[1].isOne()) {
-				if(mstruct.isPower()) {
-					if(mstruct[0] == vargs[3] && mstruct[1].representsEven() && mstruct[1].representsNegative()) {
-						mstruct.setToChild(2, true);
-						mstruct.negate();
-						mstruct.transformById(FUNCTION_ID_ZETA);
-						return 1;
-					} else if(mstruct[1].isMinusOne() && mstruct[0].isAddition() && mstruct[0].size() == 2 && mstruct[0][0].isPower() && mstruct[0][0][0] == vargs[3] && mstruct[0][0][1].isNumber() && mstruct[0][0][1].number().isTwo()) {
-						if(mstruct[0][1] == vargs[3]) {
-							mstruct.set(m_one, true);
-							return 1;
-						} else if(mstruct[0][1].isMultiplication() && mstruct[0][1].size() == 2 && mstruct[0][1][1] == vargs[3] && mstruct[0][1][0].isInteger() && mstruct[0][1][0].number().isPositive()) {
-							MathStructure m_k(mstruct[0][1][0]);
-							UnknownVariable *var_k = new UnknownVariable("", "k");
-							MathStructure mvar(var_k);
-							var_k->destroy();
-							MathStructure mharm(this, &mvar, &m_one, &m_k, &mvar, NULL);
-							mharm[0].inverse();
-							mstruct.set(mharm, true);
-							mstruct.divide(m_k);
-							return 1;
-						}
-					}
+				} else if(!vargs[1].number().isNegative() && mstruct[0].isFunction() && mstruct[0].function()->id() == FUNCTION_ID_FACTORIAL && mstruct[0].size() == 1 && mstruct[0][0] == vargs[3]) {
+					mstruct.set(CALCULATOR->getVariableById(VARIABLE_ID_E), true);
+					b = true;
 				}
 			}
-			return -1;
+		} else if(mstruct.isMultiplication()) {
+			if(vargs[1].number().isPositive() && mstruct.size() == 2 && mstruct[0].isPower() && mstruct[0][1] == vargs[3] && mstruct[0][0].representsFraction() && mstruct[1].isPower() && mstruct[1][0] == vargs[3] && !mstruct[1][1].contains(vargs[3]) && !mstruct[0][0].contains(vargs[3])) {
+				MathStructure m1(mstruct[1][1]);
+				m1.negate();
+				MathStructure m2(mstruct[0][0]);
+				mstruct.set(CALCULATOR->getFunctionById(FUNCTION_ID_POLYLOG), &m1, &m2, NULL);
+				b = true;
+				mbase = m_one;
+			} else if(!vargs[1].number().isNegative() && mstruct.size() == 2 && mstruct[0].isPower() && mstruct[0][1] == vargs[3] && mstruct[1].isPower() && mstruct[1][1].isMinusOne() && mstruct[1][0].isFunction() && mstruct[1][0].function()->id() == FUNCTION_ID_FACTORIAL && mstruct[1][0].size() == 1 && mstruct[1][0][0] == vargs[3] && !mstruct[0][0].contains(vargs[3])) {
+				mstruct.setToChild(1, true);
+				mstruct.swapChildren(1, 2);
+				mstruct[0].set(CALCULATOR->getVariableById(VARIABLE_ID_E));
+				b = true;
+			}
 		}
-		return 0;
+		if(b) {
+			if(!vargs[1].equals(mbase)) {
+				MathStructure *msum = NULL;
+				if(vargs[1].number() > mbase.number()) {
+					msum = new MathStructure(this, &m, &mbase, &vargs[1], &vargs[3], NULL);
+					(*msum)[2].add(m_minus_one);
+					msum->negate();
+				} else {
+					msum = new MathStructure(this, &m, &vargs[1], &mbase, &vargs[3], NULL);
+					(*msum)[2].add(m_minus_one);
+				}
+				mstruct.add_nocopy(msum);
+			}
+			return 1;
+		}
+		if(mstruct.isMultiplication() && mstruct.size() >= 2 && mstruct[0].isNumber()) {
+			mstruct[1].transform(this);
+			mstruct[1].addChild(vargs[1]);
+			mstruct[1].addChild(m3);
+			mstruct[1].addChild(vargs[3]);
+			return 1;
+		} else if(mstruct.isAddition()) {
+			for(size_t i = 0; i < mstruct.size(); i++) {
+				mstruct[i].transform(this);
+				mstruct[i].addChild(vargs[1]);
+				mstruct[i].addChild(m3);
+				mstruct[i].addChild(vargs[3]);
+			}
+			return 1;
+		}
+		return -1;
 	}
 	if(m3.isNumber() && m3.number().isReal() && !m3.number().isInteger() && m3.number().isInterval() && m3.number().precision(true) > PRECISION + 10) {
 		Number nr;
