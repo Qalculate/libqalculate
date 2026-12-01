@@ -7905,7 +7905,7 @@ void setResult(Prefix *prefix, bool update_parse, bool goto_input, size_t stack_
 							strout += str2;
 							END_BOLD(strout);
 							if(i_reduced < 2) {
-								if(cols > 0 && unicode_width(strout) > cols) {
+								if(cols > 0 && unicode_width(strout) > (size_t) cols) {
 									strout = ename->formattedName(TYPE_FUNCTION, true, false, printops.use_unicode_signs);
 									strout += "(";
 									if(i2 != 1) {

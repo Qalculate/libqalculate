@@ -103,13 +103,34 @@ int SumFunction::calculate(MathStructure &mstruct, const MathStructure &vargs, c
 				}
 			}
 		} else if(mstruct.isMultiplication()) {
-			if(vargs[1].number().isPositive() && mstruct.size() == 2 && mstruct[0].isPower() && mstruct[0][1] == vargs[3] && mstruct[0][0].representsFraction() && mstruct[1].isPower() && mstruct[1][0] == vargs[3] && !mstruct[1][1].contains(vargs[3]) && !mstruct[0][0].contains(vargs[3])) {
-				MathStructure m1(mstruct[1][1]);
-				m1.negate();
-				MathStructure m2(mstruct[0][0]);
-				mstruct.set(CALCULATOR->getFunctionById(FUNCTION_ID_POLYLOG), &m1, &m2, NULL);
-				b = true;
-				mbase = m_one;
+			if(vargs[1].number().isPositive() && mstruct.size() == 2 && mstruct[0].isPower() && mstruct[0][1] == vargs[3] && (mstruct[0][0].representsFraction() || mstruct[0][0].isMinusOne()) && mstruct[1].isPower() && !mstruct[1][1].contains(vargs[3]) && !mstruct[0][0].contains(vargs[3])) {
+				if(mstruct[1][0] == vargs[3]) {
+					MathStructure m2(mstruct[0][0]);
+					if(mstruct[1][1].isMinusOne()) {
+						m2.negate();
+						m2 += m_one;
+						mstruct.set(CALCULATOR->getFunctionById(FUNCTION_ID_LOG), &m2, NULL);
+						mstruct.negate();
+					} else {
+						MathStructure m1(mstruct[1][1]);
+						m1.negate();
+						mstruct.set(CALCULATOR->getFunctionById(FUNCTION_ID_POLYLOG), &m1, &m2, NULL);
+					}
+					b = true;
+					mbase = m_one;
+				} else if(mstruct[1][0].isAddition() && mstruct[1][0].size() == 2 && mstruct[1][0][0].isMultiplication() && mstruct[1][0][0].size() == 2 && mstruct[1][0][0][1] == vargs[3] && mstruct[1][0][0][0].isNumber() && mstruct[1][0][0][0].number().isTwo() && mstruct[1][0][1].isMinusOne()) {
+					if(mstruct[0][0].isMinusOne()) {
+						mstruct.set(CALCULATOR->getVariableById(VARIABLE_ID_PI), true);
+						mstruct.multiply(Number(-1, 4, 0));
+					} else {
+						MathStructure msqrt(mstruct[0][0]);
+						msqrt.raise(nr_half);
+						mstruct.set(CALCULATOR->getFunctionById(FUNCTION_ID_ATANH), &msqrt, NULL);
+						mstruct.multiply(msqrt);
+					}
+					mbase = m_one;
+					b = true;
+				}
 			} else if(!vargs[1].number().isNegative() && mstruct.size() == 2 && mstruct[0].isPower() && mstruct[0][1] == vargs[3] && mstruct[1].isPower() && mstruct[1][1].isMinusOne() && mstruct[1][0].isFunction() && mstruct[1][0].function()->id() == FUNCTION_ID_FACTORIAL && mstruct[1][0].size() == 1 && mstruct[1][0][0] == vargs[3] && !mstruct[0][0].contains(vargs[3])) {
 				mstruct.setToChild(1, true);
 				mstruct.swapChildren(1, 2);
@@ -132,12 +153,34 @@ int SumFunction::calculate(MathStructure &mstruct, const MathStructure &vargs, c
 			}
 			return 1;
 		}
-		if(mstruct.isMultiplication() && mstruct.size() >= 2 && mstruct[0].isNumber()) {
-			mstruct[1].transform(this);
-			mstruct[1].addChild(vargs[1]);
-			mstruct[1].addChild(m3);
-			mstruct[1].addChild(vargs[3]);
-			return 1;
+		if(mstruct.isMultiplication() && mstruct.size() >= 2) {
+			if(mstruct.size() == 2 && !mstruct[0].contains(vargs[3])) {
+				mstruct[1].transform(this);
+				mstruct[1].addChild(vargs[1]);
+				mstruct[1].addChild(m3);
+				mstruct[1].addChild(vargs[3]);
+				return 1;
+			} else {
+				MathStructure *mmul = NULL;
+				for(size_t i = 0; i < mstruct.size(); i++) {
+					if(!mstruct[i].contains(vargs[3])) {
+						mstruct[i].ref();
+						if(!mmul) mmul = &mstruct[i];
+						else mmul->multiply_nocopy(&mstruct[i], true);
+						mstruct.delChild(i + 1);
+					}
+				}
+				if(mmul) {
+					if(mstruct.size() == 0) mstruct.set(1, 1, 0, true);
+					else if(mstruct.size() == 1) mstruct.setToChild(1, true);
+					mstruct.transform(this);
+					mstruct.addChild(vargs[1]);
+					mstruct.addChild(m3);
+					mstruct.addChild(vargs[3]);
+					mstruct.multiply_nocopy(mmul);
+					return 1;
+				}
+			}
 		} else if(mstruct.isAddition()) {
 			for(size_t i = 0; i < mstruct.size(); i++) {
 				mstruct[i].transform(this);

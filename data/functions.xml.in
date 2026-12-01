@@ -3970,7 +3970,7 @@ The ":=" operator (e.g. var1:=10) is a shortcut for this function.</description>
       <title>Summation</title>
       <names>au:Σ,au:∑,r:sum</names>
       <description>Corresponds to the summation symbol. Adds terms for each x ranging from the lower to the upper limit.</description>
-      <example>$name(x^2, 1, 5) = 1^2 + 2^2 + 3^2 + 4^2 + 5^2 = 55</example>
+      <example>$name(x^2, 1, 5) = 1^2 + 2^2 + 3^2 + 4^2 + 5^2 = 55; $name(1/n^2, 1, infinity) = pi^2 / 6</example>
       <argument index="1">
         <title>Term expression</title>
       </argument>

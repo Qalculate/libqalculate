@@ -105,6 +105,9 @@ using std::queue;
 
 #define VERSION_BEFORE(i1, i2, i3) (version_numbers[0] < i1 || (version_numbers[0] == i1 && (version_numbers[1] < i2 || (version_numbers[1] == i2 && version_numbers[2] < i3))))
 
+void Calculator::setLoadingOfLocalizedNamesDisabled(bool disable_localized_names) {priv->disable_localized_names = disable_localized_names;}
+bool Calculator::loadingOfLocalizedNamesDisabled() const {return priv->disable_localized_names;}
+
 #ifdef COMPILED_DEFINITIONS
 
 bool Calculator::loadGlobalDefinitions() {
@@ -271,7 +274,7 @@ bool Calculator::loadLocalDefinitions() {
 #define X_SET_BEST_NAMES(validation, x) \
 	size_t names_i = 0, i2 = 0; \
 	string *str_names = NULL; \
-	if(best_names == "-") {best_names = ""; nextbest_names = "";} \
+	if(best_names == "-" || ((priv->disable_localized_names || locale.empty()) && !default_names.empty())) {best_names = ""; nextbest_names = "";} \
 	if(!best_names.empty()) {str_names = &best_names;} \
 	else if(!nextbest_names.empty()) {str_names = &nextbest_names;} \
 	else if(!require_translation || best_title || next_best_title) {str_names = &default_names;} \
@@ -554,14 +557,14 @@ bool Calculator::loadLocalDefinitions() {
 								}\
 							}\
 						} else if(best_names.empty()) {\
-							if(locale == (char*) lang) {\
+							if(!priv->disable_localized_names && locale == (char*) lang) {\
 								if(value) {\
 									best_names = (char*) value;\
 									remove_blank_ends(best_names);\
 								} else {\
 									best_names = " ";\
 								}\
-							} else if(nextbest_names.empty() && fulfilled_translation == 0 && !altlocale.empty() && altlocale == (char*) lang) {\
+							} else if(!priv->disable_localized_names && nextbest_names.empty() && fulfilled_translation == 0 && !altlocale.empty() && altlocale == (char*) lang) {\
 								if(value) {\
 									nextbest_names = (char*) value;\
 									remove_blank_ends(nextbest_names);\

@@ -1163,6 +1163,8 @@ class Calculator {
 	void saveUnits(void *xmldoc, bool save_global = false, bool save_only_temp = false);
 	void saveFunctions(void *xmldoc, bool save_global = false, bool save_only_temp = false);
 	std::vector<std::string> getDefinitionsLocales() const;
+	void setLoadingOfLocalizedNamesDisabled(bool disable_localized_names = true);
+	bool loadingOfLocalizedNamesDisabled() const;
 	//@}
 
 	/** @name Functions for CSV file import/export. */

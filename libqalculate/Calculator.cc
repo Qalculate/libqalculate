@@ -221,6 +221,7 @@ Calculator::Calculator() {
 	setlocale(LC_ALL, "");
 
 	priv = new Calculator_p;
+	priv->disable_localized_names = false;
 	priv->custom_input_base_i = 0;
 	priv->ids_i = 0;
 	priv->local_currency = NULL;
@@ -473,6 +474,7 @@ Calculator::Calculator(bool ignore_locale) {
 	}
 
 	priv = new Calculator_p;
+	priv->disable_localized_names = false;
 	priv->custom_input_base_i = 0;
 	priv->ids_i = 0;
 	priv->local_currency = NULL;

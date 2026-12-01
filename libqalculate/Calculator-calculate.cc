@@ -894,6 +894,14 @@ bool test_fr_unknowns(const MathStructure &m) {
 	}
 	return m.containsUnknowns();
 }
+bool fr_contains_known_variable(const MathStructure &m) {
+	if(m.isFunction()) return false;
+	if(m.isVariable() && m.variable()->isKnown()) return true;
+	for(size_t i = 0; i < m.size(); i++) {
+		if(fr_contains_known_variable(m[i])) return true;
+	}
+	return false;
+}
 bool test_power_func(const MathStructure &m) {
 	if(m.isFunction() || (m.isPower() && !m[0].containsType(STRUCT_UNIT, false, false, false) && !m[1].isInteger())) return true;
 	for(size_t i = 0; i < m.size(); i++) {
@@ -1040,7 +1048,7 @@ void print_dual(const MathStructure &mresult, const string &original_expression,
 	if((auto_frac == AUTOMATIC_FRACTION_AUTO || auto_frac == AUTOMATIC_FRACTION_SINGLE) && po.base == 10 && po.base == evalops.parse_options.base && !m.isApproximate() && b_parsed && mparse.isNumber() && !mparse.isInteger() && !converted && !shown_with_scientific_notation(mparse.number(), po)) {
 		po.number_fraction_format = FRACTION_COMBINED;
 	// with auto fractions show expressions with unknown variables/symbols only using simple fractions (if not parsed value contains decimals)
-	} else if((auto_frac == AUTOMATIC_FRACTION_AUTO || auto_frac == AUTOMATIC_FRACTION_SINGLE) && !m.isApproximate() && (test_fr_unknowns(m) || (m.containsType(STRUCT_ADDITION) && test_power_func(m))) && test_frac(m, false, -1) && (!b_parsed || !contains_decimal(mparse, &original_expression))) {
+	} else if((auto_frac == AUTOMATIC_FRACTION_AUTO || auto_frac == AUTOMATIC_FRACTION_SINGLE) && !m.isApproximate() && (test_fr_unknowns(m) || (m.containsType(STRUCT_ADDITION) && test_power_func(m)) || (fr_contains_known_variable(m) && !m.containsType(STRUCT_UNIT, false, false))) && test_frac(m, false, -1) && (!b_parsed || !contains_decimal(mparse, &original_expression))) {
 		po.number_fraction_format = FRACTION_FRACTIONAL;
 		po.restrict_fraction_length = true;
 	// with auto fractions and exact approximation (or inequality) do not show approximate decimal fractions
@@ -1541,7 +1549,7 @@ bool contains_plot_or_save_lib(const string &str) {
 }
 
 bool contains_no_recalculate_exact_object(const MathStructure &m, int dual_approx) {
-	if(m.isFunction() && (m.function()->id() == FUNCTION_ID_SAVE || m.function()->id() == FUNCTION_ID_PLOT || m.function()->id() == FUNCTION_ID_RAND || m.function()->id() == FUNCTION_ID_RANDN || m.function()->id() == FUNCTION_ID_RAND_POISSON || m.function()->id() == FUNCTION_ID_EXPORT || m.function()->id() == FUNCTION_ID_COMMAND || m.function()->id() == FUNCTION_ID_TIME || (m.function()->subtype() == SUBTYPE_USER_FUNCTION && contains_plot_or_save_lib(((UserFunction*) m.function())->formula())) || (dual_approx < 0 && (m.function()->id() == FUNCTION_ID_GENERATE_VECTOR || m.function()->id() == FUNCTION_ID_SUM || m.function()->id() == FUNCTION_ID_PRODUCT || m.function()->id() == FUNCTION_ID_FOR || m.function()->id() == FUNCTION_ID_FOREACH || m.function()->id() == FUNCTION_ID_NEWTON_RAPHSON || m.function()->id() == FUNCTION_ID_SECANT_METHOD || m.function()->id() == FUNCTION_ID_IS_NUMBER || m.function()->id() == FUNCTION_ID_IS_REAL)))) return true;
+	if(m.isFunction() && (m.function()->id() == FUNCTION_ID_SAVE || m.function()->id() == FUNCTION_ID_PLOT || m.function()->id() == FUNCTION_ID_RAND || m.function()->id() == FUNCTION_ID_RANDN || m.function()->id() == FUNCTION_ID_RAND_POISSON || m.function()->id() == FUNCTION_ID_EXPORT || m.function()->id() == FUNCTION_ID_COMMAND || m.function()->id() == FUNCTION_ID_TIME || (m.function()->subtype() == SUBTYPE_USER_FUNCTION && contains_plot_or_save_lib(((UserFunction*) m.function())->formula())) || (dual_approx < 0 && (m.function()->id() == FUNCTION_ID_GENERATE_VECTOR || (m.function()->id() == FUNCTION_ID_SUM && (m.size() < 4 || !m[2].isVariable() || m[2].variable() != CALCULATOR->getVariableById(VARIABLE_ID_PLUS_INFINITY))) || m.function()->id() == FUNCTION_ID_PRODUCT || m.function()->id() == FUNCTION_ID_FOR || m.function()->id() == FUNCTION_ID_FOREACH || m.function()->id() == FUNCTION_ID_NEWTON_RAPHSON || m.function()->id() == FUNCTION_ID_SECANT_METHOD || m.function()->id() == FUNCTION_ID_IS_NUMBER || m.function()->id() == FUNCTION_ID_IS_REAL)))) return true;
 	if(m.isVariable() && (m.variable()->id() == VARIABLE_ID_UPTIME || m.variable()->id() == VARIABLE_ID_NOW)) return true;
 	for(size_t i = 0; i < m.size(); i++) {
 		if(contains_no_recalculate_exact_object(m[i], dual_approx)) return true;

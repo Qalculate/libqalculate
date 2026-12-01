@@ -88,6 +88,7 @@ class Calculator_p {
 		long int fixed_denominator;
 		std::vector<std::string> definitions_locales;
 		bool definitions_locale_set;
+		bool disable_localized_names;
 };
 
 class CalculateThread : public Thread {

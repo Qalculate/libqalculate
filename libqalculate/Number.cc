@@ -11324,6 +11324,7 @@ string Number::print(const PrintOptions &po, const InternalPrintStruct &ips) con
 						po2.use_max_decimals = true;
 					}
 				}
+				if(nr3.isInteger()) po2.use_min_decimals = false;
 				str3 = nr3.print(po2);
 				if(str3.length() >= 2 && str3.substr(0, 2) == "60") {
 					// if 3rd section is rounded to 60, set to zero and increment 2nd section
@@ -11375,6 +11376,7 @@ string Number::print(const PrintOptions &po, const InternalPrintStruct &ips) con
 					po2.use_max_decimals = true;
 				}
 			}
+			po2.use_min_decimals = po.use_min_decimals && !nr2.isInteger();
 			string str2 = nr2.print(po2);
 			if(po2.exp_display == EXP_POWER_OF_10 && str2.find("^") != string::npos) {
 				str2.insert(0, "(");
