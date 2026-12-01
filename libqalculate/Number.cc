@@ -11344,6 +11344,7 @@ string Number::print(const PrintOptions &po, const InternalPrintStruct &ips) con
 		InternalPrintStruct ips2;
 		string exp;
 		ips2.exp = &exp;
+		po2.use_min_decimals = false;
 		string str = nr1.print(po2, ips2);
 		if(!exp.empty()) {
 			po2 = po;
