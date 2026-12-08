@@ -1545,7 +1545,7 @@ bool Argument::test(MathStructure &value, int index, MathFunction *f, const Eval
 			value.eval(eo);
 			evaled = true;
 		}
-		b = value.isRationalPolynomial();
+		b = value.isZero() || value.isRationalPolynomial();
 	}
 	if(!b && b_matrix) {
 		if(!evaled && !value.isMatrix()) {

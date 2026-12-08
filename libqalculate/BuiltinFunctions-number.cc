@@ -347,8 +347,10 @@ int GcdFunction::calculate(MathStructure &mstruct, const MathStructure &vargs, c
 		}
 		mstruct.numberUpdated();
 	} else {
+		if(mstruct.isZero()) return 0;
 		MathStructure m1;
 		for(size_t i = 1; i < vargs.size(); i++) {
+			if(vargs[i].isZero()) return 0;
 			m1 = mstruct;
 			if(!MathStructure::gcd(m1, vargs[i], mstruct, eo)) return 0;
 		}
@@ -375,8 +377,10 @@ int LcmFunction::calculate(MathStructure &mstruct, const MathStructure &vargs, c
 		}
 		mstruct.numberUpdated();
 	} else {
+		if(mstruct.isZero()) return 0;
 		MathStructure m1;
 		for(size_t i = 1; i < vargs.size(); i++) {
+			if(vargs[i].isZero()) return 0;
 			m1 = mstruct;
 			if(!MathStructure::lcm(m1, vargs[i], mstruct, eo)) return 0;
 		}
