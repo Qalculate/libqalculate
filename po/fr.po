@@ -207,6 +207,9 @@ msgid ""
 "equation is represented as a vector. Access separate solutions using ans(n) "
 "(e.g. ans(1) for the first solution)."
 msgstr ""
+"Contient le résultat du dernier calcul. Les résultats multiples d'une "
+"équation sont représentés par un vecteur. Accédez à chaque solution avec "
+"ans(n) (par exemple ans(1) pour la première solution)."
 
 #: src/defs2doc.cc:628 src/qalc.cc:4802
 msgid "answer"
@@ -688,17 +691,16 @@ msgid "calculate as you type"
 msgstr "calculer pendant que vous tapez"
 
 #: src/qalc.cc:1638 src/qalc.cc:6646
-#, fuzzy
 msgid "completion"
-msgstr "complexe"
+msgstr "complétion"
 
 #: src/qalc.cc:1641 src/qalc.cc:2833 src/qalc.cc:6650
 msgid "select"
-msgstr ""
+msgstr "sélection"
 
 #: src/qalc.cc:1642 src/qalc.cc:2833 src/qalc.cc:6649
 msgid "select multiple"
-msgstr ""
+msgstr "sélection multiple"
 
 #. qalc command
 #: src/qalc.cc:1643 src/qalc.cc:2833 src/qalc.cc:6652 src/qalc.cc:6701
@@ -707,9 +709,8 @@ msgid "list"
 msgstr "list"
 
 #: src/qalc.cc:1644 src/qalc.cc:2833 src/qalc.cc:6651
-#, fuzzy
 msgid "list multiple"
-msgstr "multiplication courte"
+msgstr "liste multiple"
 
 #: src/qalc.cc:1656 src/qalc.cc:6595
 msgid "simplified percentage"
@@ -776,7 +777,7 @@ msgstr "regroupement de chiffres"
 #. digit grouping mode
 #: src/qalc.cc:1727 src/qalc.cc:2633 src/qalc.cc:6416
 msgid "underscore"
-msgstr ""
+msgstr "tiret bas"
 
 #: src/qalc.cc:1731 src/qalc.cc:1769 src/qalc.cc:2622 src/qalc.cc:2633
 #: src/qalc.cc:2722 src/qalc.cc:6407 src/qalc.cc:6415 src/qalc.cc:6551
@@ -852,12 +853,11 @@ msgstr "décimales périodiques"
 
 #: src/qalc.cc:1825 src/qalc.cc:2681 src/qalc.cc:6502
 msgid "ellipsis"
-msgstr ""
+msgstr "points de suspension"
 
 #: src/qalc.cc:1826 src/qalc.cc:2681 src/qalc.cc:6503
-#, fuzzy
 msgid "overline"
-msgstr "lignes"
+msgstr "barre"
 
 #: src/qalc.cc:1836 src/qalc.cc:6272
 msgid "angle unit"
@@ -1078,25 +1078,24 @@ msgstr "ignore locale"
 
 #: src/qalc.cc:2056 src/qalc.cc:6657
 msgid "language"
-msgstr ""
+msgstr "langue"
 
 #: src/qalc.cc:2060
 msgid "Please restart the program for the change to take effect."
 msgstr ""
+"Veuillez redémarrer le programme pour que la modification prenne effet."
 
 #: src/qalc.cc:2062 src/qalc.cc:6615
-#, fuzzy
 msgid "default currency"
-msgstr "défaut: "
+msgstr "devise par défaut"
 
 #: src/qalc.cc:2076 src/qalc.cc:6662
 msgid "prompt"
-msgstr ""
+msgstr "invite"
 
 #: src/qalc.cc:2092 src/qalc.cc:6664
-#, fuzzy
 msgid "save config"
-msgstr "save mode"
+msgstr "save config"
 
 #. qalc command
 #: src/qalc.cc:2101 src/qalc.cc:5135 src/qalc.cc:6666 src/qalc.cc:6714
@@ -1110,10 +1109,8 @@ msgid "clear history"
 msgstr "effacer l'historique"
 
 #: src/qalc.cc:2121 src/qalc.cc:6659
-#, fuzzy
-#| msgid "history"
 msgid "max history"
-msgstr "historique"
+msgstr "historique max"
 
 #. qalc command
 #: src/qalc.cc:2130 src/qalc.cc:5138 src/qalc.cc:6665 src/qalc.cc:6713
@@ -1205,6 +1202,8 @@ msgid ""
 "Deactivating interval arithmetic might result in inaccurate output. Do you "
 "want to deactivate it anyway?"
 msgstr ""
+"La désactivation de l'arithmétique d'intervalles peut produire des résultats "
+"inexacts. Voulez-vous quand même la désactiver ?"
 
 #: src/qalc.cc:2228 src/qalc.cc:6317
 msgid "variable units"
@@ -1709,7 +1708,7 @@ msgstr "Autre"
 
 #: src/qalc.cc:2827
 msgid "Activates continuous calculation of the currently edited expression."
-msgstr ""
+msgstr "Active le calcul continu de l'expression en cours de saisie."
 
 #: src/qalc.cc:2830
 msgid "Do not save expression history on exit."
@@ -1723,6 +1722,12 @@ msgid ""
 "\"select multiple\" and \"list multiple\" completes the word directly if "
 "there is only one match."
 msgstr ""
+"Détermine l'action de complétion lors de l'appui sur la touche Tab. "
+"\"select\" affiche une liste numérotée des correspondances et attend qu'un "
+"élément soit choisi en saisissant son numéro, tandis que \"list\" revient "
+"directement à l'expression sans attendre de saisie. \"select multiple\" et "
+"\"list multiple\" complètent directement le mot s'il n'y a qu'une seule "
+"correspondance."
 
 #: src/qalc.cc:2835
 msgid "Ignore system language and use English (requires restart)."
@@ -1730,10 +1735,8 @@ msgstr ""
 "Ignore la langue du système et utilise l'anglais (nécessite un redémarrage)."
 
 #: src/qalc.cc:2848
-#, fuzzy
-#| msgid "Lists the expression history."
 msgid "Maximum number of expressions kept in history."
-msgstr "Répertorie l’historique des expressions."
+msgstr "Nombre maximal d'expressions conservées dans l'historique."
 
 #: src/qalc.cc:2864
 msgid "Activates the Reverse Polish Notation stack."
@@ -1741,7 +1744,7 @@ msgstr "Active la pile de la Notation polonaise inversée."
 
 #: src/qalc.cc:2865
 msgid "If disabled qalc.cfg is never automatically updated."
-msgstr ""
+msgstr "Si désactivé, qalc.cfg n'est jamais mis à jour automatiquement."
 
 #: src/qalc.cc:2866
 msgid "Save functions, units, and variables on exit."
@@ -1945,11 +1948,13 @@ msgid ""
 "%s now includes an option (controlled using \"%s\") to continuously display "
 "the result of the current expression as you type."
 msgstr ""
+"%s inclut désormais une option (contrôlée avec \"%s\") qui affiche en "
+"continu le résultat de l'expression en cours pendant la saisie."
 
 #: src/qalc.cc:4307
 #, c-format
 msgid "Do you wish to activate this option (default: %s)?"
-msgstr ""
+msgstr "Voulez-vous activer cette option (par défaut : %s) ?"
 
 #: src/qalc.cc:4502
 msgid "usage: qalc [options] [expression]"
@@ -2001,7 +2006,7 @@ msgstr "démarrer en mode interactif"
 
 #: src/qalc.cc:4523
 msgid "output in LaTeX format"
-msgstr ""
+msgstr "produire la sortie au format LaTeX"
 
 #: src/qalc.cc:4524 src/qalc.cc:4526 src/qalc.cc:4528 src/qalc.cc:4530
 #: src/qalc.cc:4532
@@ -2214,6 +2219,7 @@ msgstr ""
 #: src/qalc.cc:5365 libqalculate/BuiltinFunctions-util.cc:1054
 msgid "Conversion (using \"to\") is not supported in functions."
 msgstr ""
+"La conversion (avec \"to\") n'est pas prise en charge dans les fonctions."
 
 #. qalc command
 #: src/qalc.cc:5382 src/qalc.cc:6693 src/qalc.cc:6860 src/qalc.cc:7100
@@ -2320,7 +2326,7 @@ msgstr "to"
 
 #: src/qalc.cc:5692
 msgid "Command does not allow multiple conversions at the same time."
-msgstr ""
+msgstr "La commande ne permet pas plusieurs conversions à la fois."
 
 #. opposite to scientific form
 #: src/qalc.cc:5849 src/qalc.cc:9036 libqalculate/Calculator-calculate.cc:2005
@@ -2370,11 +2376,11 @@ msgstr "décimales"
 
 #: src/qalc.cc:6125
 msgid "latex"
-msgstr ""
+msgstr "latex"
 
 #: src/qalc.cc:6129
 msgid "html"
-msgstr ""
+msgstr "html"
 
 #. qalc command
 #: src/qalc.cc:6205 src/qalc.cc:6700 src/qalc.cc:6783 src/qalc.cc:7092
@@ -2663,7 +2669,7 @@ msgstr ""
 
 #: src/qalc.cc:6900
 msgid "\"on\" (1) and \"off\" (0) (de)activates both."
-msgstr ""
+msgstr "\"on\" (1) et \"off\" (0) (dés)activent les deux."
 
 #: src/qalc.cc:6904
 msgid "Clears the entire RPN stack."
@@ -2902,18 +2908,16 @@ msgid "prepend with - to show as simple fraction"
 msgstr "faire précéder de - pour afficher une fraction simple"
 
 #: src/qalc.cc:7004
-#, fuzzy
 msgid "- sci, scientific (show result with scientific notation)"
-msgstr "- fraction, 1/n (afficher le résultat en fraction mixte)"
+msgstr "- sci, scientifique (afficher le résultat en notation scientifique)"
 
 #: src/qalc.cc:7005
 msgid "- eng, engineering (show result with engineering notation)"
-msgstr ""
+msgstr "- eng, ingénieur (afficher le résultat en notation ingénieur)"
 
 #: src/qalc.cc:7006
-#, fuzzy
 msgid "- simple (show result with non-scientific notation)"
-msgstr "- décimales (afficher le résultat sous forme de fraction décimale)"
+msgstr "- simple (afficher le résultat en notation non scientifique)"
 
 #: src/qalc.cc:7008
 msgid "- factors (factorize result)"
@@ -2933,10 +2937,8 @@ msgid "- calendars"
 msgstr "- calendriers"
 
 #: src/qalc.cc:7014
-#, fuzzy
-#| msgid "- time (show in time format)"
 msgid "- latex (show in LaTeX format)"
-msgstr "- heure (afficher au format heure)"
+msgstr "- latex (afficher au format LaTeX)"
 
 #: src/qalc.cc:7016
 msgid "Example: to ?g"
@@ -3100,6 +3102,8 @@ msgid ""
 "Unknown variables (e.g. x, y, z) are by default assumed real. Assumptions "
 "can be changed using the \"assume\" command."
 msgstr ""
+"Les variables inconnues (par exemple x, y, z) sont supposées réelles par "
+"défaut. Les suppositions peuvent être modifiées avec la commande \"assume\"."
 
 #: src/qalc.cc:8292
 msgid "Please select desired variant of the sinc function."
@@ -3123,27 +3127,26 @@ msgid "Temperature calculation mode"
 msgstr "Mode de calcul de la température"
 
 #: src/qalc.cc:8467
-#, fuzzy
 msgid "Please select interpretation of comma (\",\")."
-msgstr "Veuillez sélectionner l'interprétation des points (\".\")."
+msgstr "Veuillez sélectionner l'interprétation des virgules (\",\")."
 
 #: src/qalc.cc:8471
 msgid "Comma as separator for function arguments and matrix/vector elements"
 msgstr ""
+"Virgule comme séparateur des arguments de fonction et des éléments de "
+"matrice/vecteur"
 
 #: src/qalc.cc:8477
-#, fuzzy
 msgid "Comma as thousands separator"
-msgstr "Point comme séparateur de milliers"
+msgstr "Virgule comme séparateur de milliers"
 
 #: src/qalc.cc:8483 src/qalc.cc:8552
 msgid "Both dot and comma as decimal separators"
 msgstr "Le point et la virgule comme séparateurs décimaux"
 
 #: src/qalc.cc:8488 src/qalc.cc:8532
-#, fuzzy
 msgid "Comma interpretation"
-msgstr "Interprétation des points"
+msgstr "Interprétation des virgules"
 
 #: src/qalc.cc:8548
 msgid "Please select interpretation of dots (\".\")."
@@ -3368,13 +3371,15 @@ msgstr "Trop d'éléments (%s) pour les dimensions (%sx%s) de la matrice."
 #, c-format
 msgid "Elements were removed from the end of matrix/vector in %s()."
 msgstr ""
+"Des éléments ont été supprimés à la fin de la matrice ou du vecteur dans "
+"%s()."
 
 #: libqalculate/BuiltinFunctions-matrixvector.cc:201
 #: libqalculate/BuiltinFunctions-matrixvector.cc:556
 #: libqalculate/BuiltinFunctions-matrixvector.cc:614
 #, c-format
 msgid "Matrix/vector were expanded with zeroes in %s()."
-msgstr ""
+msgstr "La matrice ou le vecteur a été complété par des zéros dans %s()."
 
 #: libqalculate/BuiltinFunctions-matrixvector.cc:266
 msgid "Vertical concatenation requires equal number of columns."
@@ -3440,6 +3445,8 @@ msgstr "Comparaison impossible à résoudre dans %s()."
 #, c-format
 msgid "%s is disabled when %s is compiled with \"%s\" configure option."
 msgstr ""
+"%s est désactivé lorsque %s est compilé avec l'option de configuration "
+"\"%s\"."
 
 #: libqalculate/BuiltinFunctions-statistics.cc:54
 #: libqalculate/MathStructure-matrixvector.cc:165
@@ -3450,7 +3457,7 @@ msgstr "Comparaison impossible à l'élément %s en essayant de trier le vecteur
 #: libqalculate/BuiltinFunctions-calculus.cc:762
 #, c-format
 msgid "%s() is incomplete and unreliable."
-msgstr ""
+msgstr "%s() est incomplète et peu fiable."
 
 #: libqalculate/BuiltinFunctions-calculus.cc:764
 msgid "Unable to find limit."
@@ -3472,7 +3479,7 @@ msgstr "Impossible d'intégrer l'expression."
 
 #: libqalculate/BuiltinFunctions-explog.cc:722
 msgid "Unexpected unit in logarithm."
-msgstr ""
+msgstr "Unité inattendue dans le logarithme."
 
 #: libqalculate/BuiltinFunctions-explog.cc:1023
 #: libqalculate/BuiltinFunctions-explog.cc:1060
@@ -3573,9 +3580,9 @@ msgstr ""
 "suppression de la nouvelle fonction."
 
 #: libqalculate/BuiltinFunctions-util.cc:1103
-#, fuzzy, c-format
+#, c-format
 msgid "Matrix/vector (%s) not found."
-msgstr "La valeur d'origine (%s) est introuvable."
+msgstr "Matrice ou vecteur (%s) introuvable."
 
 #: libqalculate/BuiltinFunctions-util.cc:1154
 #, c-format
@@ -3648,7 +3655,7 @@ msgstr "Liste des options :"
 
 #: libqalculate/BuiltinFunctions-util.cc:1384
 msgid "Gnuplot was not found"
-msgstr ""
+msgstr "Gnuplot est introuvable"
 
 #: libqalculate/BuiltinFunctions-util.cc:1410
 msgctxt "plot"
@@ -3939,6 +3946,8 @@ msgid ""
 "Conversion of only part of an expression is not supported (\"%s\" is "
 "converted to \"%s\")."
 msgstr ""
+"La conversion d'une partie seulement d'une expression n'est pas prise en "
+"charge (\"%s\" est converti en \"%s\")."
 
 #: libqalculate/Calculator-calculate.cc:3880 libqalculate/Variable.cc:523
 #, c-format
@@ -4040,7 +4049,6 @@ msgstr "Propriété"
 
 #: libqalculate/Calculator-definitions.cc:3210 libqalculate/DataSet.cc:384
 #: libqalculate/DataSet.cc:415 libqalculate/DataSet.cc:1092
-#, fuzzy
 msgctxt "Data set argument"
 msgid "info"
 msgstr "info"

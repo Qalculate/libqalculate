@@ -2387,7 +2387,7 @@ msgstr "Magnésium"
 
 #: data/elements.xml.in:122
 msgid "Aluminum"
-msgstr "Aluminum"
+msgstr "Aluminium"
 
 #: data/elements.xml.in:132
 msgid "Silicon"
@@ -2511,7 +2511,7 @@ msgstr "Technétium"
 
 #: data/elements.xml.in:432
 msgid "Ruthenium"
-msgstr "Ruthenium"
+msgstr "Ruthénium"
 
 #: data/elements.xml.in:442
 msgid "Rhodium"
@@ -2619,7 +2619,7 @@ msgstr "Ytterbium"
 
 #: data/elements.xml.in:702
 msgid "Lutetium"
-msgstr "Lutetium"
+msgstr "Lutécium"
 
 #: data/elements.xml.in:712
 msgid "Hafnium"
@@ -2740,7 +2740,7 @@ msgstr "Fermium"
 
 #: data/elements.xml.in:1002
 msgid "Mendelevium"
-msgstr "Mendelevium"
+msgstr "Mendélévium"
 
 #: data/elements.xml.in:1011
 msgid "Nobelium"
