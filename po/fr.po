@@ -674,7 +674,7 @@ msgstr "loin de zéro"
 
 #: src/qalc.cc:1619
 msgid "rpn syntax"
-msgstr "syntaxe npi"
+msgstr "syntaxe rpn"
 
 #. qalc command and option
 #: src/qalc.cc:1631 src/qalc.cc:1886 src/qalc.cc:2766 src/qalc.cc:5431
@@ -785,7 +785,7 @@ msgstr "locale"
 
 #: src/qalc.cc:1741 src/qalc.cc:6348
 msgid "spell out logical"
-msgstr "opérateurs logiques en toutes lettres"
+msgstr "logiques en toutes lettres"
 
 #: src/qalc.cc:1742 src/qalc.cc:6560
 msgid "ignore dot"
@@ -2258,7 +2258,7 @@ msgstr "exrates"
 #: src/qalc.cc:5588 src/qalc.cc:5597 src/qalc.cc:5614 src/qalc.cc:5621
 #: src/qalc.cc:5639 src/qalc.cc:5646
 msgid "The RPN stack is empty."
-msgstr "La pile NPI est vide."
+msgstr "La pile RPN est vide."
 
 #. qalc command (RPN)
 #: src/qalc.cc:5515 src/qalc.cc:5524 src/qalc.cc:6727 src/qalc.cc:6916
@@ -2268,11 +2268,11 @@ msgstr "swap"
 #: src/qalc.cc:5519 src/qalc.cc:5528 src/qalc.cc:5561 src/qalc.cc:5590
 #: src/qalc.cc:5599
 msgid "The RPN stack only contains one value."
-msgstr "La pile NPI ne contient qu'une seule valeur."
+msgstr "La pile RPN ne contient qu'une seule valeur."
 
 #: src/qalc.cc:5547 src/qalc.cc:5580 src/qalc.cc:5628 src/qalc.cc:5652
 msgid "The specified RPN stack index does not exist."
-msgstr "L'index de pile NPI spécifié n'existe pas."
+msgstr "L'index de pile RPN spécifié n'existe pas."
 
 #. qalc command (RPN)
 #: src/qalc.cc:5557 src/qalc.cc:6724 src/qalc.cc:6938 src/qalc.cc:7100
@@ -2458,7 +2458,7 @@ msgstr "quit"
 
 #: src/qalc.cc:6719
 msgid "Commands for RPN mode:"
-msgstr "Commandes pour le mode NPI :"
+msgstr "Commandes pour le mode RPN :"
 
 #: src/qalc.cc:6720
 msgid "STATE"
@@ -2659,7 +2659,7 @@ msgstr "(Dés)active la pile et la syntaxe de la Notation polonaise inversée."
 msgid ""
 "\"syntax\" activates only the RPN syntax and \"stack\" enables the RPN stack."
 msgstr ""
-"\"syntax\" active uniquement la syntaxe NPI et \"stack\" active la pile NPI."
+"\"syntax\" active uniquement la syntaxe RPN et \"stack\" active la pile RPN."
 
 #: src/qalc.cc:6900
 msgid "\"on\" (1) and \"off\" (0) (de)activates both."
@@ -2667,11 +2667,11 @@ msgstr ""
 
 #: src/qalc.cc:6904
 msgid "Clears the entire RPN stack."
-msgstr "Vide la pile NPI entière."
+msgstr "Vide la pile RPN entière."
 
 #: src/qalc.cc:6908
 msgid "Removes the top of the RPN stack or the value at the specified index."
-msgstr "Supprime le haut de la pile NPI ou la valeur à l'index spécifié."
+msgstr "Supprime le haut de la pile RPN ou la valeur à l'index spécifié."
 
 #: src/qalc.cc:6910 src/qalc.cc:6922 src/qalc.cc:6932 src/qalc.cc:6942
 msgid ""
@@ -2683,11 +2683,11 @@ msgstr ""
 
 #: src/qalc.cc:6914
 msgid "Displays the RPN stack."
-msgstr "Affiche la pile NPI."
+msgstr "Affiche la pile RPN."
 
 #: src/qalc.cc:6918
 msgid "Swaps position of values on the RPN stack."
-msgstr "Échange la position des valeurs sur la pile NPI."
+msgstr "Échange la position des valeurs sur la pile RPN."
 
 #: src/qalc.cc:6920
 msgid ""
@@ -2705,7 +2705,7 @@ msgstr "Exemple : swap 2 4"
 
 #: src/qalc.cc:6928
 msgid "Duplicates a value on the RPN stack to the top of the stack."
-msgstr "Duplique une valeur de la pile NPI vers le haut de la pile."
+msgstr "Duplique une valeur de la pile RPN vers le haut de la pile."
 
 #: src/qalc.cc:6930
 msgid "If no index is specified, the top of the stack is duplicated."
@@ -2713,11 +2713,11 @@ msgstr "Si aucun index n'est spécifié, le haut de la pile est dupliqué."
 
 #: src/qalc.cc:6936
 msgid "Rotates the RPN stack up (default) or down."
-msgstr "Fait pivoter la pile NPI vers le haut (par défaut) ou vers le bas."
+msgstr "Fait pivoter la pile RPN vers le haut (par défaut) ou vers le bas."
 
 #: src/qalc.cc:6940
 msgid "Changes the position of a value on the RPN stack."
-msgstr "Change la position d'une valeur dans la pile NPI."
+msgstr "Change la position d'une valeur dans la pile RPN."
 
 #: src/qalc.cc:6944
 msgid "Example: move 2 4"
@@ -3060,11 +3060,11 @@ msgstr "interrompu"
 
 #: src/qalc.cc:7564
 msgid "RPN Register Moved"
-msgstr "Registre NPI déplacé"
+msgstr "Registre RPN déplacé"
 
 #: src/qalc.cc:7605 src/qalc.cc:7610 src/qalc.cc:9759
 msgid "RPN Operation"
-msgstr "Opération NPI"
+msgstr "Opération RPN"
 
 #: src/qalc.cc:7656
 msgid "Processing"
@@ -3763,7 +3763,7 @@ msgstr "points"
 #: libqalculate/BuiltinFunctions-util.cc:1481
 msgctxt "plot style"
 msgid "dots"
-msgstr "points"
+msgstr "petits-points"
 
 #: libqalculate/BuiltinFunctions-util.cc:1482
 msgctxt "plot style"
@@ -3783,7 +3783,7 @@ msgstr "chandeliers"
 #: libqalculate/BuiltinFunctions-util.cc:1485
 msgctxt "plot style"
 msgid "steps"
-msgstr "pas"
+msgstr "escalier"
 
 #: libqalculate/BuiltinFunctions-util.cc:1486
 msgctxt "plot style"
@@ -4121,7 +4121,7 @@ msgstr "Expression vide entre parenthèses interprétée comme zéro."
 #: libqalculate/Calculator-parse.cc:4519
 msgid "RPN syntax error. Values left at the end of the RPN expression."
 msgstr ""
-"Erreur de syntaxe NPI. Des valeurs subsistent à la fin de l'expression NPI."
+"Erreur de syntaxe RPN. Des valeurs subsistent à la fin de l'expression RPN."
 
 #: libqalculate/Calculator-parse.cc:4522 libqalculate/Calculator-parse.cc:4613
 msgid "Unused stack values."
@@ -4130,16 +4130,16 @@ msgstr "Valeurs de pile inutilisées."
 #: libqalculate/Calculator-parse.cc:4679 libqalculate/Calculator-parse.cc:4912
 #, c-format
 msgid "RPN syntax error. Operator '%c' not supported."
-msgstr "Erreur de syntaxe NPI. L'opérateur '%c' n'est pas supporté."
+msgstr "Erreur de syntaxe RPN. L'opérateur '%c' n'est pas supporté."
 
 #: libqalculate/Calculator-parse.cc:4725
 msgid "RPN syntax error. Stack is empty."
-msgstr "Erreur de syntaxe NPI. La pile est vide."
+msgstr "Erreur de syntaxe RPN. La pile est vide."
 
 #: libqalculate/Calculator-parse.cc:4747
 msgid "RPN syntax error. Operator ignored as there was only one stack value."
 msgstr ""
-"Erreur de syntaxe NPI. L'opérateur a été ignoré car la pile ne contenait "
+"Erreur de syntaxe RPN. L'opérateur a été ignoré car la pile ne contenait "
 "qu'une seule valeur."
 
 #: libqalculate/Calculator-parse.cc:5854 libqalculate/Calculator-parse.cc:5965
