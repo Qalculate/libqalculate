@@ -9915,7 +9915,7 @@ msgstr "Mètre"
 
 #: data/units.xml.in:9
 msgid "ar:m,meter,p:meters,metre,p:metres"
-msgstr "ar:m,meter,p:meters,metre,p:metres"
+msgstr "mètre,p:mètres,ar:m,meter,p:meters,metre,p:metres"
 
 #: data/units.xml.in:13
 msgid "Kilometer"
@@ -9946,9 +9946,8 @@ msgid "Micron"
 msgstr "Micron"
 
 #: data/units.xml.in:68
-#, fuzzy
 msgid "r:micron,p:microns"
-msgstr "r:mois,p:mois"
+msgstr "r:micron,p:microns"
 
 #: data/units.xml.in:77
 msgid "Nautical Mile"
@@ -9957,6 +9956,7 @@ msgstr "Mille marin"
 #: data/units.xml.in:78
 msgid "r:nautical_mile,p:nautical_miles,a:nmi"
 msgstr ""
+"mille_marin,p:milles_marins,mille_nautique,p:milles_nautiques,r:nautical_mile,p:nautical_miles,a:nmi"
 
 #: data/units.xml.in:86
 msgid "Ångström"
@@ -9964,7 +9964,7 @@ msgstr "Ångström"
 
 #: data/units.xml.in:87
 msgid "aru:Å,aou:Å,u:ångström,angstrom"
-msgstr ""
+msgstr "aru:Å,aou:Å,u:ångström,angstrom"
 
 #: data/units.xml.in:96
 msgid "U.S. Survey Inch"
@@ -9972,7 +9972,7 @@ msgstr "Pouce d'arpentage américain"
 
 #: data/units.xml.in:98
 msgid "as:in_US,aor:US_in,US_inch,p:US_inches"
-msgstr ""
+msgstr "as:in_US,aor:US_in,US_inch,p:US_inches"
 
 #: data/units.xml.in:106
 msgid "Inch"
@@ -9980,7 +9980,7 @@ msgstr "Pouce"
 
 #: data/units.xml.in:108
 msgid "ar:in,inch,p:inches"
-msgstr ""
+msgstr "ar:in,inch,p:inches"
 
 #: data/units.xml.in:116
 msgid "Hand"
@@ -9988,7 +9988,7 @@ msgstr "Main"
 
 #: data/units.xml.in:118
 msgid "r:hand,p:hands"
-msgstr ""
+msgstr "r:hand,p:hands"
 
 #: data/units.xml.in:127
 msgid "Foot"
@@ -9996,7 +9996,7 @@ msgstr "Pied"
 
 #: data/units.xml.in:129
 msgid "ar:ft,foot,p:feet"
-msgstr ""
+msgstr "pied,p:pieds,ar:ft,foot,p:feet"
 
 #: data/units.xml.in:138
 msgid "U.S. Survey Foot"
@@ -10004,7 +10004,7 @@ msgstr "Pied d'arpentage américain"
 
 #: data/units.xml.in:140
 msgid "as:ft_US,aor:US_ft,US_foot,p:US_feet"
-msgstr ""
+msgstr "as:ft_US,aor:US_ft,US_foot,p:US_feet"
 
 #: data/units.xml.in:149
 msgid "Link"
@@ -10012,7 +10012,7 @@ msgstr "Chaînon"
 
 #: data/units.xml.in:151
 msgid "ar:li,link,p:links"
-msgstr ""
+msgstr "ar:li,link,p:links"
 
 #: data/units.xml.in:160
 msgid "Yard"
@@ -10020,7 +10020,7 @@ msgstr "Yard"
 
 #: data/units.xml.in:162
 msgid "ar:yd,yard,p:yards"
-msgstr ""
+msgstr "verge,p:verges,ar:yd,yard,p:yards"
 
 #: data/units.xml.in:171
 msgid "Rod (pole/perch)"
@@ -10028,16 +10028,15 @@ msgstr "Rod (perche)"
 
 #: data/units.xml.in:173
 msgid "ar:rd,rod,p:rods"
-msgstr ""
+msgstr "ar:rd,rod,p:rods"
 
 #: data/units.xml.in:182
 msgid "U.S. Survey Rod"
 msgstr "Rod d'arpentage américain"
 
 #: data/units.xml.in:184
-#, fuzzy
 msgid "as:rd_US,aor:US_rd,US_rod,p:US_rods"
-msgstr "r:rood,p:roods"
+msgstr "as:rd_US,aor:US_rd,US_rod,p:US_rods"
 
 #: data/units.xml.in:193
 msgid "Fathom"
@@ -10045,7 +10044,7 @@ msgstr "Fathom"
 
 #: data/units.xml.in:195
 msgid "r:fathom,p:fathoms"
-msgstr ""
+msgstr "r:fathom,p:fathoms"
 
 #: data/units.xml.in:204
 msgid "Chain"
@@ -10053,7 +10052,7 @@ msgstr "Chaîne"
 
 #: data/units.xml.in:206
 msgid "ar:ch,chain,p:chains"
-msgstr ""
+msgstr "chaîne,p:chaînes,ar:ch,chain,p:chains"
 
 #: data/units.xml.in:215
 msgid "Furlong"
@@ -10061,7 +10060,7 @@ msgstr "Furlong"
 
 #: data/units.xml.in:217
 msgid "ar:fur,furlong,p:furlongs"
-msgstr ""
+msgstr "ar:fur,furlong,p:furlongs"
 
 #: data/units.xml.in:226
 msgid "Mile"
@@ -10069,7 +10068,7 @@ msgstr "Mile"
 
 #: data/units.xml.in:228
 msgid "ar:mi,mile,p:miles"
-msgstr ""
+msgstr "ar:mi,mile,p:miles"
 
 #: data/units.xml.in:237
 msgid "U.S. Survey Mile"
@@ -10077,7 +10076,7 @@ msgstr "Mille d'arpentage américain"
 
 #: data/units.xml.in:239
 msgid "as:mi_US,aor:US_mi,US_mile,p:US_miles"
-msgstr ""
+msgstr "as:mi_US,aor:US_mi,US_mile,p:US_miles"
 
 #: data/units.xml.in:248
 msgid "Thou/mil (1/1000 in)"
@@ -10085,7 +10084,7 @@ msgstr "Thou/mil (1/1000 de pouce)"
 
 #: data/units.xml.in:250
 msgid "r:thou,mil,po:mils"
-msgstr ""
+msgstr "r:thou,mil,po:mils"
 
 #: data/units.xml.in:258
 msgid "Astronomical Unit"
@@ -10094,23 +10093,23 @@ msgstr "Unité astronomique"
 #: data/units.xml.in:259
 msgid "a-cr:au,astronomical_unit,p:astronomical_units"
 msgstr ""
+"a:ua,unité_astronomique,p:unités_astronomiques,a-cr:au,astronomical_unit,p:astronomical_units"
 
 #: data/units.xml.in:267
 msgid "Light Year"
-msgstr "Année lumière"
+msgstr "Année-lumière"
 
 #: data/units.xml.in:268
 msgid "ar:ly,lightyear,p:lightyears"
-msgstr ""
+msgstr "a:al,année_lumière,p:années_lumière,ar:ly,lightyear,p:lightyears"
 
 #: data/units.xml.in:276
 msgid "Light Second"
 msgstr "Seconde lumière"
 
 #: data/units.xml.in:277
-#, fuzzy
 msgid "r:light_second,p:light_seconds"
-msgstr "seconde,p:secondes,second,p:seconds"
+msgstr "seconde_lumière,p:secondes_lumière,r:light_second,p:light_seconds"
 
 #: data/units.xml.in:285
 msgid "Light Minute"
@@ -10118,7 +10117,7 @@ msgstr "Minute lumière"
 
 #: data/units.xml.in:286
 msgid "r:light_minute,p:light_minutes"
-msgstr ""
+msgstr "minute_lumière,p:minutes_lumière,r:light_minute,p:light_minutes"
 
 #: data/units.xml.in:294
 msgid "Light Hour"
@@ -10126,7 +10125,7 @@ msgstr "Heure lumière"
 
 #: data/units.xml.in:295
 msgid "r:light_hour,p:light_hours"
-msgstr ""
+msgstr "heure_lumière,p:heures_lumière,r:light_hour,p:light_hours"
 
 #: data/units.xml.in:303
 msgid "Parsec"
@@ -10141,27 +10140,24 @@ msgid "Solar Radius (nominal)"
 msgstr "Rayon solaire (nominal)"
 
 #: data/units.xml.in:314
-#, fuzzy
 msgid "r:solar_radius,au:R_☉"
-msgstr "pourmyriade,au:‱"
+msgstr "rayon_solaire,p:rayons_solaires,r:solar_radius,au:R_☉"
 
 #: data/units.xml.in:322
 msgid "Pied du roi (French Royal Foot)"
 msgstr "Pied de roi"
 
 #: data/units.xml.in:323
-#, fuzzy
 msgid "r:pied_du_roi,p:pieds_du_roi"
-msgstr "r:pied_de_roi"
+msgstr "r:pied_du_roi,p:pieds_du_roi"
 
 #: data/units.xml.in:331
 msgid "Pouce (French Royal Inch)"
 msgstr "Pouce (pouce du roi)"
 
 #: data/units.xml.in:332
-#, fuzzy
 msgid "r:pouce,p:pouces"
-msgstr "ar:J,joule,p:joules"
+msgstr "r:pouce,p:pouces"
 
 #: data/units.xml.in:340
 msgid "Ligne"
@@ -10169,7 +10165,7 @@ msgstr "Ligne"
 
 #: data/units.xml.in:341
 msgid "r:ligne,p:lignes"
-msgstr ""
+msgstr "r:ligne,p:lignes"
 
 #: data/units.xml.in:349
 msgid "Toise"
@@ -10177,7 +10173,7 @@ msgstr "Toise"
 
 #: data/units.xml.in:350
 msgid "r:toise,p:toises"
-msgstr ""
+msgstr "r:toise,p:toises"
 
 #: data/units.xml.in:358
 msgid "Planck Length"
@@ -10201,7 +10197,7 @@ msgstr "Unité de rack"
 
 #: data/units.xml.in:430
 msgid "a:U,r:rack_unit,p:rack_units,a:RU"
-msgstr ""
+msgstr "a:U,r:rack_unit,p:rack_units,a:RU"
 
 #. Unit category
 #: data/units.xml.in:440
@@ -10218,7 +10214,7 @@ msgstr "Radian"
 
 #: data/units.xml.in:446
 msgid "ar:rad,radian,p:radians"
-msgstr ""
+msgstr "ar:rad,radian,p:radians"
 
 #. angle unit
 #: data/units.xml.in:451
@@ -10227,7 +10223,7 @@ msgstr "Degré"
 
 #: data/units.xml.in:452
 msgid "ar:deg,au:°,degree,p:degrees"
-msgstr ""
+msgstr "degré,p:degrés,ar:deg,au:°,degree,p:degrees"
 
 #: data/units.xml.in:461
 msgid "Gradian (Gon)"
@@ -10235,7 +10231,7 @@ msgstr "Grade (gon)"
 
 #: data/units.xml.in:462
 msgid "ar:gra,gradian,p:gradians,gon,p:gons"
-msgstr ""
+msgstr "grade,p:grades,ar:gra,gradian,p:gradians,gon,p:gons"
 
 #: data/units.xml.in:471
 msgid "Arcminute"
@@ -10243,7 +10239,7 @@ msgstr "Minute d'arc"
 
 #: data/units.xml.in:472
 msgid "ar:arcmin,arcminute,p:arcminutes"
-msgstr ""
+msgstr "ar:arcmin,arcminute,p:arcminutes"
 
 #: data/units.xml.in:480
 msgid "Arcsecond"
@@ -10251,7 +10247,7 @@ msgstr "Seconde d'arc"
 
 #: data/units.xml.in:481
 msgid "ar:arcsec,arcsecond,p:arcseconds"
-msgstr ""
+msgstr "ar:arcsec,arcsecond,p:arcseconds"
 
 #: data/units.xml.in:489
 msgid "Turn"
@@ -10260,6 +10256,7 @@ msgstr "Tour"
 #: data/units.xml.in:490
 msgid "a:tr,r:turn,p:turns,a:pla,a:rev,revolution,p:revolutions,a:cyc,cycle,p:cycles"
 msgstr ""
+"tour,p:tours,a:tr,r:turn,p:turns,a:pla,a:rev,revolution,p:revolutions,a:cyc,cycle,p:cycles"
 
 #: data/units.xml.in:499
 msgid "Solid Angle"
@@ -10271,7 +10268,7 @@ msgstr "Stéradian"
 
 #: data/units.xml.in:512
 msgid "ar:sr,steradian,p:steradians"
-msgstr ""
+msgstr "stéradian,p:stéradians,ar:sr,steradian,p:steradians"
 
 #: data/units.xml.in:521
 msgid "Angular Acceleration"
@@ -10308,7 +10305,7 @@ msgstr "Gramme"
 
 #: data/units.xml.in:587
 msgid "ar:g,gram,p:grams"
-msgstr "ar:g,gramme,p:grammes"
+msgstr "ar:g,gramme,p:grammes,gram,p:grams"
 
 #: data/units.xml.in:592
 msgid "Kilogram"
@@ -10324,7 +10321,7 @@ msgstr "Tonne métrique"
 
 #: data/units.xml.in:611
 msgid "ar:t,tonne,p:tonnes,ton,p:tons"
-msgstr ""
+msgstr "ar:t,tonne,p:tonnes,ton,p:tons"
 
 #: data/units.xml.in:620
 msgid "Grain"
@@ -10348,7 +10345,7 @@ msgstr "Once (troy)"
 
 #: data/units.xml.in:643
 msgid "ars:oz_t,troy_ounce,p:troy_ounces"
-msgstr ""
+msgstr "once_troy,p:onces_troy,ars:oz_t,troy_ounce,p:troy_ounces"
 
 #: data/units.xml.in:652
 msgid "Pound (troy)"
@@ -10356,7 +10353,7 @@ msgstr "Livre (troy)"
 
 #: data/units.xml.in:654
 msgid "ars:lb_t,troy_pound,p:troy_pounds"
-msgstr ""
+msgstr "livre_troy,p:livres_troy,ars:lb_t,troy_pound,p:troy_pounds"
 
 #: data/units.xml.in:663
 msgid "Dram"
@@ -10364,7 +10361,7 @@ msgstr "Drachme"
 
 #: data/units.xml.in:665
 msgid "ar:dr,dram,p:drams"
-msgstr ""
+msgstr "ar:dr,dram,p:drams"
 
 #: data/units.xml.in:673
 msgid "Ounce"
@@ -10372,7 +10369,7 @@ msgstr "Once"
 
 #: data/units.xml.in:675
 msgid "ar:oz,ounce,p:ounces"
-msgstr ""
+msgstr "once,p:onces,ar:oz,ounce,p:ounces"
 
 #: data/units.xml.in:683
 msgid "Pound"
@@ -10380,7 +10377,7 @@ msgstr "Livre"
 
 #: data/units.xml.in:685
 msgid "ar:lb,aou:℔,pound,p:pounds"
-msgstr ""
+msgstr "livre,p:livres,ar:lb,aou:℔,pound,p:pounds"
 
 #: data/units.xml.in:694
 msgid "Short Hundredweight (Cental)"
@@ -10388,7 +10385,7 @@ msgstr "Quintal court (cental)"
 
 #: data/units.xml.in:696
 msgid "ar:cwt,hundredweight,cental,p:hundredweights,centals"
-msgstr ""
+msgstr "ar:cwt,hundredweight,cental,p:hundredweights,centals"
 
 #: data/units.xml.in:704
 msgid "Long Hundredweight"
@@ -10396,7 +10393,7 @@ msgstr "Quintal long"
 
 #: data/units.xml.in:706
 msgid "ar:l_cwt,long_hundredweight,p:long_hundredweights"
-msgstr ""
+msgstr "ar:l_cwt,long_hundredweight,p:long_hundredweights"
 
 #: data/units.xml.in:714
 msgid "Short Ton"
@@ -10404,7 +10401,7 @@ msgstr "Tonne courte"
 
 #: data/units.xml.in:716
 msgid "ar:s_ton,short_ton,p:short_tons"
-msgstr ""
+msgstr "tonne_courte,p:tonnes_courtes,ar:s_ton,short_ton,p:short_tons"
 
 #: data/units.xml.in:724
 msgid "Long Ton"
@@ -10412,7 +10409,7 @@ msgstr "Tonne longue"
 
 #: data/units.xml.in:726
 msgid "ar:l_ton,long_ton,p:long_tons"
-msgstr ""
+msgstr "tonne_longue,p:tonnes_longues,ar:l_ton,long_ton,p:long_tons"
 
 #: data/units.xml.in:734
 msgid "Stone"
@@ -10420,7 +10417,7 @@ msgstr "Stone"
 
 #: data/units.xml.in:736
 msgid "r:stone,p:stones"
-msgstr ""
+msgstr "r:stone,p:stones"
 
 #: data/units.xml.in:745
 msgid "Carat"
@@ -10428,7 +10425,7 @@ msgstr "Carat"
 
 #: data/units.xml.in:746
 msgid "r:carat,p:carats"
-msgstr ""
+msgstr "r:carat,p:carats"
 
 #: data/units.xml.in:754
 msgid "Pfund"
@@ -10436,7 +10433,7 @@ msgstr "Pfund"
 
 #: data/units.xml.in:755
 msgid "r:pfund"
-msgstr ""
+msgstr "r:pfund"
 
 #: data/units.xml.in:763
 msgid "Zentner"
@@ -10444,7 +10441,7 @@ msgstr "Zentner"
 
 #: data/units.xml.in:764
 msgid "r:zentner"
-msgstr ""
+msgstr "r:zentner"
 
 #: data/units.xml.in:772
 msgid "Planck Mass"
@@ -10465,6 +10462,7 @@ msgstr "Unité de masse atomique"
 #: data/units.xml.in:807
 msgid "ar:u,a:AMU,atomic_mass_unit,p:atomic_mass_units"
 msgstr ""
+"unité_de_masse_atomique,p:unités_de_masse_atomique,ar:u,a:AMU,atomic_mass_unit,p:atomic_mass_units"
 
 #: data/units.xml.in:815
 msgid "Dalton"
@@ -10472,7 +10470,7 @@ msgstr "Dalton"
 
 #: data/units.xml.in:816
 msgid "ar:Da,dalton,p:daltons"
-msgstr ""
+msgstr "ar:Da,dalton,p:daltons"
 
 #: data/units.xml.in:825
 msgid "Kilodalton"
@@ -10483,9 +10481,8 @@ msgid "Solar Mass"
 msgstr "Masse solaire"
 
 #: data/units.xml.in:835
-#, fuzzy
 msgid "r:solar_mass,au:M_☉"
-msgstr "pourmyriade,au:‱"
+msgstr "masse_solaire,p:masses_solaires,r:solar_mass,au:M_☉"
 
 #: data/units.xml.in:843
 msgid "Slug"
@@ -10493,7 +10490,7 @@ msgstr "Slug"
 
 #: data/units.xml.in:844
 msgid "r:slug,p:slugs"
-msgstr ""
+msgstr "r:slug,p:slugs"
 
 #: data/units.xml.in:855
 msgid "Kilogram per Cubic Meter"
@@ -10525,7 +10522,7 @@ msgstr "seconde,p:secondes,second,p:seconds"
 
 #: data/units.xml.in:943
 msgid "ar:min,minute,p:minutes"
-msgstr ""
+msgstr "ar:min,minute,p:minutes"
 
 #: data/units.xml.in:953
 msgid "ar:h,hour,p:hours,a:hr,a:hrs"
@@ -10533,7 +10530,7 @@ msgstr "heure,p:heures,hour,p:hours"
 
 #: data/units.xml.in:963
 msgid "ar:d,day,p:days"
-msgstr "jour,p:jours"
+msgstr "jour,p:jours,ar:d,day,p:days"
 
 #: data/units.xml.in:972
 msgid "Week"
@@ -10541,7 +10538,7 @@ msgstr "Semaine"
 
 #: data/units.xml.in:973
 msgid "r:week,p:weeks"
-msgstr "r:semaine,p:semaines"
+msgstr "semaine,p:semaines,r:week,p:weeks"
 
 #: data/units.xml.in:982
 msgid "Fortnight"
@@ -10549,7 +10546,7 @@ msgstr "Quinzaine"
 
 #: data/units.xml.in:983
 msgid "r:fortnight,p:fortnights"
-msgstr ""
+msgstr "r:fortnight,p:fortnights"
 
 #: data/units.xml.in:991
 msgid "Julian Year"
@@ -10557,7 +10554,7 @@ msgstr "Année julienne"
 
 #: data/units.xml.in:992
 msgid "r:year,p:years,as:a_j,a:yr,annus"
-msgstr ""
+msgstr "année,p:années,an,p:ans,r:year,p:years,as:a_j,a:yr,annus"
 
 #: data/units.xml.in:993
 msgid ""
@@ -10579,6 +10576,7 @@ msgstr "Année grégorienne moyenne"
 #: data/units.xml.in:1003
 msgid "ars:a_g,gregorian_year,p:gregorian_years"
 msgstr ""
+"année_grégorienne,p:années_grégoriennes,ars:a_g,gregorian_year,p:gregorian_years"
 
 #: data/units.xml.in:1011
 msgid "Mean Tropical Year"
@@ -10587,10 +10585,11 @@ msgstr "Année tropique moyenne"
 #: data/units.xml.in:1012
 msgid "ars:a_t,tropical_year,p:tropical_years"
 msgstr ""
+"année_tropique,p:années_tropiques,ars:a_t,tropical_year,p:tropical_years"
 
 #: data/units.xml.in:1021
 msgid "r:month,p:months"
-msgstr "r:mois,p:mois"
+msgstr "mois,p:mois,r:month,p:months"
 
 #: data/units.xml.in:1029
 msgid "Planck Time"
@@ -10635,16 +10634,15 @@ msgstr "Ampère"
 
 #: data/units.xml.in:1109
 msgid "ar:A,ampere,p:amperes,a-c:amp"
-msgstr "ar:A,ampère,p:ampères,a-c:amp"
+msgstr "ar:A,ampère,p:ampères,ampere,p:amperes,a-c:amp"
 
 #: data/units.xml.in:1113
 msgid "Abampere"
 msgstr "Abampère"
 
 #: data/units.xml.in:1114
-#, fuzzy
 msgid "r:abampere,a:abA,p:abamperes,a:Bi,biot"
-msgstr "ar:A,ampère,p:ampères,a-c:amp"
+msgstr "abampère,p:abampères,r:abampere,a:abA,p:abamperes,a:Bi,biot"
 
 #: data/units.xml.in:1123
 msgid "Current Density"
@@ -10680,7 +10678,7 @@ msgstr "Statcoulomb (franklin)"
 
 #: data/units.xml.in:1180
 msgid "r:statcoulomb,p:statcoulombs,a:statC,franklin,a:Fr,p:franklins,a:esu"
-msgstr ""
+msgstr "r:statcoulomb,p:statcoulombs,a:statC,franklin,a:Fr,p:franklins,a:esu"
 
 #: data/units.xml.in:1188
 msgid "Planck Charge"
@@ -10711,9 +10709,8 @@ msgid "Debye"
 msgstr "Debye"
 
 #: data/units.xml.in:1262
-#, fuzzy
 msgid "ar:D,debye,p:debyes"
-msgstr "ar:dB,decibel,p:decibels"
+msgstr "ar:D,debye,p:debyes"
 
 #: data/units.xml.in:1271
 msgid "Electric Flux Density"
@@ -10741,7 +10738,7 @@ msgstr "Statvolt"
 
 #: data/units.xml.in:1318
 msgid "r:statvolt,p:statvolts,a:statV"
-msgstr ""
+msgstr "r:statvolt,p:statvolts,a:statV"
 
 #: data/units.xml.in:1327
 msgid "Abvolt"
@@ -10749,7 +10746,7 @@ msgstr "Abvolt"
 
 #: data/units.xml.in:1328
 msgid "r:abvolt,p:abvolts,a:abV"
-msgstr ""
+msgstr "r:abvolt,p:abvolts,a:abV"
 
 #: data/units.xml.in:1336
 msgid "Atomic Unit of Electric Potential"
@@ -10784,9 +10781,8 @@ msgid "Daraf"
 msgstr "Daraf"
 
 #: data/units.xml.in:1407
-#, fuzzy
 msgid "r:daraf,p:darafs"
-msgstr "jour,p:jours"
+msgstr "r:daraf,p:darafs"
 
 #: data/units.xml.in:1416
 msgid "Electric Resistance"
@@ -10806,7 +10802,7 @@ msgstr "Abohm"
 
 #: data/units.xml.in:1445
 msgid "r:abohm,p:abohms,au:abΩ"
-msgstr ""
+msgstr "r:abohm,p:abohms,au:abΩ"
 
 #: data/units.xml.in:1454
 msgid "Statohm"
@@ -10814,7 +10810,7 @@ msgstr "Statohm"
 
 #: data/units.xml.in:1455
 msgid "r:statohm,p:statohms,au:statΩ"
-msgstr ""
+msgstr "r:statohm,p:statohms,au:statΩ"
 
 #: data/units.xml.in:1464
 msgid "Electric Conductance"
@@ -10826,7 +10822,7 @@ msgstr "Siemens"
 
 #: data/units.xml.in:1483
 msgid "ar:S,siemens,auio:℧"
-msgstr ""
+msgstr "ar:S,siemens,auio:℧"
 
 #: data/units.xml.in:1492
 msgid "Electric Field Strength"
@@ -10862,7 +10858,7 @@ msgstr "Henry"
 
 #: data/units.xml.in:1581
 msgid "ar:H,henry,p:henrys"
-msgstr ""
+msgstr "ar:H,henry,p:henrys"
 
 #: data/units.xml.in:1590
 msgid "Abhenry"
@@ -10870,7 +10866,7 @@ msgstr "Abhenry"
 
 #: data/units.xml.in:1591
 msgid "r:abhenry,p:abhenrys,a:abH"
-msgstr ""
+msgstr "r:abhenry,p:abhenrys,a:abH"
 
 #: data/units.xml.in:1600
 msgid "Permeability"
@@ -10898,15 +10894,15 @@ msgstr "Degré Celsius"
 
 #: data/units.xml.in:1628
 msgid "ar:oC,au:°C,au:℃,r:celsius,p:celsius,centigrade,p:centigrades"
-msgstr ""
+msgstr "ar:oC,au:°C,au:℃,r:celsius,p:celsius,centigrade,p:centigrades"
 
 #: data/units.xml.in:1638
 msgid "Degree Rankine"
-msgstr "Degrés Rankine"
+msgstr "Degré Rankine"
 
 #: data/units.xml.in:1640
 msgid "ar:oR,a:oRa,au:°R,au:°Ra,r:rankine"
-msgstr ""
+msgstr "ar:oR,a:oRa,au:°R,au:°Ra,r:rankine"
 
 #: data/units.xml.in:1648
 msgid "Degree Fahrenheit"
@@ -10914,7 +10910,7 @@ msgstr "Degré Fahrenheit"
 
 #: data/units.xml.in:1650
 msgid "ar:oF,au:°F,au:℉,r:fahrenheit"
-msgstr ""
+msgstr "ar:oF,au:°F,au:℉,r:fahrenheit"
 
 #: data/units.xml.in:1659
 msgid "Planck Temperature"
@@ -10934,7 +10930,7 @@ msgstr "Mole"
 
 #: data/units.xml.in:1688
 msgid "ar:mol,mole,p:moles"
-msgstr ""
+msgstr "ar:mol,mole,p:moles"
 
 #: data/units.xml.in:1691
 msgid "Einstein (one mole of photons)"
@@ -10985,10 +10981,8 @@ msgid "Molar"
 msgstr "Molaire"
 
 #: data/units.xml.in:1826
-#, fuzzy
-#| msgid "r:mod"
 msgid "r:molar"
-msgstr "r:mod"
+msgstr "r:molar"
 
 #: data/units.xml.in:1836
 msgid "Catalytic Activity"
@@ -11047,18 +11041,16 @@ msgid "Lambert"
 msgstr "Lambert"
 
 #: data/units.xml.in:1921
-#, fuzzy
 msgid "r:lambert,p:lamberts"
-msgstr "r:lambertw,productlog"
+msgstr "r:lambert,p:lamberts"
 
 #: data/units.xml.in:1929
 msgid "Foot-Lambert"
 msgstr "Pied-lambert"
 
 #: data/units.xml.in:1930
-#, fuzzy
 msgid "r:foot_lambert,p:foot_lamberts"
-msgstr "ar:fc,footcandle,p:footcandles"
+msgstr "r:foot_lambert,p:foot_lamberts"
 
 #: data/units.xml.in:1939
 msgid "Luminous Flux"
@@ -11089,9 +11081,8 @@ msgid "Foot-Candle"
 msgstr "Foot-candle"
 
 #: data/units.xml.in:2011
-#, fuzzy
 msgid "ar:fc,foot_candle,p:foot_candles"
-msgstr "ar:fc,footcandle,p:footcandles"
+msgstr "ar:fc,foot_candle,p:foot_candles"
 
 #: data/units.xml.in:2020
 msgid "Phot"
@@ -11155,7 +11146,7 @@ msgstr "Mil circulaire"
 
 #: data/units.xml.in:2143
 msgid "r:cmil,p:cmils"
-msgstr ""
+msgstr "r:cmil,p:cmils"
 
 #: data/units.xml.in:2151
 msgid "Thousand of Circular Mil"
@@ -11199,7 +11190,7 @@ msgstr "Acre"
 
 #: data/units.xml.in:2200
 msgid "r:acre,p:acres"
-msgstr ""
+msgstr "r:acre,p:acres"
 
 #: data/units.xml.in:2208
 msgid "Section"
@@ -11207,7 +11198,7 @@ msgstr "Section"
 
 #: data/units.xml.in:2210
 msgid "r:section,p:sections"
-msgstr ""
+msgstr "r:section,p:sections"
 
 #: data/units.xml.in:2218
 msgid "Township"
@@ -11215,7 +11206,7 @@ msgstr "Township"
 
 #: data/units.xml.in:2220
 msgid "r:township,p:townships"
-msgstr ""
+msgstr "r:township,p:townships"
 
 #: data/units.xml.in:2229
 msgid "Square Foot"
@@ -11251,7 +11242,7 @@ msgstr "Litre"
 
 #: data/units.xml.in:2294
 msgid "ar:L,ar:l,aou:ℓ,liter,p:liters,litre,p:litres"
-msgstr ""
+msgstr "ar:L,ar:l,aou:ℓ,litre,p:litres,liter,p:liters"
 
 #: data/units.xml.in:2303
 msgid "Milliliter"
@@ -11279,7 +11270,7 @@ msgstr "Centimètre cube (cc)"
 
 #: data/units.xml.in:2352
 msgid "a-r:cc,ao-r:CC"
-msgstr ""
+msgstr "a-r:cc,ao-r:CC"
 
 #: data/units.xml.in:2360
 msgid "Fuel Economy"
@@ -11299,7 +11290,7 @@ msgstr "Miles par gallon"
 
 #: data/units.xml.in:2408
 msgid "a-cr:mpg"
-msgstr ""
+msgstr "a-cr:mpg"
 
 #: data/units.xml.in:2417
 msgid "Cooking"
@@ -11311,7 +11302,7 @@ msgstr "Cuillère à café"
 
 #: data/units.xml.in:2420
 msgid "r:teaspoon,a:tsp,p:teaspoons"
-msgstr ""
+msgstr "cuillère_à_café,p:cuillères_à_café,r:teaspoon,a:tsp,p:teaspoons"
 
 #: data/units.xml.in:2429
 msgid "Dessertspoon"
@@ -11320,6 +11311,7 @@ msgstr "Cuillère à dessert"
 #: data/units.xml.in:2430
 msgid "r:dessertspoon,p:dessertspoons"
 msgstr ""
+"cuillère_à_dessert,p:cuillères_à_dessert,r:dessertspoon,p:dessertspoons"
 
 #: data/units.xml.in:2439
 msgid "Tablespoon"
@@ -11327,7 +11319,7 @@ msgstr "Cuillère à soupe"
 
 #: data/units.xml.in:2440
 msgid "r:tablespoon,a:tbsp,p:tablespoons"
-msgstr ""
+msgstr "cuillère_à_soupe,p:cuillères_à_soupe,r:tablespoon,a:tbsp,p:tablespoons"
 
 #: data/units.xml.in:2449
 msgid "U.S. Teaspoon"
@@ -11335,7 +11327,7 @@ msgstr "Cuillère à café américaine"
 
 #: data/units.xml.in:2451
 msgid "r:US_teaspoon,as:tsp_US,p:US_teaspoons"
-msgstr ""
+msgstr "r:US_teaspoon,as:tsp_US,p:US_teaspoons"
 
 #: data/units.xml.in:2460
 msgid "U.S. Dessertspoon"
@@ -11343,7 +11335,7 @@ msgstr "Cuillère à dessert américaine"
 
 #: data/units.xml.in:2462
 msgid "r:US_dessertspoon,p:US_dessertspoons"
-msgstr ""
+msgstr "r:US_dessertspoon,p:US_dessertspoons"
 
 #: data/units.xml.in:2471
 msgid "U.S. Tablespoon"
@@ -11351,7 +11343,7 @@ msgstr "Cuillère à soupe américaine"
 
 #: data/units.xml.in:2473
 msgid "r:US_tablespoon,as:tbsp_US,p:US_tablespoons"
-msgstr ""
+msgstr "r:US_tablespoon,as:tbsp_US,p:US_tablespoons"
 
 #: data/units.xml.in:2482
 msgid "Cup (U.S. Legal)"
@@ -11359,7 +11351,7 @@ msgstr "Tasse (légale américaine)"
 
 #: data/units.xml.in:2483
 msgid "r-c:cup,p-c:cups"
-msgstr ""
+msgstr "tasse,p:tasses,r-c:cup,p-c:cups"
 
 #: data/units.xml.in:2491
 msgid "U.S. Cup"
@@ -11367,7 +11359,7 @@ msgstr "Tasse américaine"
 
 #: data/units.xml.in:2493
 msgid "ras:cup_US,US_cup,p:US_cups"
-msgstr ""
+msgstr "ras:cup_US,US_cup,p:US_cups"
 
 #: data/units.xml.in:2503
 msgid "Imperial Capacity"
@@ -11379,7 +11371,7 @@ msgstr "Once liquide impériale"
 
 #: data/units.xml.in:2507
 msgid "as:fl_oz_UK,aor:UK_fl_oz,imperial_fluid_ounce,p:imperial_fluid_ounces"
-msgstr ""
+msgstr "as:fl_oz_UK,aor:UK_fl_oz,imperial_fluid_ounce,p:imperial_fluid_ounces"
 
 #: data/units.xml.in:2515
 msgid "Imperial Gill"
@@ -11387,7 +11379,7 @@ msgstr "Gill impérial"
 
 #: data/units.xml.in:2517
 msgid "as:gi_UK,aor:UK_gi,imperial_gill,p:imperial_gills"
-msgstr ""
+msgstr "as:gi_UK,aor:UK_gi,imperial_gill,p:imperial_gills"
 
 #: data/units.xml.in:2526
 msgid "Imperial Pint"
@@ -11395,7 +11387,7 @@ msgstr "Pinte impériale"
 
 #: data/units.xml.in:2528
 msgid "as:pt_UK,aor:UK_pt,imperial_pint,p:imperial_pints"
-msgstr ""
+msgstr "as:pt_UK,aor:UK_pt,imperial_pint,p:imperial_pints"
 
 #: data/units.xml.in:2537
 msgid "Imperial Quart"
@@ -11403,7 +11395,7 @@ msgstr "Quart impérial"
 
 #: data/units.xml.in:2539
 msgid "as:qt_UK,aor:UK_qt,imperial_quart,p:imperial_quarts"
-msgstr ""
+msgstr "as:qt_UK,aor:UK_qt,imperial_quart,p:imperial_quarts"
 
 #: data/units.xml.in:2548
 msgid "Imperial Gallon"
@@ -11411,7 +11403,7 @@ msgstr "Gallon impérial"
 
 #: data/units.xml.in:2550
 msgid "as:gal_UK,aor:UK_gal,imperial_gallon,p:imperial_gallons"
-msgstr ""
+msgstr "as:gal_UK,aor:UK_gal,imperial_gallon,p:imperial_gallons"
 
 #: data/units.xml.in:2559
 msgid "Imperial Minim"
@@ -11419,7 +11411,7 @@ msgstr "Minim impérial"
 
 #: data/units.xml.in:2561
 msgid "r:imperial_minim,p:imperial_minims"
-msgstr ""
+msgstr "r:imperial_minim,p:imperial_minims"
 
 #: data/units.xml.in:2569
 msgid "Imperial Fluid Scruple"
@@ -11428,6 +11420,7 @@ msgstr "Scrupule liquide impérial"
 #: data/units.xml.in:2571
 msgid "r:imperial_fluid_scruple,p:imperial_fluid_scruples,ro:imperial_fluid_scuple"
 msgstr ""
+"r:imperial_fluid_scruple,p:imperial_fluid_scruples,ro:imperial_fluid_scuple"
 
 #: data/units.xml.in:2579
 msgid "Imperial Fluid Drachm"
@@ -11436,6 +11429,7 @@ msgstr "Drachme liquide impériale"
 #: data/units.xml.in:2581
 msgid "as:fl_dr_UK,aor:UK_fl_dr,imperial_fluid_drachm,p:imperial_fluid_drachms"
 msgstr ""
+"as:fl_dr_UK,aor:UK_fl_dr,imperial_fluid_drachm,p:imperial_fluid_drachms"
 
 #: data/units.xml.in:2589
 msgid "Imperial Bushel"
@@ -11443,7 +11437,7 @@ msgstr "Boisseau impérial"
 
 #: data/units.xml.in:2591
 msgid "as:bu_UK,aor:UK_bu,imperial_bushel,p:imperial_bushels"
-msgstr ""
+msgstr "as:bu_UK,aor:UK_bu,imperial_bushel,p:imperial_bushels"
 
 #: data/units.xml.in:2601
 msgid "U.S. Capacity"
@@ -11455,7 +11449,7 @@ msgstr "Once liquide américaine"
 
 #: data/units.xml.in:2605
 msgid "ar:fl_oz,fluid_ounce,p:fluid_ounces"
-msgstr ""
+msgstr "ar:fl_oz,fluid_ounce,p:fluid_ounces"
 
 #: data/units.xml.in:2613
 msgid "U.S. Gill"
@@ -11463,7 +11457,7 @@ msgstr "Gill américain"
 
 #: data/units.xml.in:2615
 msgid "ar:gi,gill,p:gills"
-msgstr ""
+msgstr "ar:gi,gill,p:gills"
 
 #: data/units.xml.in:2623
 msgid "U.S. Liquid Pint"
@@ -11471,7 +11465,7 @@ msgstr "Pinte liquide américaine"
 
 #: data/units.xml.in:2625
 msgid "ar:liq_pt,liquid_pint,p:liquid_pints"
-msgstr ""
+msgstr "ar:liq_pt,liquid_pint,p:liquid_pints"
 
 #: data/units.xml.in:2633
 msgid "U.S. Liquid Quart"
@@ -11479,7 +11473,7 @@ msgstr "Quart liquide américain"
 
 #: data/units.xml.in:2635
 msgid "ar:liq_qt,liquid_quart,p:liquid_quarts"
-msgstr ""
+msgstr "ar:liq_qt,liquid_quart,p:liquid_quarts"
 
 #: data/units.xml.in:2643
 msgid "U.S. Minim"
@@ -11487,7 +11481,7 @@ msgstr "Minim américain"
 
 #: data/units.xml.in:2645
 msgid "r:minim,p:minims"
-msgstr ""
+msgstr "r:minim,p:minims"
 
 #: data/units.xml.in:2653
 msgid "U.S. Fluid Drachm"
@@ -11495,7 +11489,7 @@ msgstr "Drachme liquide américaine"
 
 #: data/units.xml.in:2655
 msgid "ar:fl_dr,fluid_drachm,p:fluid_drachms"
-msgstr ""
+msgstr "ar:fl_dr,fluid_drachm,p:fluid_drachms"
 
 #: data/units.xml.in:2663
 msgid "U.S. Dry Pint"
@@ -11503,7 +11497,7 @@ msgstr "Pinte sèche américaine"
 
 #: data/units.xml.in:2665
 msgid "ar:dry_pt,dry_pint,p:dry_pints"
-msgstr ""
+msgstr "ar:dry_pt,dry_pint,p:dry_pints"
 
 #: data/units.xml.in:2673
 msgid "U.S. Dry Quart"
@@ -11511,7 +11505,7 @@ msgstr "Quart sec américain"
 
 #: data/units.xml.in:2675
 msgid "ar:dry_qt,dry_quart,p:dry_quarts"
-msgstr ""
+msgstr "ar:dry_qt,dry_quart,p:dry_quarts"
 
 #: data/units.xml.in:2683
 msgid "U.S. Peck"
@@ -11519,7 +11513,7 @@ msgstr "Peck américain"
 
 #: data/units.xml.in:2685
 msgid "ar:pk,peck,p:pecks"
-msgstr ""
+msgstr "ar:pk,peck,p:pecks"
 
 #: data/units.xml.in:2693
 msgid "U.S. Bushel"
@@ -11527,7 +11521,7 @@ msgstr "Boisseau américain"
 
 #: data/units.xml.in:2695
 msgid "ar:bu,bushel,p:bushels"
-msgstr ""
+msgstr "boisseau,p:boisseaux,ar:bu,bushel,p:bushels"
 
 #: data/units.xml.in:2703
 msgid "U.S. Gallon"
@@ -11535,7 +11529,7 @@ msgstr "Gallon américain"
 
 #: data/units.xml.in:2705
 msgid "ar:gal,gallon,p:gallons"
-msgstr ""
+msgstr "ar:gal,gallon,p:gallons"
 
 #: data/units.xml.in:2713
 msgid "U.S. Barrel (oil)"
@@ -11543,7 +11537,7 @@ msgstr "Baril américain (pétrole)"
 
 #: data/units.xml.in:2715
 msgid "ar:bbl,barrel,p:barrels"
-msgstr ""
+msgstr "baril,p:barils,ar:bbl,barrel,p:barrels"
 
 #: data/units.xml.in:2723
 msgid "Acre-Foot"
@@ -11587,7 +11581,7 @@ msgstr "Sverdrup"
 
 #: data/units.xml.in:2842
 msgid "r:sverdrup"
-msgstr ""
+msgstr "r:sverdrup"
 
 #: data/units.xml.in:2850
 msgid "Cubic Foot per Minute"
@@ -11599,7 +11593,7 @@ msgstr "Pied cube par minute (CFM)"
 
 #: data/units.xml.in:2867
 msgid "a-cr:cfm"
-msgstr ""
+msgstr "a-cr:cfm"
 
 #: data/units.xml.in:2875
 msgid "Cubic Foot per Second"
@@ -11611,7 +11605,7 @@ msgstr "Pied cube par seconde (CFS)"
 
 #: data/units.xml.in:2892
 msgid "a-cr:cfs"
-msgstr ""
+msgstr "a-cr:cfs"
 
 #: data/units.xml.in:2916
 msgid "Gallons per Minute (U.S.)"
@@ -11619,16 +11613,15 @@ msgstr "Gallons américains par minute"
 
 #: data/units.xml.in:2918
 msgid "a-cr:gpm"
-msgstr ""
+msgstr "a-cr:gpm"
 
 #: data/units.xml.in:2942
 msgid "Gallons per Hour (U.S.)"
 msgstr "Gallons américains par heure"
 
 #: data/units.xml.in:2944
-#, fuzzy
 msgid "a-cr:gph"
-msgstr "a-cr:psi"
+msgstr "a-cr:gph"
 
 #: data/units.xml.in:2952
 msgid "Gallons per Second (U.S.)"
@@ -11652,7 +11645,7 @@ msgstr "Kilomètre par heure (kph)"
 
 #: data/units.xml.in:3022
 msgid "a-c-r:kph,a-c-r:kmph"
-msgstr ""
+msgstr "a-c-r:kph,a-c-r:kmph"
 
 #: data/units.xml.in:3031
 msgid "Nautical Mile per Hour"
@@ -11660,11 +11653,11 @@ msgstr "Mille marin par heure"
 
 #: data/units.xml.in:3045
 msgid "Knot"
-msgstr "Noeud"
+msgstr "Nœud"
 
 #: data/units.xml.in:3046
 msgid "r:knot,p:knots"
-msgstr ""
+msgstr "nœud,p:nœuds,noeud,p:noeuds,r:knot,p:knots"
 
 #: data/units.xml.in:3070
 msgid "Miles per Hour"
@@ -11672,7 +11665,7 @@ msgstr "Miles par heure"
 
 #: data/units.xml.in:3072
 msgid "a-cr:mph"
-msgstr ""
+msgstr "a-cr:mph"
 
 #: data/units.xml.in:3080
 msgid "Minutes per Kilometer"
@@ -11712,7 +11705,7 @@ msgstr "Accélération normale de la pesanteur terrestre (unité)"
 
 #: data/units.xml.in:3166
 msgid "is:standard_gravity_unit,r:gee,p:gees"
-msgstr ""
+msgstr "is:standard_gravity_unit,r:gee,p:gees"
 
 #: data/units.xml.in:3174
 msgid "Acceleration Change"
@@ -11755,9 +11748,8 @@ msgid "Kayser"
 msgstr "Kayser"
 
 #: data/units.xml.in:3265
-#, fuzzy
 msgid "r:kayser,p:kaysers"
-msgstr "r:bar,p:bars"
+msgstr "r:kayser,p:kaysers"
 
 #: data/units.xml.in:3274
 msgid "Magnetic Field Strength"
@@ -11857,7 +11849,7 @@ msgstr "Livre-force"
 
 #: data/units.xml.in:3483
 msgid "ar:lbf,pound_force"
-msgstr ""
+msgstr "livre_force,p:livres_force,ar:lbf,pound_force"
 
 #: data/units.xml.in:3492
 msgid "Ounce-force"
@@ -11865,7 +11857,7 @@ msgstr "Once-force"
 
 #: data/units.xml.in:3493
 msgid "ar:ozf,ounce_force"
-msgstr ""
+msgstr "once_force,p:onces_force,ar:ozf,ounce_force"
 
 #: data/units.xml.in:3522
 msgid "Poundal"
@@ -11873,7 +11865,7 @@ msgstr "Poundal"
 
 #: data/units.xml.in:3523
 msgid "r:poundal,p:poundals,a:pdl"
-msgstr ""
+msgstr "r:poundal,p:poundals,a:pdl"
 
 #: data/units.xml.in:3531
 msgid "Pond (Gram-Force)"
@@ -11881,7 +11873,7 @@ msgstr "Pond (gramme-force)"
 
 #: data/units.xml.in:3532
 msgid "r:pond,p:ponds,a:gf"
-msgstr ""
+msgstr "r:pond,p:ponds,a:gf"
 
 #: data/units.xml.in:3541
 msgid "Kilopond (Kilogram-Force)"
@@ -11948,9 +11940,8 @@ msgid "Kilopound-force per Square Inch (ksi)"
 msgstr "Kilolivre-force par pouce carré (ksi)"
 
 #: data/units.xml.in:3719
-#, fuzzy
 msgid "a-cr:ksi"
-msgstr "a-cr:psi"
+msgstr "a-cr:ksi"
 
 #: data/units.xml.in:3727
 msgid "Bar"
@@ -11966,7 +11957,7 @@ msgstr "Atmosphère"
 
 #: data/units.xml.in:3738
 msgid "ar:atm,atmosphere,p:atmospheres"
-msgstr ""
+msgstr "atmosphère,p:atmosphères,ar:atm,atmosphere,p:atmospheres"
 
 #: data/units.xml.in:3746
 msgid "Torr"
@@ -11974,16 +11965,15 @@ msgstr "Torr"
 
 #: data/units.xml.in:3747
 msgid "ar:Torr,torr,p:torrs"
-msgstr ""
+msgstr "ar:Torr,torr,p:torrs"
 
 #: data/units.xml.in:3755
 msgid "Meter of Mercury"
 msgstr "Mètre de mercure"
 
 #: data/units.xml.in:3756
-#, fuzzy
 msgid "ar:mHg"
-msgstr "ar:mmHg"
+msgstr "ar:mHg"
 
 #: data/units.xml.in:3766
 msgid "Millimeter of Mercury"
@@ -12011,11 +12001,11 @@ msgstr "Barye"
 
 #: data/units.xml.in:3811
 msgid "ar:Ba,barye"
-msgstr ""
+msgstr "ar:Ba,barye"
 
 #: data/units.xml.in:3819
 msgid "Meter of Water"
-msgstr "Mètre de colone d'eau"
+msgstr "Mètre de colonne d'eau"
 
 #: data/units.xml.in:3820
 msgid "ar:mWC,a:mwg,au:mH₂O"
@@ -12023,19 +12013,19 @@ msgstr "a:mCE,au:mH₂O"
 
 #: data/units.xml.in:3828
 msgid "Millimeter of Water"
-msgstr "Millimètre de colone d'eau"
+msgstr "Millimètre de colonne d'eau"
 
 #: data/units.xml.in:3837
 msgid "Centimeter of Water"
-msgstr "Centimètre de colone d'eau"
+msgstr "Centimètre de colonne d'eau"
 
 #: data/units.xml.in:3846
 msgid "Inch of Water"
-msgstr "Pouce de colone d'eau"
+msgstr "Pouce de colonne d'eau"
 
 #: data/units.xml.in:3847
 msgid "ar:inWC,a:iwg,au:inH₂O"
-msgstr ""
+msgstr "ar:inWC,a:iwg,au:inH₂O"
 
 #: data/units.xml.in:3856
 msgid "Dynamic Viscosity"
@@ -12051,7 +12041,7 @@ msgstr "Poise"
 
 #: data/units.xml.in:3875
 msgid "ar:P,poise,p:poises"
-msgstr ""
+msgstr "ar:P,poise,p:poises"
 
 #: data/units.xml.in:3884
 msgid "Centipoise"
@@ -12071,7 +12061,7 @@ msgstr "Stokes"
 
 #: data/units.xml.in:3913
 msgid "ar:St,stokes"
-msgstr ""
+msgstr "ar:St,stokes"
 
 #: data/units.xml.in:3922
 msgid "Centistokes"
@@ -12114,9 +12104,8 @@ msgid "Calorie (international table)"
 msgstr "Calorie (table internationale)"
 
 #: data/units.xml.in:4001
-#, fuzzy
 msgid "ars:cal_IT"
-msgstr "ars:cal_moyenne"
+msgstr "ars:cal_IT"
 
 #: data/units.xml.in:4009
 msgid "Calorie (thermochemical)"
@@ -12124,7 +12113,7 @@ msgstr "Calorie (thermochimique)"
 
 #: data/units.xml.in:4010
 msgid "airs:cal_th,a:cal,c:calorie,cp:calories"
-msgstr ""
+msgstr "airs:cal_th,a:cal,c:calorie,cp:calories"
 
 #: data/units.xml.in:4018
 msgid "Kilocalorie"
@@ -12136,7 +12125,7 @@ msgstr "Calorie (C majuscule)"
 
 #: data/units.xml.in:4028
 msgid "cr:Calorie,cp:Calories"
-msgstr ""
+msgstr "cr:Calorie,cp:Calories"
 
 #: data/units.xml.in:4036
 msgid "Gram of TNT"
@@ -12144,7 +12133,7 @@ msgstr "Gramme de TNT"
 
 #: data/units.xml.in:4037
 msgid "a-cr:gTNT,gramTNT"
-msgstr ""
+msgstr "a-cr:gTNT,gramTNT"
 
 #: data/units.xml.in:4045
 msgid "Ton of TNT"
@@ -12152,7 +12141,7 @@ msgstr "Tonne de TNT"
 
 #: data/units.xml.in:4046
 msgid "a-cr:tTNT,tonTNT"
-msgstr ""
+msgstr "a-cr:tTNT,tonTNT"
 
 #: data/units.xml.in:4054
 msgid "Calorie (15 degrees Celsius)"
@@ -12160,7 +12149,7 @@ msgstr "Calorie (15°C)"
 
 #: data/units.xml.in:4055
 msgid "ars:cal_fifteen"
-msgstr ""
+msgstr "ars:cal_fifteen"
 
 #: data/units.xml.in:4063
 msgid "Calorie (mean)"
@@ -12175,9 +12164,8 @@ msgid "Calorie (IUNS)"
 msgstr "Calorie (IUNS)"
 
 #: data/units.xml.in:4074
-#, fuzzy
 msgid "ars:cal_IUNS"
-msgstr "ars:cal_moyenne"
+msgstr "ars:cal_IUNS"
 
 #: data/units.xml.in:4082
 msgid "British Thermal Unit (IT)"
@@ -12185,7 +12173,7 @@ msgstr "British thermal unit (IT)"
 
 #: data/units.xml.in:4083
 msgid "ar:Btu"
-msgstr ""
+msgstr "ar:Btu"
 
 #: data/units.xml.in:4091
 msgid "Therm (IT)"
@@ -12193,7 +12181,7 @@ msgstr "Therm (IT)"
 
 #: data/units.xml.in:4092
 msgid "r:therm,p:therms,a:thm"
-msgstr ""
+msgstr "r:therm,p:therms,a:thm"
 
 #: data/units.xml.in:4100
 msgid "Therm (ISO)"
@@ -12201,7 +12189,7 @@ msgstr "Therm (ISO)"
 
 #: data/units.xml.in:4101
 msgid "r:therm_ISO,p:therms_ISO,a:thm_ISO"
-msgstr ""
+msgstr "r:therm_ISO,p:therms_ISO,a:thm_ISO"
 
 #: data/units.xml.in:4109
 msgid "Therm (U.S.)"
@@ -12209,7 +12197,7 @@ msgstr "Therm (américain)"
 
 #: data/units.xml.in:4110
 msgid "r:therm_US,p:therms_US,a:thm_US"
-msgstr ""
+msgstr "r:therm_US,p:therms_US,a:thm_US"
 
 #: data/units.xml.in:4118
 msgid "Thermie"
@@ -12217,7 +12205,7 @@ msgstr "Thermie"
 
 #: data/units.xml.in:4119
 msgid "r:thermie,p:thermies,a:th"
-msgstr ""
+msgstr "r:thermie,p:thermies,a:th"
 
 #: data/units.xml.in:4127
 msgid "Electronvolt"
@@ -12225,7 +12213,7 @@ msgstr "Électronvolt"
 
 #: data/units.xml.in:4128
 msgid "ar:eV,electronvolt,p:electronvolts"
-msgstr ""
+msgstr "électronvolt,p:électronvolts,ar:eV,electronvolt,p:electronvolts"
 
 #: data/units.xml.in:4138
 msgid "Erg"
@@ -12233,7 +12221,7 @@ msgstr "Erg"
 
 #: data/units.xml.in:4139
 msgid "r:erg,p:ergs"
-msgstr ""
+msgstr "r:erg,p:ergs"
 
 #: data/units.xml.in:4147
 msgid "Foe"
@@ -12241,7 +12229,7 @@ msgstr "Foe"
 
 #: data/units.xml.in:4148
 msgid "r:foe,p:foes"
-msgstr ""
+msgstr "r:foe,p:foes"
 
 #: data/units.xml.in:4157
 msgid "Foot-Pound Force"
@@ -12285,11 +12273,11 @@ msgstr "ar:W,watt,p:watts"
 
 #: data/units.xml.in:4264
 msgid "Horse Power"
-msgstr "Chevaux"
+msgstr "Cheval-vapeur mécanique (horsepower)"
 
 #: data/units.xml.in:4265
 msgid "ar:hp,horsepower,p:horsepowers"
-msgstr ""
+msgstr "ar:hp,horsepower,p:horsepowers"
 
 #: data/units.xml.in:4273
 msgid "Pferdestärke"
@@ -12297,7 +12285,7 @@ msgstr "Pferdestärke (cheval-vapeur)"
 
 #: data/units.xml.in:4274
 msgid "ar:PS,u:pferdestärke"
-msgstr ""
+msgstr "cheval_vapeur,p:chevaux_vapeur,ar:PS,u:pferdestärke"
 
 #: data/units.xml.in:4282
 msgid "Decibel Milliwatt"
@@ -12325,7 +12313,7 @@ msgstr "Luminosité solaire (nominale)"
 
 #: data/units.xml.in:4318
 msgid "r:solar_luminosity,au:L_☉"
-msgstr ""
+msgstr "luminosité_solaire,p:luminosités_solaires,r:solar_luminosity,au:L_☉"
 
 #: data/units.xml.in:4341
 msgid "Ton of Refrigeration"
@@ -12333,7 +12321,7 @@ msgstr "Tonne de réfrigération"
 
 #: data/units.xml.in:4342
 msgid "r:ton_refrigaration,ac:TOR"
-msgstr ""
+msgstr "r:ton_refrigaration,ac:TOR"
 
 #: data/units.xml.in:4351
 msgid "Entropy"
@@ -12409,7 +12397,7 @@ msgstr "Becquerel"
 
 #: data/units.xml.in:4516
 msgid "ar:Bq,becquerel,p:becquerels"
-msgstr ""
+msgstr "ar:Bq,becquerel,p:becquerels"
 
 #: data/units.xml.in:4524
 msgid "Curie"
@@ -12417,7 +12405,7 @@ msgstr "Curie"
 
 #: data/units.xml.in:4525
 msgid "ar:Ci,curie,p:curies"
-msgstr ""
+msgstr "ar:Ci,curie,p:curies"
 
 #: data/units.xml.in:4533
 msgid "Rutherford"
@@ -12425,7 +12413,7 @@ msgstr "Rutherford"
 
 #: data/units.xml.in:4534
 msgid "ar:Rd,rutherford,p:rutherfords"
-msgstr ""
+msgstr "ar:Rd,rutherford,p:rutherfords"
 
 #: data/units.xml.in:4542
 msgid "Absorbed Dose"
@@ -12437,16 +12425,15 @@ msgstr "Gray"
 
 #: data/units.xml.in:4546
 msgid "ar:Gy,gray,p:grays"
-msgstr ""
+msgstr "ar:Gy,gray,p:grays"
 
 #: data/units.xml.in:4554
 msgid "Rad"
 msgstr "Rad"
 
 #: data/units.xml.in:4555
-#, fuzzy
 msgid "rs:rad_radioactivity"
-msgstr "Radioactivité"
+msgstr "rs:rad_radioactivity"
 
 #: data/units.xml.in:4563
 msgid "Erg per Gram"
@@ -12462,7 +12449,7 @@ msgstr "Sievert"
 
 #: data/units.xml.in:4582
 msgid "ar:Sv,sievert,p:sieverts"
-msgstr ""
+msgstr "ar:Sv,sievert,p:sieverts"
 
 #: data/units.xml.in:4591
 msgid "Roentgen Equivalent Man (Rem)"
@@ -12470,7 +12457,7 @@ msgstr "Équivalent röntgen homme (rem)"
 
 #: data/units.xml.in:4592
 msgid "ros:rem_radioactivity,a:rem"
-msgstr ""
+msgstr "ros:rem_radioactivity,a:rem"
 
 #: data/units.xml.in:4601
 msgid "Millirem"
@@ -12490,7 +12477,7 @@ msgstr "Röntgen"
 
 #: data/units.xml.in:4629
 msgid "ar:R,roentgen,röntgen,p:roentgens,p:röntgens"
-msgstr ""
+msgstr "ar:R,röntgen,p:röntgens,roentgen,p:roentgens"
 
 #: data/units.xml.in:4638
 msgid "Absorbed Dose Rate"
@@ -12514,7 +12501,7 @@ msgstr "Néper"
 
 #: data/units.xml.in:4675
 msgid "ar:Np,neper,p:nepers"
-msgstr ""
+msgstr "néper,p:népers,ar:Np,neper,p:nepers"
 
 #: data/units.xml.in:4678
 msgid "Bel"
@@ -12522,7 +12509,7 @@ msgstr "Bel"
 
 #: data/units.xml.in:4679
 msgid "r:bel,p:bels"
-msgstr ""
+msgstr "r:bel,p:bels"
 
 #: data/units.xml.in:4687
 msgid "Decibel"
@@ -12542,16 +12529,15 @@ msgstr "Bit (chiffre binaire)"
 
 #: data/units.xml.in:4700
 msgid "r:bit,p:bits,shannon,p:shannons,c:Sh,binary_digit,p:binary_digits"
-msgstr ""
+msgstr "r:bit,p:bits,shannon,p:shannons,c:Sh,binary_digit,p:binary_digits"
 
 #: data/units.xml.in:4704
 msgid "Nat"
 msgstr "Nat"
 
 #: data/units.xml.in:4705
-#, fuzzy
 msgid "r:nat,p:nats"
-msgstr "ar:W,watt,p:watts"
+msgstr "r:nat,p:nats"
 
 #: data/units.xml.in:4713
 msgid "Trit (Ternary Digit)"
@@ -12560,6 +12546,7 @@ msgstr "Trit (chiffre ternaire)"
 #: data/units.xml.in:4714
 msgid "r:trit,p:trits,trinary_digit,p:trinary_digits,ternary_digit,p:ternary_digits"
 msgstr ""
+"r:trit,p:trits,trinary_digit,p:trinary_digits,ternary_digit,p:ternary_digits"
 
 #: data/units.xml.in:4722
 msgid "Octal Digit"
@@ -12567,7 +12554,7 @@ msgstr "Chiffre octal"
 
 #: data/units.xml.in:4723
 msgid "r:octal_digit,p:octal_digits"
-msgstr ""
+msgstr "r:octal_digit,p:octal_digits"
 
 #: data/units.xml.in:4731
 msgid "Hartley (Decimal Digit)"
@@ -12575,7 +12562,7 @@ msgstr "Hartley (chiffre décimal)"
 
 #: data/units.xml.in:4732
 msgid "r:hartley,p:hartleys,a:Hart,dit,p:dits,decimal_digit,p:decimal_digits"
-msgstr ""
+msgstr "r:hartley,p:hartleys,a:Hart,dit,p:dits,decimal_digit,p:decimal_digits"
 
 #: data/units.xml.in:4740
 msgid "Byte (8-bit)"
@@ -12583,7 +12570,7 @@ msgstr "Octet (8 bits)"
 
 #: data/units.xml.in:4741
 msgid "r:byte,a:B,p:bytes,octet,p:octets,a:o"
-msgstr ""
+msgstr "octet,p:octets,a:o,r:byte,p:bytes,a:B"
 
 #: data/units.xml.in:4750
 msgid "Nibble (Hexadecimal Digit)"
@@ -12592,6 +12579,7 @@ msgstr "Quartet (chiffre hexadécimal)"
 #: data/units.xml.in:4751
 msgid "r:nibble,p:nibbles,nybble,p:nybbles,semioctet,p:semioctets,hex_digit,p:hex_digits,hexadecimal_digit,p:hexadecimal_digits"
 msgstr ""
+"quartet,p:quartets,r:nibble,p:nibbles,nybble,p:nybbles,semioctet,p:semioctets,hex_digit,p:hex_digits,hexadecimal_digit,p:hexadecimal_digits"
 
 #: data/units.xml.in:4759
 msgid "Tribble"
@@ -12599,25 +12587,23 @@ msgstr "Tribble"
 
 #: data/units.xml.in:4760
 msgid "r:tribble,p:tribbles"
-msgstr ""
+msgstr "r:tribble,p:tribbles"
 
 #: data/units.xml.in:4768
 msgid "Nonet"
 msgstr "Nonet"
 
 #: data/units.xml.in:4769
-#, fuzzy
 msgid "r:nonet,p:nonets"
-msgstr "ar:N,newton,p:newtons"
+msgstr "r:nonet,p:nonets"
 
 #: data/units.xml.in:4777
 msgid "Declet"
 msgstr "Declet"
 
 #: data/units.xml.in:4778
-#, fuzzy
 msgid "r:declet,p:declets"
-msgstr "r:centeuro,p:centseuro"
+msgstr "r:declet,p:declets"
 
 #: data/units.xml.in:4786
 msgid "Word (16-bit)"
@@ -12625,7 +12611,7 @@ msgstr "Mot (16 bits)"
 
 #: data/units.xml.in:4787
 msgid "r:word,p:words"
-msgstr ""
+msgstr "mot,p:mots,r:word,p:words"
 
 #: data/units.xml.in:4795
 msgid "Kilobyte"
@@ -12719,7 +12705,7 @@ msgstr ""
 
 #: data/units.xml.in:4962
 msgid "ar:pt,a:pts,point,p:points,as:bp_tex,ao:tex_bp"
-msgstr ""
+msgstr "ar:pt,a:pts,point,p:points,as:bp_tex,ao:tex_bp"
 
 #: data/units.xml.in:4970
 msgid "TeX Point"
@@ -12727,7 +12713,7 @@ msgstr "Point TeX"
 
 #: data/units.xml.in:4971
 msgid "r:tex_point,as:pt_TeX,ao:tex_pt,p:tex_points"
-msgstr ""
+msgstr "r:tex_point,as:pt_TeX,ao:tex_pt,p:tex_points"
 
 #: data/units.xml.in:4979
 msgid "TeX Scaled Point"
@@ -12735,7 +12721,7 @@ msgstr "Point TeX mis à l'échelle"
 
 #: data/units.xml.in:4980
 msgid "r:tex_scaled_point,as:sp_TeX,ao:tex_sp,p:tex_scaled_points"
-msgstr ""
+msgstr "r:tex_scaled_point,as:sp_TeX,ao:tex_sp,p:tex_scaled_points"
 
 #: data/units.xml.in:4988
 msgid "PostScript Pica"
@@ -12743,7 +12729,7 @@ msgstr "Pica PostScript"
 
 #: data/units.xml.in:4989
 msgid "r:pica,p:picas"
-msgstr ""
+msgstr "r:pica,p:picas"
 
 #: data/units.xml.in:4997
 msgid "Twip"
@@ -12751,16 +12737,15 @@ msgstr "Twip"
 
 #: data/units.xml.in:4998
 msgid "r:twip,p:twips"
-msgstr ""
+msgstr "r:twip,p:twips"
 
 #: data/units.xml.in:5006
 msgid "Agate"
 msgstr "Agate"
 
 #: data/units.xml.in:5007
-#, fuzzy
 msgid "r:agate,p:agates"
-msgstr "ar:a,are,p:ares"
+msgstr "r:agate,p:agates"
 
 #: data/units.xml.in:5015
 msgid "Johnson Pica"
@@ -12784,7 +12769,7 @@ msgstr "Nouveau point Didot"
 
 #: data/units.xml.in:5034
 msgid "r:new_didot"
-msgstr ""
+msgstr "r:new_didot"
 
 #: data/units.xml.in:5042
 msgid "Didot Point"
