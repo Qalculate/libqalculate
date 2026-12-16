@@ -2895,9 +2895,8 @@ msgid "Colon Function (number sequence vector)"
 msgstr ""
 
 #: data/functions.xml.in:40
-#, fuzzy
 msgid "r:colon"
-msgstr "r:column"
+msgstr "r:colon"
 
 #: data/functions.xml.in:42
 #, fuzzy
@@ -2965,9 +2964,8 @@ msgid "Flip"
 msgstr ""
 
 #: data/functions.xml.in:79
-#, fuzzy
 msgid "r:flip"
-msgstr "r:floor"
+msgstr "r:flip"
 
 #: data/functions.xml.in:80
 msgid ""
@@ -2991,9 +2989,8 @@ msgid "Circular Vector Shift"
 msgstr ""
 
 #: data/functions.xml.in:91
-#, fuzzy
 msgid "r:circshift"
-msgstr "r:shift"
+msgstr "r:circshift"
 
 #: data/functions.xml.in:97 data/functions.xml.in:3814
 #: data/functions.xml.in:3842
@@ -3006,9 +3003,8 @@ msgid "Reshape Matrix"
 msgstr "Matrice"
 
 #: data/functions.xml.in:105
-#, fuzzy
 msgid "r:reshape"
-msgstr "r:replace"
+msgstr "r:reshape"
 
 #: data/functions.xml.in:111 data/functions.xml.in:155
 #: data/functions.xml.in:216
@@ -3025,9 +3021,8 @@ msgid "Vector Part"
 msgstr "Partie du vecteur"
 
 #: data/functions.xml.in:119
-#, fuzzy
 msgid "r:slice,r:limits"
-msgstr "r:limits"
+msgstr "r:slice,r:limits"
 
 #: data/functions.xml.in:120
 msgid ""
@@ -3059,9 +3054,8 @@ msgid "Combine Vectors"
 msgstr "Combiner vecteurs"
 
 #: data/functions.xml.in:141
-#, fuzzy
 msgid "r:combine,r:mergevectors"
-msgstr "r:mergevectors"
+msgstr "r:combine,r:mergevectors"
 
 #: data/functions.xml.in:142
 msgid "Returns a vector with the elements from multiple vectors."
@@ -3130,9 +3124,8 @@ msgstr "Partie de la matrice"
 
 #. Matrix area
 #: data/functions.xml.in:175
-#, fuzzy
 msgid "r:part,r:area"
-msgstr "r:area"
+msgstr "r:part,r:area"
 
 #: data/functions.xml.in:176
 msgid "Returns a part of a matrix."
@@ -3159,9 +3152,8 @@ msgid "Replace Part of Matrix"
 msgstr "Remplacer une partie de la matrice"
 
 #: data/functions.xml.in:195
-#, fuzzy
 msgid "r:replacePart"
-msgstr "r:replace"
+msgstr "r:replacePart"
 
 #: data/functions.xml.in:200
 #, fuzzy
@@ -3443,7 +3435,7 @@ msgstr "Rang de la matrice"
 
 #: data/functions.xml.in:377
 msgid "ra:rk"
-msgstr ""
+msgstr "ra:rk"
 
 #: data/functions.xml.in:383
 msgid "Reduced Row Echelon Form"
@@ -3513,9 +3505,8 @@ msgid "Dot Product"
 msgstr "Produit scalaire"
 
 #: data/functions.xml.in:434
-#, fuzzy
 msgid "r:dot"
-msgstr "r:dof"
+msgstr "r:dot"
 
 #: data/functions.xml.in:435
 #, fuzzy
@@ -3566,9 +3557,8 @@ msgid "Element-wise Power"
 msgstr "Éléments"
 
 #: data/functions.xml.in:465
-#, fuzzy
 msgid "r:pow,r:raise,power"
-msgstr "r:rood,p:roods"
+msgstr "r:pow,r:raise,power"
 
 #: data/functions.xml.in:467 data/functions.xml.in:1071
 #: data/functions.xml.in:1084 data/functions.xml.in:1149
@@ -3602,7 +3592,7 @@ msgstr ""
 
 #: data/functions.xml.in:489
 msgid "r:triple_product,triple"
-msgstr ""
+msgstr "r:triple_product,triple"
 
 #: data/functions.xml.in:490
 #, fuzzy
@@ -3620,7 +3610,7 @@ msgstr "Produit de Kronecker"
 
 #: data/functions.xml.in:507
 msgid "r:kron"
-msgstr ""
+msgstr "r:kron"
 
 #: data/functions.xml.in:516
 #, fuzzy
@@ -3629,10 +3619,8 @@ msgid "Set Intersection"
 msgstr "Méthode de Romberg"
 
 #: data/functions.xml.in:517
-#, fuzzy
-#| msgid "r:intrate"
 msgid "r:intersect"
-msgstr "r:intrate"
+msgstr "r:intersect"
 
 #: data/functions.xml.in:518
 #, fuzzy
@@ -3654,9 +3642,8 @@ msgid "Set Difference"
 msgstr "Différentielle"
 
 #: data/functions.xml.in:531
-#, fuzzy
 msgid "r:setdiff"
-msgstr "r:bitrot"
+msgstr "r:setdiff"
 
 #: data/functions.xml.in:532
 #, fuzzy
@@ -3672,7 +3659,7 @@ msgstr ""
 
 #: data/functions.xml.in:545
 msgid "r:unique"
-msgstr ""
+msgstr "r:unique"
 
 #: data/functions.xml.in:546
 #, fuzzy
@@ -3685,10 +3672,8 @@ msgid "Count Occurrences"
 msgstr ""
 
 #: data/functions.xml.in:553
-#, fuzzy
-#| msgid "r:cot"
 msgid "r:count"
-msgstr "r:cot"
+msgstr "r:count"
 
 #: data/functions.xml.in:554
 #, fuzzy
@@ -3702,10 +3687,8 @@ msgid "Set Union"
 msgstr "Ensemble de chiffres"
 
 #: data/functions.xml.in:564
-#, fuzzy
-#| msgid "r:uncertainty"
 msgid "r:union"
-msgstr "r:uncertainty"
+msgstr "r:union"
 
 #: data/functions.xml.in:565
 #, fuzzy
@@ -3722,10 +3705,8 @@ msgid "Is Member"
 msgstr "Nombre"
 
 #: data/functions.xml.in:578
-#, fuzzy
-#| msgid "r:isNumber"
 msgid "r:isMember"
-msgstr "r:isNumber"
+msgstr "r:isMember"
 
 #: data/functions.xml.in:579
 msgid ""
@@ -3739,10 +3720,8 @@ msgid "Is Subset"
 msgstr ""
 
 #: data/functions.xml.in:592
-#, fuzzy
-#| msgid "r:isNumber"
 msgid "r:isSubset"
-msgstr "r:isNumber"
+msgstr "r:isSubset"
 
 #: data/functions.xml.in:593
 msgid ""
@@ -3761,10 +3740,8 @@ msgid "Symmetric Set Difference"
 msgstr ""
 
 #: data/functions.xml.in:609
-#, fuzzy
-#| msgid "r:select"
 msgid "r:setxor"
-msgstr "r:select"
+msgstr "r:setxor"
 
 #: data/functions.xml.in:610
 #, fuzzy
@@ -4028,18 +4005,16 @@ msgid ""
 msgstr ""
 
 #: data/functions.xml.in:781
-#, fuzzy
 msgid "r:powmod,power_mod"
-msgstr "r:rood,p:roods"
+msgstr "r:powmod,power_mod"
 
 #: data/functions.xml.in:793
 msgid "Parallel Sum"
 msgstr "Somme paralléle"
 
 #: data/functions.xml.in:794
-#, fuzzy
 msgid "r:parallel"
-msgstr "r:parallelogram"
+msgstr "r:parallel"
 
 #: data/functions.xml.in:797
 msgid "Integer Division"
@@ -4157,9 +4132,8 @@ msgid "Nth Prime Number"
 msgstr "Nombre premier n-ième"
 
 #: data/functions.xml.in:916
-#, fuzzy
 msgid "r:nthprime"
-msgstr "r:rectprism"
+msgstr "r:nthprime"
 
 #: data/functions.xml.in:918 data/functions.xml.in:1017
 #: data/functions.xml.in:1038
@@ -4181,7 +4155,7 @@ msgstr ""
 
 #: data/functions.xml.in:924
 msgid "r:primePi,ou:primeπ,o:prime_pi"
-msgstr ""
+msgstr "r:primePi,ou:primeπ,o:prime_pi"
 
 #: data/functions.xml.in:930
 msgid "Next Prime Number"
@@ -4196,9 +4170,8 @@ msgstr ""
 "colonnes."
 
 #: data/functions.xml.in:932
-#, fuzzy
 msgid "r:nextprime"
-msgstr "r:rectprism"
+msgstr "r:nextprime"
 
 #: data/functions.xml.in:938
 msgid "Previous Prime Number"
@@ -4214,18 +4187,16 @@ msgstr ""
 "colonnes."
 
 #: data/functions.xml.in:941
-#, fuzzy
 msgid "r:prevprime"
-msgstr "r:rect_perimeter"
+msgstr "r:prevprime"
 
 #: data/functions.xml.in:947
 msgid "Is Prime Number"
 msgstr "Est un nombre premier"
 
 #: data/functions.xml.in:948
-#, fuzzy
 msgid "r:isprime"
-msgstr "r:ispmt"
+msgstr "r:isprime"
 
 #: data/functions.xml.in:954
 msgid "Prime Numbers Less Than or Equal"
@@ -4241,9 +4212,8 @@ msgstr ""
 "atteindre un valeur désirée."
 
 #: data/functions.xml.in:956
-#, fuzzy
 msgid "r:primes"
-msgstr "r:pricedisc"
+msgstr "r:primes"
 
 #: data/functions.xml.in:963
 msgid "Greatest Common Divisor"
@@ -4251,7 +4221,7 @@ msgstr "Plus grand diviseur commun"
 
 #: data/functions.xml.in:964
 msgid "rc:gcd,c:GCD,c:gcf,c:GCF,c:hcf,c:HCF"
-msgstr ""
+msgstr "rc:gcd,c:GCD,c:gcf,c:GCF,c:hcf,c:HCF"
 
 #: data/functions.xml.in:966 data/functions.xml.in:979
 #: data/functions.xml.in:3790 data/functions.xml.in:3800
@@ -4281,9 +4251,8 @@ msgid "Divisors"
 msgstr "Diviseurs"
 
 #: data/functions.xml.in:990
-#, fuzzy
 msgid "r:divisors"
-msgstr "r:div"
+msgstr "r:divisors"
 
 #: data/functions.xml.in:996
 #, fuzzy
@@ -4291,9 +4260,8 @@ msgid "Factors"
 msgstr "Facteur 1"
 
 #: data/functions.xml.in:997
-#, fuzzy
 msgid "r:factor"
-msgstr "r:cofactor"
+msgstr "r:factor"
 
 #: data/functions.xml.in:998
 msgid ""
@@ -4363,9 +4331,8 @@ msgid "Multiples"
 msgstr "Multiplier"
 
 #: data/functions.xml.in:1044
-#, fuzzy
 msgid "r:multiples"
-msgstr "r:multisolve"
+msgstr "r:multiples"
 
 #: data/functions.xml.in:1045
 #, fuzzy
@@ -4378,7 +4345,7 @@ msgstr ""
 
 #: data/functions.xml.in:1064
 msgid "r:digitSum"
-msgstr ""
+msgstr "r:digitSum"
 
 #: data/functions.xml.in:1076
 msgid "Digital Root"
@@ -4386,7 +4353,7 @@ msgstr ""
 
 #: data/functions.xml.in:1077
 msgid "r:digitalRoot"
-msgstr ""
+msgstr "r:digitalRoot"
 
 #: data/functions.xml.in:1089 data/functions.xml.in:1090
 msgid "Rounding"
@@ -4467,9 +4434,8 @@ msgid "Integer Digits"
 msgstr "Division d'entier"
 
 #: data/functions.xml.in:1144
-#, fuzzy
 msgid "r:integerDigits"
-msgstr "r:isInteger"
+msgstr "r:integerDigits"
 
 #: data/functions.xml.in:1152 data/functions.xml.in:4436
 #: data/functions.xml.in:4447 data/functions.xml.in:4462
@@ -4483,9 +4449,8 @@ msgid "Get Digit"
 msgstr "Octal"
 
 #: data/functions.xml.in:1157
-#, fuzzy
 msgid "r:digitGet,numberDigit"
-msgstr "r:isInteger"
+msgstr "r:digitGet,numberDigit"
 
 #: data/functions.xml.in:1158
 msgid ""
@@ -4506,7 +4471,7 @@ msgstr "Ensemble de chiffres"
 
 #: data/functions.xml.in:1171
 msgid "r:digitSet"
-msgstr ""
+msgstr "r:digitSet"
 
 #: data/functions.xml.in:1172
 msgid ""
@@ -4519,9 +4484,8 @@ msgid "Clip"
 msgstr ""
 
 #: data/functions.xml.in:1188
-#, fuzzy
 msgid "r:clip"
-msgstr "r:classe"
+msgstr "r:clip"
 
 #: data/functions.xml.in:1189
 msgid ""
@@ -4854,7 +4818,7 @@ msgstr "Symbole de Kronecker"
 
 #: data/functions.xml.in:1405
 msgid "r:kronecker,kronecker_delta"
-msgstr ""
+msgstr "r:kronecker,kronecker_delta"
 
 #: data/functions.xml.in:1406
 msgid "Returns 0 if i != j and 1 if i = j."
@@ -5046,9 +5010,8 @@ msgid "All Roots"
 msgstr "r:root"
 
 #: data/functions.xml.in:1555
-#, fuzzy
 msgid "r:allroots"
-msgstr "r:root"
+msgstr "r:allroots"
 
 #: data/functions.xml.in:1565 data/functions.xml.in:4392
 msgid "Square"
@@ -5114,9 +5077,8 @@ msgid "Power Tower"
 msgstr "Chevaux"
 
 #: data/functions.xml.in:1615
-#, fuzzy
 msgid "r:powertower"
-msgstr "r:rood,p:roods"
+msgstr "r:powertower"
 
 #: data/functions.xml.in:1625
 msgid "Base-2 Logarithm"
@@ -5124,7 +5086,7 @@ msgstr "Logarithme en base 2"
 
 #: data/functions.xml.in:1626
 msgid "rs:log2,lb,o:log_2"
-msgstr ""
+msgstr "rs:log2,lb,o:log_2"
 
 #: data/functions.xml.in:1635
 msgid "Base-10 Logarithm"
@@ -5132,7 +5094,7 @@ msgstr "Logarithme en base 10"
 
 #: data/functions.xml.in:1636
 msgid "rs:log10,lg,o:log_10"
-msgstr ""
+msgstr "rs:log10,lg,o:log_10"
 
 #: data/functions.xml.in:1645
 msgid "2 raised to the power X"
@@ -5559,7 +5521,7 @@ msgstr ""
 
 #: data/functions.xml.in:1964
 msgid "r:geodistance,gpsdistance"
-msgstr ""
+msgstr "r:geodistance,gpsdistance"
 
 #: data/functions.xml.in:1965
 msgid ""
@@ -5596,7 +5558,7 @@ msgstr ""
 
 #: data/functions.xml.in:1981
 msgid "r:qFormat"
-msgstr ""
+msgstr "r:qFormat"
 
 #: data/functions.xml.in:1984
 msgid ""
@@ -5625,18 +5587,16 @@ msgid "Q Format Error (Fixed Point)"
 msgstr ""
 
 #: data/functions.xml.in:2003
-#, fuzzy
 msgid "r:qError"
-msgstr "r:error"
+msgstr "r:qError"
 
 #: data/functions.xml.in:2019
 msgid "Body Mass Index (BMI)"
 msgstr "Indice de masse corporelle (IMC)"
 
 #: data/functions.xml.in:2020
-#, fuzzy
 msgid "r:bmi"
-msgstr "-r:bmi"
+msgstr "r:bmi"
 
 #: data/functions.xml.in:2021
 msgid ""
@@ -5708,9 +5668,8 @@ msgid "RAM Latency"
 msgstr ""
 
 #: data/functions.xml.in:2062
-#, fuzzy
 msgid "r:ramlatency"
-msgstr "Devise"
+msgstr "r:ramlatency"
 
 #: data/functions.xml.in:2066
 #, fuzzy
@@ -5805,10 +5764,8 @@ msgid "Drill Bit Size"
 msgstr ""
 
 #: data/functions.xml.in:2121
-#, fuzzy
-#| msgid "-r:quadrillion"
 msgid "r:drillbit"
-msgstr "trilliard"
+msgstr "r:drillbit"
 
 #: data/functions.xml.in:2122
 msgid ""
@@ -5836,9 +5793,8 @@ msgid "Sum (total)"
 msgstr "Somme (total)"
 
 #: data/functions.xml.in:2138
-#, fuzzy
 msgid "r:total,r:add"
-msgstr "r:total"
+msgstr "r:total,r:add"
 
 #: data/functions.xml.in:2140 data/functions.xml.in:2187
 #: data/functions.xml.in:2195 data/functions.xml.in:2203
@@ -6266,9 +6222,8 @@ msgid "Simple Linear Fit"
 msgstr ""
 
 #: data/functions.xml.in:2528
-#, fuzzy
 msgid "r:linearfit"
-msgstr "r:linearfunction"
+msgstr "r:linearfit"
 
 #: data/functions.xml.in:2529
 msgid ""
@@ -6297,9 +6252,8 @@ msgid "Quadratic Fit"
 msgstr "Moyenne quadratique (RMS)"
 
 #: data/functions.xml.in:2543
-#, fuzzy
 msgid "r:quadraticfit"
-msgstr "r:quartile"
+msgstr "r:quadraticfit"
 
 #: data/functions.xml.in:2544
 msgid ""
@@ -6315,9 +6269,8 @@ msgid "Cubic Fit"
 msgstr "Mètre cube"
 
 #: data/functions.xml.in:2559
-#, fuzzy
 msgid "r:cubicfit"
-msgstr "r:cube"
+msgstr "r:cubicfit"
 
 #: data/functions.xml.in:2560
 msgid ""
@@ -6336,9 +6289,8 @@ msgid "Pearson's Correlation Coefficient"
 msgstr "Coefficient de corrélation de Pearson"
 
 #: data/functions.xml.in:2578
-#, fuzzy
 msgid "r:pearson,r:correl,r:cor"
-msgstr "r:pearson,r:correl"
+msgstr "r:pearson,r:correl,r:cor"
 
 #: data/functions.xml.in:2588
 msgid "Spearman's Rho"
@@ -6507,9 +6459,8 @@ msgid "Inverse Normal Cumulative Distribution"
 msgstr "Loi normale"
 
 #: data/functions.xml.in:2721
-#, fuzzy
 msgid "r:normdistinv"
-msgstr "r:normdist"
+msgstr "r:normdistinv"
 
 #: data/functions.xml.in:2737
 msgid "Pareto Distribution"
@@ -6610,10 +6561,8 @@ msgid "Gamma Distribution"
 msgstr "Loi Gamma"
 
 #: data/functions.xml.in:2809
-#, fuzzy
-#| msgid "r:gamma"
 msgid "r:gammadist"
-msgstr "r:gamma"
+msgstr "r:gammadist"
 
 #: data/functions.xml.in:2810
 #, fuzzy
@@ -6641,10 +6590,8 @@ msgid "Chi-Square Distribution"
 msgstr "Loi du chi carré"
 
 #: data/functions.xml.in:2830
-#, fuzzy
-#| msgid "r:tdist"
 msgid "r:chisqdist"
-msgstr "r:tdist"
+msgstr "r:chisqdist"
 
 #: data/functions.xml.in:2831
 #, fuzzy
@@ -6668,19 +6615,16 @@ msgid "Inverse of Chi-Square Cumulative Distribution"
 msgstr "Loi du chi carré"
 
 #: data/functions.xml.in:2847
-#, fuzzy
 msgid "r:chisqdistinv"
-msgstr "r:tdist"
+msgstr "r:chisqdistinv"
 
 #: data/functions.xml.in:2861
 msgid "Weibull Distribution"
 msgstr "Loi de Weibull"
 
 #: data/functions.xml.in:2862
-#, fuzzy
-#| msgid "r:betadist"
 msgid "r:weibulldist"
-msgstr "r:betadist"
+msgstr "r:weibulldist"
 
 #: data/functions.xml.in:2863
 #, fuzzy
@@ -6705,7 +6649,7 @@ msgstr "Loi normale"
 
 #: data/functions.xml.in:2883
 msgid "r:wblinv"
-msgstr ""
+msgstr "r:wblinv"
 
 #: data/functions.xml.in:2900
 msgid "Beta Distribution"
@@ -6761,9 +6705,8 @@ msgid "Inverse Cumulative Student's t-distribution"
 msgstr "Loi de Student"
 
 #: data/functions.xml.in:2939
-#, fuzzy
 msgid "r:tdistinv"
-msgstr "r:tdist"
+msgstr "r:tdistinv"
 
 #: data/functions.xml.in:2953
 msgid "F-distribution"
@@ -6799,19 +6742,16 @@ msgid "Inverse Cumulative F-distribution"
 msgstr "Loi normale"
 
 #: data/functions.xml.in:2975
-#, fuzzy
 msgid "r:fdistinv"
-msgstr "r:fdist"
+msgstr "r:fdistinv"
 
 #: data/functions.xml.in:2993
 msgid "Cauchy Distribution"
 msgstr "Loi de Cauchy"
 
 #: data/functions.xml.in:2994
-#, fuzzy
-#| msgid "r:betadist"
 msgid "r:cauchydist"
-msgstr "r:betadist"
+msgstr "r:cauchydist"
 
 #: data/functions.xml.in:2995
 #, fuzzy
@@ -6962,7 +6902,7 @@ msgstr ""
 
 #: data/functions.xml.in:3095
 msgid "r:ymd"
-msgstr ""
+msgstr "r:ymd"
 
 #: data/functions.xml.in:3096
 msgid ""
@@ -7184,10 +7124,8 @@ msgid "Days in Month"
 msgstr "Jours du mois"
 
 #: data/functions.xml.in:3248
-#, fuzzy
-#| msgid "Days in Month"
 msgid "r:daysInMonth"
-msgstr "Jours du mois"
+msgstr "r:daysInMonth"
 
 #: data/functions.xml.in:3258 data/variables.xml.in:926
 msgid "Utilities"
@@ -7249,10 +7187,8 @@ msgid "Lower Endpoint (interval)"
 msgstr "Limite inférieure (intervalle)"
 
 #: data/functions.xml.in:3291
-#, fuzzy
-#| msgid "Lower endpoint"
 msgid "r:lowerEndpoint"
-msgstr "Limite inférieure"
+msgstr "r:lowerEndpoint"
 
 #: data/functions.xml.in:3292
 #, fuzzy
@@ -7264,10 +7200,8 @@ msgid "Upper Endpoint (interval)"
 msgstr "Limite supérieure (intervalle)"
 
 #: data/functions.xml.in:3299
-#, fuzzy
-#| msgid "Upper endpoint"
 msgid "r:upperEndpoint"
-msgstr "Limite supérieure"
+msgstr "r:upperEndpoint"
 
 #: data/functions.xml.in:3300
 #, fuzzy
@@ -7280,7 +7214,7 @@ msgstr "Point central (intervalle)"
 
 #: data/functions.xml.in:3307
 msgid "r:midpoint,valuePart"
-msgstr ""
+msgstr "r:midpoint,valuePart"
 
 #: data/functions.xml.in:3308
 msgid ""
@@ -7293,10 +7227,8 @@ msgid "Get Uncertainty"
 msgstr "Récupérer les incertitudes"
 
 #: data/functions.xml.in:3315
-#, fuzzy
-#| msgid "r:error"
 msgid "r:errorPart"
-msgstr "r:error"
+msgstr "r:errorPart"
 
 #: data/functions.xml.in:3316
 #, fuzzy
@@ -7382,10 +7314,8 @@ msgid "Concatenate Strings"
 msgstr "Concaténer les chaînes"
 
 #: data/functions.xml.in:3372
-#, fuzzy
-#| msgid "r:concatenate"
 msgid "r:concatenate,strcat"
-msgstr "r:concatenate"
+msgstr "r:concatenate,strcat"
 
 #: data/functions.xml.in:3374
 msgid "Text string 1"
@@ -7402,10 +7332,8 @@ msgid "Convert to String"
 msgstr "Concaténer les chaînes"
 
 #: data/functions.xml.in:3382
-#, fuzzy
-#| msgid "r:stderr"
 msgid "r:string"
-msgstr "r:stderr"
+msgstr "r:string"
 
 #: data/functions.xml.in:3391
 #, fuzzy
@@ -7414,10 +7342,8 @@ msgid "Convert to Characters Vector"
 msgstr "Convertir une matrice en vecteur"
 
 #: data/functions.xml.in:3393
-#, fuzzy
-#| msgid "Character"
 msgid "r:characters"
-msgstr "Caractère"
+msgstr "r:characters"
 
 #: data/functions.xml.in:3395
 msgid "Text string"
@@ -7584,7 +7510,7 @@ msgstr "Retourne un vecteur avec les éléments de plusieurs vecteurs."
 
 #: data/functions.xml.in:3516
 msgid "r:find"
-msgstr ""
+msgstr "r:find"
 
 #: data/functions.xml.in:3530
 #, fuzzy
@@ -7830,9 +7756,8 @@ msgid "External Command"
 msgstr ""
 
 #: data/functions.xml.in:3682
-#, fuzzy
 msgid "r:command"
-msgstr "r:compound"
+msgstr "r:command"
 
 #: data/functions.xml.in:3684
 #, fuzzy
@@ -7844,9 +7769,8 @@ msgid "LaTeX"
 msgstr ""
 
 #: data/functions.xml.in:3692
-#, fuzzy
 msgid "r:latex"
-msgstr "Devise"
+msgstr "r:latex"
 
 #: data/functions.xml.in:3693
 msgid ""
@@ -7893,19 +7817,16 @@ msgid "For Each Element...Do"
 msgstr ""
 
 #: data/functions.xml.in:3733
-#, fuzzy
 msgid "r:foreach"
-msgstr "r:for"
+msgstr "r:foreach"
 
 #: data/functions.xml.in:3752
 msgid "While...Do"
 msgstr ""
 
 #: data/functions.xml.in:3753
-#, fuzzy
-#| msgid "Chile"
 msgid "r:while"
-msgstr "Chili"
+msgstr "r:while"
 
 #: data/functions.xml.in:3757
 #, fuzzy
@@ -8034,9 +7955,8 @@ msgid ""
 msgstr ""
 
 #: data/functions.xml.in:3855
-#, fuzzy
 msgid "r:bitset"
-msgstr "r:bitrot"
+msgstr "r:bitset"
 
 #: data/functions.xml.in:3873
 #, fuzzy
@@ -8052,9 +7972,8 @@ msgid ""
 msgstr ""
 
 #: data/functions.xml.in:3876
-#, fuzzy
 msgid "r:setbits"
-msgstr "r:bitrot"
+msgstr "r:setbits"
 
 #: data/functions.xml.in:3881
 #, fuzzy
@@ -8080,9 +7999,8 @@ msgid ""
 msgstr ""
 
 #: data/functions.xml.in:3900
-#, fuzzy
 msgid "r:bitget"
-msgstr "r:bitrot"
+msgstr "r:bitget"
 
 #: data/functions.xml.in:3912
 #, fuzzy
@@ -8100,10 +8018,8 @@ msgstr ""
 "atteindre un valeur désirée."
 
 #: data/functions.xml.in:3915
-#, fuzzy
-#| msgid "r:cot"
 msgid "r:popCount"
-msgstr "r:cot"
+msgstr "r:popCount"
 
 #: data/functions.xml.in:3922
 msgid "Algebra"
@@ -8219,9 +8135,8 @@ msgid "Solve using Newton's Method"
 msgstr ""
 
 #: data/functions.xml.in:3996
-#, fuzzy
 msgid "r:newtonsolve"
-msgstr "r:solve"
+msgstr "r:newtonsolve"
 
 #: data/functions.xml.in:4001
 #, fuzzy
@@ -8243,9 +8158,8 @@ msgid "Solve using Secant Method"
 msgstr ""
 
 #: data/functions.xml.in:4015
-#, fuzzy
 msgid "r:secantsolve"
-msgstr "r:solve"
+msgstr "r:secantsolve"
 
 #: data/functions.xml.in:4020
 #, fuzzy
@@ -8408,9 +8322,8 @@ msgid "Limit with Multiple Variables"
 msgstr "Résoudre variables multiples"
 
 #: data/functions.xml.in:4170
-#, fuzzy
 msgid "r:multilimit"
-msgstr "r:limit"
+msgstr "r:multilimit"
 
 #: data/functions.xml.in:4171
 msgid ""
@@ -8558,18 +8471,16 @@ msgid "Regularized Incomplete Beta Function"
 msgstr "Fonction bêta incomplète régularisée"
 
 #: data/functions.xml.in:4252
-#, fuzzy
 msgid "r:betainc"
-msgstr "r:beta"
+msgstr "r:betainc"
 
 #: data/functions.xml.in:4255
 msgid "Inverse Regularized Incomplete Beta Function"
 msgstr "Inverse de fonction bêta incomplète régularisée"
 
 #: data/functions.xml.in:4256
-#, fuzzy
 msgid "r:betaincinv"
-msgstr "r:beta"
+msgstr "r:betaincinv"
 
 #: data/functions.xml.in:4261
 msgid "Geometry"
@@ -9080,7 +8991,7 @@ msgstr "Valeur actuelle"
 
 #: data/functions.xml.in:4673
 msgid "ra:pv"
-msgstr ""
+msgstr "ra:pv"
 
 #: data/functions.xml.in:4674
 msgid ""
@@ -9306,9 +9217,8 @@ msgid "Rate of investment"
 msgstr "Investissement"
 
 #: data/functions.xml.in:4814
-#, fuzzy
 msgid "r:rate"
-msgstr "r:intrate"
+msgstr "r:rate"
 
 #: data/functions.xml.in:4815
 msgid ""
@@ -9416,7 +9326,7 @@ msgstr "Valeur Future"
 
 #: data/functions.xml.in:4923
 msgid "ra:fv,a:FV"
-msgstr ""
+msgstr "ra:fv,a:FV"
 
 #: data/functions.xml.in:4924
 msgid ""
