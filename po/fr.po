@@ -2322,7 +2322,7 @@ msgstr "convert"
 #: libqalculate/Calculator.cc:612 libqalculate/Calculator.cc:1521
 #: libqalculate/Calculator.cc:1522
 msgid "to"
-msgstr "to"
+msgstr "en"
 
 #: src/qalc.cc:5692
 msgid "Command does not allow multiple conversions at the same time."
@@ -2746,8 +2746,8 @@ msgid ""
 "Converts the current result (equivalent to using \"to\" at the end of an "
 "expression)."
 msgstr ""
-"Convertit le résultat actuel (équivalent à utiliser \"to\" à la fin d'une "
-"expression)."
+"Convertit le résultat actuel (équivalent à utiliser \"en\" ou \"to\" à la "
+"fin d'une expression)."
 
 #: src/qalc.cc:6963
 msgid "Possible values:"
@@ -2942,7 +2942,7 @@ msgstr "- latex (afficher au format LaTeX)"
 
 #: src/qalc.cc:7016
 msgid "Example: to ?g"
-msgstr "Exemple : to ?g"
+msgstr "Exemple : en ?g"
 
 #: src/qalc.cc:7019
 msgid ""
@@ -2950,7 +2950,7 @@ msgid ""
 "expression (e.g. 5 ft + 2 in to meter)."
 msgstr ""
 "Cette commande peut également être saisie directement à la fin de "
-"l'expression mathématique (par exemple 5 ft + 2 in to m)."
+"l'expression mathématique (par exemple 5 ft + 2 in en m)."
 
 #: src/qalc.cc:7024
 msgid "Terminates this program."
