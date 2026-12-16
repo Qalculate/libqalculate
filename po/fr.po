@@ -4694,51 +4694,51 @@ msgstr "infini"
 
 #: libqalculate/QalculateDateTime.cc:31
 msgid "January"
-msgstr "Janvier"
+msgstr "janvier"
 
 #: libqalculate/QalculateDateTime.cc:31
 msgid "February"
-msgstr "Février"
+msgstr "février"
 
 #: libqalculate/QalculateDateTime.cc:31
 msgid "March"
-msgstr "Mars"
+msgstr "mars"
 
 #: libqalculate/QalculateDateTime.cc:31
 msgid "April"
-msgstr "Avril"
+msgstr "avril"
 
 #: libqalculate/QalculateDateTime.cc:31
 msgid "May"
-msgstr "Mai"
+msgstr "mai"
 
 #: libqalculate/QalculateDateTime.cc:31
 msgid "June"
-msgstr "Juin"
+msgstr "juin"
 
 #: libqalculate/QalculateDateTime.cc:31
 msgid "July"
-msgstr "Juillet"
+msgstr "juillet"
 
 #: libqalculate/QalculateDateTime.cc:31
 msgid "August"
-msgstr "Août"
+msgstr "août"
 
 #: libqalculate/QalculateDateTime.cc:31
 msgid "September"
-msgstr "Septembre"
+msgstr "septembre"
 
 #: libqalculate/QalculateDateTime.cc:31
 msgid "October"
-msgstr "Octobre"
+msgstr "octobre"
 
 #: libqalculate/QalculateDateTime.cc:31
 msgid "November"
-msgstr "Novembre"
+msgstr "novembre"
 
 #: libqalculate/QalculateDateTime.cc:31
 msgid "December"
-msgstr "Décembre"
+msgstr "décembre"
 
 #: libqalculate/QalculateDateTime.cc:32
 msgid "Thout"
