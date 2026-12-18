@@ -9980,7 +9980,7 @@ msgstr "Pouce"
 
 #: data/units.xml.in:108
 msgid "ar:in,inch,p:inches"
-msgstr "ar:in,inch,p:inches"
+msgstr "pouce,p:pouces,ar:in,a:po,inch,p:inches"
 
 #: data/units.xml.in:116
 msgid "Hand"
@@ -10144,20 +10144,20 @@ msgid "r:solar_radius,au:R_☉"
 msgstr "rayon_solaire,p:rayons_solaires,r:solar_radius,au:R_☉"
 
 #: data/units.xml.in:322
-msgid "Pied du roi (French Royal Foot)"
-msgstr "Pied de roi"
+msgid "Pied du roi (Paris Foot)"
+msgstr "Pied du roi (pied de Paris)"
 
 #: data/units.xml.in:323
-msgid "r:pied_du_roi,p:pieds_du_roi"
+msgid "a:pied,r:pied_du_roi,p:pieds_du_roi"
 msgstr "r:pied_du_roi,p:pieds_du_roi"
 
 #: data/units.xml.in:331
-msgid "Pouce (French Royal Inch)"
-msgstr "Pouce (pouce du roi)"
+msgid "Pouce (Paris Inch)"
+msgstr "Pouce du roi (pouce de Paris)"
 
 #: data/units.xml.in:332
-msgid "r:pouce,p:pouces"
-msgstr "r:pouce,p:pouces"
+msgid "r:pouce_du_roi,p:pouces_du_roi"
+msgstr "r:pouce_du_roi,p:pouces_du_roi"
 
 #: data/units.xml.in:340
 msgid "Ligne"
