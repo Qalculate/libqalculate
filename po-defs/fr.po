@@ -99,7 +99,7 @@ msgstr "Baht thaïlandais"
 
 #: data/currencies.xml.in:32
 msgid "a-cr:THB,au:฿"
-msgstr ""
+msgstr "a-cr:THB,au:฿"
 
 #: data/currencies.xml.in:33
 msgid "Thailand"
@@ -171,7 +171,7 @@ msgstr "Ringgit malais"
 
 #: data/currencies.xml.in:62
 msgid "acr:MYR,ac:myr"
-msgstr ""
+msgstr "acr:MYR,ac:myr"
 
 #: data/currencies.xml.in:63
 msgid "Malaysia"
@@ -631,7 +631,7 @@ msgstr "Franc CFA"
 
 #: data/currencies.xml.in:254
 msgid "a-cr:XOF"
-msgstr ""
+msgstr "a-cr:XOF"
 
 #: data/currencies.xml.in:255
 msgid ""
@@ -729,7 +729,7 @@ msgstr "Franc CFA d’Afrique centrale"
 
 #: data/currencies.xml.in:294
 msgid "a-cr:XAF"
-msgstr ""
+msgstr "a-cr:XAF"
 
 #: data/currencies.xml.in:295
 msgid ""
@@ -817,7 +817,7 @@ msgstr "Colon costaricain"
 
 #: data/currencies.xml.in:329
 msgid "a-cr:CRC,au:₡"
-msgstr ""
+msgstr "a-cr:CRC,au:₡"
 
 #: data/currencies.xml.in:330
 msgid "Costa Rica"
@@ -1149,7 +1149,7 @@ msgstr "Som du Kirghizistan"
 
 #: data/currencies.xml.in:468
 msgid "acr:KGS"
-msgstr ""
+msgstr "acr:KGS"
 
 #: data/currencies.xml.in:469
 msgid "Kyrgyzstan"
@@ -1268,9 +1268,8 @@ msgid "Maldivian Rufiyaa"
 msgstr "Rufiyaa maldivien"
 
 #: data/currencies.xml.in:518
-#, fuzzy
 msgid "a-cr:MVR,aio:ރ"
-msgstr "a-cr:IRR,aio:﷼"
+msgstr "a-cr:MVR,aio:ރ"
 
 #: data/currencies.xml.in:519
 msgid "Maldives"
@@ -1282,7 +1281,7 @@ msgstr "Ouguiya mauritanien"
 
 #: data/currencies.xml.in:523
 msgid "a-cr:MRU"
-msgstr ""
+msgstr "a-cr:MRU"
 
 #: data/currencies.xml.in:524
 msgid "Mauritania"
@@ -1378,7 +1377,7 @@ msgstr "Roupie népalaise"
 
 #: data/currencies.xml.in:563
 msgid "a-cr:NPR,aio:रू"
-msgstr ""
+msgstr "a-cr:NPR,aio:रू"
 
 #: data/currencies.xml.in:564
 msgid "Nepal"
@@ -1510,7 +1509,7 @@ msgstr "Dobra são-tomense"
 
 #: data/currencies.xml.in:618
 msgid "a-cr:STN"
-msgstr ""
+msgstr "a-cr:STN"
 
 #: data/currencies.xml.in:619
 msgid "Sao Tome and Principe"
@@ -1558,7 +1557,7 @@ msgstr "Leone de Sierra Leone"
 
 #: data/currencies.xml.in:638
 msgid "a-cr:SLE"
-msgstr ""
+msgstr "a-cr:SLE"
 
 #: data/currencies.xml.in:639
 msgid "Sierra Leone"
@@ -1810,7 +1809,7 @@ msgstr "Bolivar vénézuélien"
 
 #: data/currencies.xml.in:743
 msgid "a-cr:VES"
-msgstr ""
+msgstr "a-cr:VES"
 
 #: data/currencies.xml.in:746
 msgid "Vietnamese Đồng"
@@ -1841,9 +1840,8 @@ msgid "Zambian Kwacha"
 msgstr "Kwacha zambien"
 
 #: data/currencies.xml.in:757
-#, fuzzy
 msgid "a-cr:ZMW"
-msgstr "a-cr:ZMK"
+msgstr "a-cr:ZMW"
 
 #: data/currencies.xml.in:758
 msgid "Zambia"
@@ -1851,43 +1849,35 @@ msgstr "Zambie"
 
 #: data/currencies.xml.in:761
 msgid "Silver (one troy ounce)"
-msgstr ""
+msgstr "Argent (une once troy)"
 
 #: data/currencies.xml.in:762
-#, fuzzy
-#| msgid "a-cr:AWG"
 msgid "a-cr:XAG"
-msgstr "a-cr:AWG"
+msgstr "a-cr:XAG"
 
 #: data/currencies.xml.in:765
 msgid "Gold (one troy ounce)"
-msgstr ""
+msgstr "Or (une once troy)"
 
 #: data/currencies.xml.in:766
-#, fuzzy
-#| msgid "a-cr:AUD"
 msgid "a-cr:XAU"
-msgstr "a-cr:AUD"
+msgstr "a-cr:XAU"
 
 #: data/currencies.xml.in:769
 msgid "Palladium (one troy ounce)"
-msgstr ""
+msgstr "Palladium (une once troy)"
 
 #: data/currencies.xml.in:770
-#, fuzzy
-#| msgid "a-cr:XPF"
 msgid "a-cr:XPD"
-msgstr "a-cr:XPF"
+msgstr "a-cr:XPD"
 
 #: data/currencies.xml.in:773
 msgid "Platinum (one troy ounce)"
-msgstr ""
+msgstr "Platine (une once troy)"
 
 #: data/currencies.xml.in:774
-#, fuzzy
-#| msgid "a-cr:XPF"
 msgid "a-cr:XPT"
-msgstr "a-cr:XPF"
+msgstr "a-cr:XPT"
 
 #: data/currencies.xml.in:777
 msgid "Euro Cent"
@@ -1902,10 +1892,8 @@ msgid "Cent (USD)"
 msgstr "Cent (USD)"
 
 #: data/currencies.xml.in:787
-#, fuzzy
-#| msgid "au:¢,r:cent,p:cents"
 msgid "r:US_cent,p:US_cents,aou:¢,o:cent,po:cents"
-msgstr "au:¢,r:cent,p:cents"
+msgstr "r:US_cent,p:US_cents,aou:¢,o:cent,po:cents"
 
 #: data/currencies.xml.in:796
 msgid "Belgian Franc (obsolete)"
@@ -2089,6 +2077,8 @@ msgid ""
 "This data uses material from the Wikipedia, under the Creative Commons "
 "Attribution-ShareAlike License"
 msgstr ""
+"Ces données utilisent du contenu de Wikipédia, sous licence Creative Commons "
+"Attribution - Partage dans les mêmes conditions"
 
 #: data/datasets.xml.in:10
 msgid "r:atom"
@@ -2241,6 +2231,18 @@ msgid ""
 "\"Venus\" (http://en.wikipedia.org/wiki/Venus), under Creative Commons "
 "Attribution-ShareAlike License"
 msgstr ""
+"Ces données utilisent du contenu des articles de Wikipédia\n"
+"\n"
+"\"Earth\" (http://www.wikipedia.org/wiki/Earth),\n"
+"\"Jupiter\" (http://www.wikipedia.org/wiki/Jupiter),\n"
+"\"Mars\" (http://www.wikipedia.org/wiki/Mars),\n"
+"\"Mercury (planet)\" (http://www.wikipedia.org/wiki/Mercury_(planet)),\n"
+"\"Neptune\" (http://www.wikipedia.org/wiki/Neptune),\n"
+"\"Pluto\" (http://www.wikipedia.org/wiki/Pluto),\n"
+"\"Saturn\" (http://www.wikipedia.org/wiki/Saturn),\n"
+"\"Uranus\" (http://www.wikipedia.org/wiki/Uranus), et\n"
+"\"Venus\" (http://en.wikipedia.org/wiki/Venus), sous licence Creative "
+"Commons Attribution - Partage dans les mêmes conditions"
 
 #: data/datasets.xml.in:109
 msgid "r:planet"
@@ -2387,7 +2389,7 @@ msgstr "Magnésium"
 
 #: data/elements.xml.in:122
 msgid "Aluminum"
-msgstr "Aluminum"
+msgstr "Aluminium"
 
 #: data/elements.xml.in:132
 msgid "Silicon"
@@ -2511,7 +2513,7 @@ msgstr "Technétium"
 
 #: data/elements.xml.in:432
 msgid "Ruthenium"
-msgstr "Ruthenium"
+msgstr "Ruthénium"
 
 #: data/elements.xml.in:442
 msgid "Rhodium"
@@ -2619,7 +2621,7 @@ msgstr "Ytterbium"
 
 #: data/elements.xml.in:702
 msgid "Lutetium"
-msgstr "Lutetium"
+msgstr "Lutécium"
 
 #: data/elements.xml.in:712
 msgid "Hafnium"
@@ -2740,7 +2742,7 @@ msgstr "Fermium"
 
 #: data/elements.xml.in:1002
 msgid "Mendelevium"
-msgstr "Mendelevium"
+msgstr "Mendélévium"
 
 #: data/elements.xml.in:1011
 msgid "Nobelium"
@@ -2840,7 +2842,6 @@ msgid "r:genvector"
 msgstr "r:genvector"
 
 #: data/functions.xml.in:18
-#, fuzzy
 msgid ""
 "Returns a vector generated from a function with a variable (default x) "
 "running from min to max. The 4th argument is either the step between each "
@@ -2848,10 +2849,11 @@ msgid ""
 "(default), negative, or not an integer and the 6th argument is -1 (default), "
 "or the number of elements."
 msgstr ""
-"Retourne un vecteur généré par une fonction avec une variable (par défaut : "
-"x) parcourant des valeurs entre min et max. Le quatrième argument est soit "
-"le nombre d'éléments voulus si le sixième argument est faux (par défaut) ou "
-"le pas entre chaque valeur de la variable."
+"Retourne un vecteur généré par une fonction avec une variable (par défaut x) "
+"allant de min à max. Le 4e argument est soit le pas entre chaque valeur de "
+"la variable, si le 6e argument est 1, ou si la valeur est 1 (par défaut), "
+"négative ou non entière et que le 6e argument est -1 (par défaut), soit le "
+"nombre d'éléments."
 
 #: data/functions.xml.in:20 data/functions.xml.in:415
 #: data/functions.xml.in:3428 data/functions.xml.in:3447
@@ -2892,32 +2894,27 @@ msgstr "Utiliser taille du pas"
 
 #: data/functions.xml.in:39
 msgid "Colon Function (number sequence vector)"
-msgstr ""
+msgstr "Fonction deux-points (vecteur de suite de nombres)"
 
 #: data/functions.xml.in:40
-#, fuzzy
 msgid "r:colon"
-msgstr "r:column"
+msgstr "r:colon"
 
 #: data/functions.xml.in:42
-#, fuzzy
 msgid "Returns a sequence of numbers as a vector."
-msgstr "Retourne une ligne dans une matrice sous forme de vecteur."
+msgstr "Retourne une suite de nombres sous forme de vecteur."
 
 #: data/functions.xml.in:44
-#, fuzzy
 msgid "Starting value"
-msgstr "Par valeur"
+msgstr "Valeur de départ"
 
 #: data/functions.xml.in:47
-#, fuzzy
 msgid "Increment or Ending value"
-msgstr "2ème valeur"
+msgstr "Incrément ou valeur de fin"
 
 #: data/functions.xml.in:50
-#, fuzzy
 msgid "Ending value"
-msgstr "2ème valeur"
+msgstr "Valeur de fin"
 
 #: data/functions.xml.in:54
 msgid "Sort"
@@ -2962,12 +2959,11 @@ msgstr ""
 
 #: data/functions.xml.in:78
 msgid "Flip"
-msgstr ""
+msgstr "Inverser l'ordre"
 
 #: data/functions.xml.in:79
-#, fuzzy
 msgid "r:flip"
-msgstr "r:floor"
+msgstr "r:flip"
 
 #: data/functions.xml.in:80
 msgid ""
@@ -2975,6 +2971,9 @@ msgid ""
 "order of rows is reversed, if 2 column order is changed, and if 0 (default) "
 "both are changed."
 msgstr ""
+"Inverse l'ordre des éléments d'une matrice ou d'un vecteur. Si la dimension "
+"est 1, l'ordre des lignes est inversé ; si elle est 2, l'ordre des colonnes "
+"est inversé ; si elle est 0 (par défaut), les deux sont inversés."
 
 #: data/functions.xml.in:83 data/functions.xml.in:94 data/functions.xml.in:108
 #: data/functions.xml.in:258 data/functions.xml.in:267
@@ -2988,27 +2987,24 @@ msgstr "Dimension"
 
 #: data/functions.xml.in:90
 msgid "Circular Vector Shift"
-msgstr ""
+msgstr "Décalage circulaire de vecteur"
 
 #: data/functions.xml.in:91
-#, fuzzy
 msgid "r:circshift"
-msgstr "r:shift"
+msgstr "r:circshift"
 
 #: data/functions.xml.in:97 data/functions.xml.in:3814
 #: data/functions.xml.in:3842
 msgid "Steps"
-msgstr ""
+msgstr "Pas"
 
 #: data/functions.xml.in:104
-#, fuzzy
 msgid "Reshape Matrix"
-msgstr "Matrice"
+msgstr "Redimensionner une matrice"
 
 #: data/functions.xml.in:105
-#, fuzzy
 msgid "r:reshape"
-msgstr "r:replace"
+msgstr "r:reshape"
 
 #: data/functions.xml.in:111 data/functions.xml.in:155
 #: data/functions.xml.in:216
@@ -3025,9 +3021,8 @@ msgid "Vector Part"
 msgstr "Partie du vecteur"
 
 #: data/functions.xml.in:119
-#, fuzzy
 msgid "r:slice,r:limits"
-msgstr "r:limits"
+msgstr "r:slice,r:limits"
 
 #: data/functions.xml.in:120
 msgid ""
@@ -3035,16 +3030,17 @@ msgid ""
 "counted from the back of the vector. If the second index is beyond the end "
 "of the vector, zeroes are appended to the returned vector."
 msgstr ""
+"Retourne une partie d'un vecteur entre deux positions. Les index négatifs "
+"sont comptés à partir de la fin du vecteur. Si le second index dépasse la "
+"fin du vecteur, des zéros sont ajoutés au vecteur retourné."
 
 #: data/functions.xml.in:125
-#, fuzzy
 msgid "Index 1"
-msgstr "Index"
+msgstr "Index 1"
 
 #: data/functions.xml.in:128
-#, fuzzy
 msgid "Index 2"
-msgstr "Index"
+msgstr "Index 2"
 
 #: data/functions.xml.in:133
 msgid "r:dimension"
@@ -3059,9 +3055,8 @@ msgid "Combine Vectors"
 msgstr "Combiner vecteurs"
 
 #: data/functions.xml.in:141
-#, fuzzy
 msgid "r:combine,r:mergevectors"
-msgstr "r:mergevectors"
+msgstr "r:combine,r:mergevectors"
 
 #: data/functions.xml.in:142
 msgid "Returns a vector with the elements from multiple vectors."
@@ -3130,9 +3125,8 @@ msgstr "Partie de la matrice"
 
 #. Matrix area
 #: data/functions.xml.in:175
-#, fuzzy
 msgid "r:part,r:area"
-msgstr "r:area"
+msgstr "r:part,r:area"
 
 #: data/functions.xml.in:176
 msgid "Returns a part of a matrix."
@@ -3159,14 +3153,12 @@ msgid "Replace Part of Matrix"
 msgstr "Remplacer une partie de la matrice"
 
 #: data/functions.xml.in:195
-#, fuzzy
 msgid "r:replacePart"
-msgstr "r:replace"
+msgstr "r:replacePart"
 
 #: data/functions.xml.in:200
-#, fuzzy
 msgid "Replacement"
-msgstr "Remplacer"
+msgstr "Remplacement"
 
 #: data/functions.xml.in:217
 msgid "r:rows"
@@ -3309,7 +3301,7 @@ msgstr ""
 
 #: data/functions.xml.in:309
 msgid "Adjugate (Adjoint)"
-msgstr ""
+msgstr "Matrice adjointe (comatrice transposée)"
 
 #: data/functions.xml.in:310
 msgid "r:adj"
@@ -3443,7 +3435,7 @@ msgstr "Rang de la matrice"
 
 #: data/functions.xml.in:377
 msgid "ra:rk"
-msgstr ""
+msgstr "ra:rk"
 
 #: data/functions.xml.in:383
 msgid "Reduced Row Echelon Form"
@@ -3487,6 +3479,11 @@ msgid ""
 "with each matrix/vector argument followed by the corresponding variable used "
 "in the function argument."
 msgstr ""
+"Calcule une nouvelle matrice ou un nouveau vecteur à partir de chaque "
+"élément de la matrice/du vecteur 1 et des éléments correspondants (même "
+"ligne et même colonne) de la matrice/du vecteur 2. Le nombre de "
+"matrices/vecteurs n'est pas limité ; chaque argument matrice/vecteur est "
+"suivi de la variable correspondante utilisée dans l'argument fonction."
 
 #: data/functions.xml.in:418
 msgid "Matrices/vectors and variables"
@@ -3513,19 +3510,16 @@ msgid "Dot Product"
 msgstr "Produit scalaire"
 
 #: data/functions.xml.in:434
-#, fuzzy
 msgid "r:dot"
-msgstr "r:dof"
+msgstr "r:dot"
 
 #: data/functions.xml.in:435
-#, fuzzy
 msgid "Calculates the dot product of two vectors."
-msgstr "Calcule le produit croisé de deux vecteurs tridimensionnels."
+msgstr "Calcule le produit scalaire de deux vecteurs."
 
 #: data/functions.xml.in:444
-#, fuzzy
 msgid "Element-wise Multiplication"
-msgstr "Fonction d'entrée"
+msgstr "Multiplication élément par élément"
 
 #: data/functions.xml.in:445
 msgid "r:multiply,times,hadamard"
@@ -3540,9 +3534,8 @@ msgid "Factor 2"
 msgstr "Facteur 2"
 
 #: data/functions.xml.in:454
-#, fuzzy
 msgid "Element-wise Right Division"
-msgstr "Division d'entier"
+msgstr "Division à droite élément par élément"
 
 #: data/functions.xml.in:455
 msgid "r:divide,rdivide"
@@ -3561,14 +3554,12 @@ msgid "Denominator"
 msgstr "Dénominateur"
 
 #: data/functions.xml.in:464
-#, fuzzy
 msgid "Element-wise Power"
-msgstr "Éléments"
+msgstr "Puissance élément par élément"
 
 #: data/functions.xml.in:465
-#, fuzzy
 msgid "r:pow,r:raise,power"
-msgstr "r:rood,p:roods"
+msgstr "r:pow,r:raise,power"
 
 #: data/functions.xml.in:467 data/functions.xml.in:1071
 #: data/functions.xml.in:1084 data/functions.xml.in:1149
@@ -3598,17 +3589,18 @@ msgstr "Calcule le produit croisé de deux vecteurs tridimensionnels."
 
 #: data/functions.xml.in:488
 msgid "Scalar Triple Product"
-msgstr ""
+msgstr "Produit mixte"
 
 #: data/functions.xml.in:489
 msgid "r:triple_product,triple"
-msgstr ""
+msgstr "r:triple_product,triple"
 
 #: data/functions.xml.in:490
-#, fuzzy
 msgid ""
 "Calculates the scalar-valued triple product of three 3-dimensional vectors."
-msgstr "Calcule le produit croisé de deux vecteurs tridimensionnels."
+msgstr ""
+"Calcule le produit mixte (à valeur scalaire) de trois vecteurs "
+"tridimensionnels."
 
 #: data/functions.xml.in:501
 msgid "Vector 3"
@@ -3620,112 +3612,92 @@ msgstr "Produit de Kronecker"
 
 #: data/functions.xml.in:507
 msgid "r:kron"
-msgstr ""
+msgstr "r:kron"
 
 #: data/functions.xml.in:516
-#, fuzzy
-#| msgid "Romberg Integration"
 msgid "Set Intersection"
-msgstr "Méthode de Romberg"
+msgstr "Intersection d'ensembles"
 
 #: data/functions.xml.in:517
-#, fuzzy
-#| msgid "r:intrate"
 msgid "r:intersect"
-msgstr "r:intrate"
+msgstr "r:intersect"
 
 #: data/functions.xml.in:518
-#, fuzzy
-#| msgid "Returns a vector with the elements from multiple vectors."
 msgid "Returns a sorted vector with the elements that exists in both vectors."
-msgstr "Retourne un vecteur avec les éléments de plusieurs vecteurs."
+msgstr ""
+"Retourne un vecteur trié contenant les éléments présents dans les deux "
+"vecteurs."
 
 #: data/functions.xml.in:526 data/functions.xml.in:540
 #: data/functions.xml.in:573 data/functions.xml.in:587
 #: data/functions.xml.in:604 data/functions.xml.in:619
-#, fuzzy
 msgid "Multiset"
-msgstr "Multiplier"
+msgstr "Multiensemble"
 
 #: data/functions.xml.in:530
-#, fuzzy
-#| msgid "Differentiate"
 msgid "Set Difference"
-msgstr "Différentielle"
+msgstr "Différence d'ensembles"
 
 #: data/functions.xml.in:531
-#, fuzzy
 msgid "r:setdiff"
-msgstr "r:bitrot"
+msgstr "r:setdiff"
 
 #: data/functions.xml.in:532
-#, fuzzy
-#| msgid "Returns a vector with the elements from multiple vectors."
 msgid ""
 "Returns a sorted vector with the elements that exists only in the first "
 "vector."
-msgstr "Retourne un vecteur avec les éléments de plusieurs vecteurs."
+msgstr ""
+"Retourne un vecteur trié contenant les éléments présents uniquement dans le "
+"premier vecteur."
 
 #: data/functions.xml.in:544
 msgid "Unique"
-msgstr ""
+msgstr "Valeurs uniques"
 
 #: data/functions.xml.in:545
 msgid "r:unique"
-msgstr ""
+msgstr "r:unique"
 
 #: data/functions.xml.in:546
-#, fuzzy
-#| msgid "Returns a sorted vector."
 msgid "Returns a sorted vector with no repititions."
-msgstr "Retourne un vecteur trié."
+msgstr "Retourne un vecteur trié sans répétitions."
 
 #: data/functions.xml.in:552
 msgid "Count Occurrences"
-msgstr ""
+msgstr "Compter les occurrences"
 
 #: data/functions.xml.in:553
-#, fuzzy
-#| msgid "r:cot"
 msgid "r:count"
-msgstr "r:cot"
+msgstr "r:count"
 
 #: data/functions.xml.in:554
-#, fuzzy
-#| msgid "Returns the number of elements in a vector."
 msgid "Returns the number of times the specified value appears in a vector."
-msgstr "Retourne le nombre d'éléments dans un vecteur."
+msgstr ""
+"Retourne le nombre de fois où la valeur indiquée apparaît dans un vecteur."
 
 #: data/functions.xml.in:563
-#, fuzzy
 msgid "Set Union"
-msgstr "Ensemble de chiffres"
+msgstr "Union d'ensembles"
 
 #: data/functions.xml.in:564
-#, fuzzy
-#| msgid "r:uncertainty"
 msgid "r:union"
-msgstr "r:uncertainty"
+msgstr "r:union"
 
 #: data/functions.xml.in:565
-#, fuzzy
-#| msgid "Returns a sorted vector."
 msgid ""
 "Combines two vectors and returns a sorted vector with no repititions (unless "
 "multiset is true)."
-msgstr "Retourne un vecteur trié."
+msgstr ""
+"Combine deux vecteurs et retourne un vecteur trié sans répétitions (sauf si "
+"multiensemble est vrai)."
 
 #: data/functions.xml.in:577
-#, fuzzy
-#| msgid "Number"
 msgid "Is Member"
-msgstr "Nombre"
+msgstr "Est membre"
 
 #: data/functions.xml.in:578
-#, fuzzy
-#| msgid "r:isNumber"
 msgid "r:isMember"
-msgstr "r:isNumber"
+msgstr "r:isMember"
 
 #: data/functions.xml.in:579
 msgid ""
@@ -3733,46 +3705,45 @@ msgid ""
 "or false), indicating if the corresponding value is found in the second "
 "vector."
 msgstr ""
+"Retourne un vecteur où les valeurs du premier vecteur sont remplacées par 1 "
+"ou 0 (vrai ou faux), selon que la valeur correspondante se trouve ou non "
+"dans le second vecteur."
 
 #: data/functions.xml.in:591
 msgid "Is Subset"
-msgstr ""
+msgstr "Est un sous-ensemble"
 
 #: data/functions.xml.in:592
-#, fuzzy
-#| msgid "r:isNumber"
 msgid "r:isSubset"
-msgstr "r:isNumber"
+msgstr "r:isSubset"
 
 #: data/functions.xml.in:593
 msgid ""
 "Returns true if the second vector contains all values of the first vector. "
 "If strict is true, equal vectors are not allowed."
 msgstr ""
+"Retourne vrai si le second vecteur contient toutes les valeurs du premier "
+"vecteur. Si strict est vrai, des vecteurs égaux ne sont pas acceptés."
 
 #: data/functions.xml.in:601
-#, fuzzy
-#| msgid "Stripes"
 msgid "Strict"
-msgstr "Bandes"
+msgstr "Strict"
 
 #: data/functions.xml.in:608
 msgid "Symmetric Set Difference"
-msgstr ""
+msgstr "Différence symétrique d'ensembles"
 
 #: data/functions.xml.in:609
-#, fuzzy
-#| msgid "r:select"
 msgid "r:setxor"
-msgstr "r:select"
+msgstr "r:setxor"
 
 #: data/functions.xml.in:610
-#, fuzzy
-#| msgid "Returns a vector with the elements from multiple vectors."
 msgid ""
 "Returns a sorted vector with the elements that exists in either the first or "
 "the second vector, but not in both."
-msgstr "Retourne un vecteur avec les éléments de plusieurs vecteurs."
+msgstr ""
+"Retourne un vecteur trié contenant les éléments présents dans le premier ou "
+"le second vecteur, mais pas dans les deux."
 
 #: data/functions.xml.in:624
 msgid "Combinatorics"
@@ -4026,20 +3997,21 @@ msgid ""
 "equivalent to mod(a^b, c). For negative exponents the greatest common "
 "divisor of the numerator and the denominator must be 1."
 msgstr ""
+"Calcule l'inverse modulaire pour les exposants négatifs ; sinon, équivaut à "
+"mod(a^b, c). Pour les exposants négatifs, le plus grand commun diviseur du "
+"numérateur et du dénominateur doit être 1."
 
 #: data/functions.xml.in:781
-#, fuzzy
 msgid "r:powmod,power_mod"
-msgstr "r:rood,p:roods"
+msgstr "r:powmod,power_mod"
 
 #: data/functions.xml.in:793
 msgid "Parallel Sum"
 msgstr "Somme paralléle"
 
 #: data/functions.xml.in:794
-#, fuzzy
 msgid "r:parallel"
-msgstr "r:parallelogram"
+msgstr "r:parallel"
 
 #: data/functions.xml.in:797
 msgid "Integer Division"
@@ -4051,7 +4023,7 @@ msgstr "r:div"
 
 #: data/functions.xml.in:808
 msgid "Negate"
-msgstr ""
+msgstr "Opposé"
 
 #: data/functions.xml.in:809
 msgid "r:neg"
@@ -4114,17 +4086,15 @@ msgstr "r:degre"
 
 #: data/functions.xml.in:872
 msgid "Lowest Degree (Valuation)"
-msgstr ""
+msgstr "Plus bas degré (valuation)"
 
 #: data/functions.xml.in:873
 msgid "r:ldegree"
 msgstr "r:ldegree"
 
 #: data/functions.xml.in:882
-#, fuzzy
-#| msgid "Integer Part"
 msgid "Content Part"
-msgstr "Partie entière"
+msgstr "Contenu"
 
 #: data/functions.xml.in:883
 msgid "r:pcontent"
@@ -4132,17 +4102,15 @@ msgstr "r:pcontent"
 
 #: data/functions.xml.in:892
 msgid "Primitive Part"
-msgstr ""
+msgstr "Partie primitive"
 
 #: data/functions.xml.in:893
 msgid "r:primpart"
 msgstr "r:primpart"
 
 #: data/functions.xml.in:902
-#, fuzzy
-#| msgid "Integer Part"
 msgid "Unit Part"
-msgstr "Partie entière"
+msgstr "Partie unitaire"
 
 #: data/functions.xml.in:903
 msgid "r:punit"
@@ -4154,12 +4122,11 @@ msgstr "Nombres premiers"
 
 #: data/functions.xml.in:915
 msgid "Nth Prime Number"
-msgstr "Nombre premier n-ième"
+msgstr "N-ième nombre premier"
 
 #: data/functions.xml.in:916
-#, fuzzy
 msgid "r:nthprime"
-msgstr "r:rectprism"
+msgstr "r:nthprime"
 
 #: data/functions.xml.in:918 data/functions.xml.in:1017
 #: data/functions.xml.in:1038
@@ -4171,79 +4138,68 @@ msgid "Prime Counting Function"
 msgstr "Fonction de compte des nombres premiers"
 
 #: data/functions.xml.in:923
-#, fuzzy
 msgid ""
 "Returns the number of prime numbers less than or equal to the specified "
 "number."
 msgstr ""
-"Retourne le nombre de périodes nécessaires à un investissement pour "
-"atteindre un valeur désirée."
+"Retourne le nombre de nombres premiers inférieurs ou égaux au nombre indiqué."
 
 #: data/functions.xml.in:924
 msgid "r:primePi,ou:primeπ,o:prime_pi"
-msgstr ""
+msgstr "r:primePi,ou:primeπ,o:prime_pi"
 
 #: data/functions.xml.in:930
 msgid "Next Prime Number"
-msgstr "Nombre premier prochain"
+msgstr "Nombre premier suivant"
 
 #: data/functions.xml.in:931
-#, fuzzy
 msgid ""
 "Returns the next prime number greater than or equal to the specified number."
 msgstr ""
-"Retourne la matrice identité ou une matrice avec le nombre indiqué de lignes/"
-"colonnes."
+"Retourne le plus petit nombre premier supérieur ou égal au nombre indiqué."
 
 #: data/functions.xml.in:932
-#, fuzzy
 msgid "r:nextprime"
-msgstr "r:rectprism"
+msgstr "r:nextprime"
 
 #: data/functions.xml.in:938
 msgid "Previous Prime Number"
 msgstr "Nombre premier précédent"
 
 #: data/functions.xml.in:939
-#, fuzzy
 msgid ""
 "Returns the largest prime number smaller than or equal to the specified "
 "number."
 msgstr ""
-"Retourne la matrice identité ou une matrice avec le nombre indiqué de lignes/"
-"colonnes."
+"Retourne le plus grand nombre premier inférieur ou égal au nombre indiqué."
 
 #: data/functions.xml.in:941
-#, fuzzy
 msgid "r:prevprime"
-msgstr "r:rect_perimeter"
+msgstr "r:prevprime"
 
 #: data/functions.xml.in:947
 msgid "Is Prime Number"
 msgstr "Est un nombre premier"
 
 #: data/functions.xml.in:948
-#, fuzzy
 msgid "r:isprime"
-msgstr "r:ispmt"
+msgstr "r:isprime"
 
 #: data/functions.xml.in:954
 msgid "Prime Numbers Less Than or Equal"
 msgstr "Nombres premiers inférieurs ou égaux"
 
 #: data/functions.xml.in:955
-#, fuzzy
 msgid ""
 "Returns a vector containing all the prime numbers less than or equal to the "
 "specified number."
 msgstr ""
-"Retourne le nombre de périodes nécessaires à un investissement pour "
-"atteindre un valeur désirée."
+"Retourne un vecteur contenant tous les nombres premiers inférieurs ou égaux "
+"au nombre indiqué."
 
 #: data/functions.xml.in:956
-#, fuzzy
 msgid "r:primes"
-msgstr "r:pricedisc"
+msgstr "r:primes"
 
 #: data/functions.xml.in:963
 msgid "Greatest Common Divisor"
@@ -4251,7 +4207,7 @@ msgstr "Plus grand diviseur commun"
 
 #: data/functions.xml.in:964
 msgid "rc:gcd,c:GCD,c:gcf,c:GCF,c:hcf,c:HCF"
-msgstr ""
+msgstr "rc:gcd,c:GCD,c:gcf,c:GCF,c:hcf,c:HCF"
 
 #: data/functions.xml.in:966 data/functions.xml.in:979
 #: data/functions.xml.in:3790 data/functions.xml.in:3800
@@ -4281,19 +4237,16 @@ msgid "Divisors"
 msgstr "Diviseurs"
 
 #: data/functions.xml.in:990
-#, fuzzy
 msgid "r:divisors"
-msgstr "r:div"
+msgstr "r:divisors"
 
 #: data/functions.xml.in:996
-#, fuzzy
 msgid "Factors"
-msgstr "Facteur 1"
+msgstr "Facteurs"
 
 #: data/functions.xml.in:997
-#, fuzzy
 msgid "r:factor"
-msgstr "r:cofactor"
+msgstr "r:factor"
 
 #: data/functions.xml.in:998
 msgid ""
@@ -4306,6 +4259,14 @@ msgid ""
 "2: factors and exponents in a matrix with two columns\n"
 "3: the exponent after each factor in vector"
 msgstr ""
+"Décompose un entier ou un polynôme en facteurs et retourne les facteurs dans "
+"un vecteur.\n"
+"\n"
+"Le mode détermine la valeur retournée pour la décomposition d'un entier :\n"
+"0 : tous les facteurs premiers\n"
+"1 : facteurs sans doublons\n"
+"2 : facteurs et exposants dans une matrice à deux colonnes\n"
+"3 : l'exposant après chaque facteur dans le vecteur"
 
 #: data/functions.xml.in:1009
 msgid "Mode"
@@ -4313,13 +4274,15 @@ msgstr "Mode"
 
 #: data/functions.xml.in:1013
 msgid "Bernoulli Number/Polynomial"
-msgstr ""
+msgstr "Nombre/polynôme de Bernoulli"
 
 #: data/functions.xml.in:1014
 msgid ""
 "Returns the nth Bernoulli number or polynomial (if the second argument is "
 "non-zero)."
 msgstr ""
+"Retourne le n-ième nombre de Bernoulli, ou le polynôme de Bernoulli (si le "
+"second argument est non nul)."
 
 #: data/functions.xml.in:1015
 msgid "r:bernoulli"
@@ -4334,6 +4297,8 @@ msgid ""
 "Counts the positive integers up to a given integer n that are relatively "
 "prime to n."
 msgstr ""
+"Compte les entiers positifs jusqu'à un entier n donné qui sont premiers avec "
+"n."
 
 #: data/functions.xml.in:1026
 msgid "r:totient,au:φ,phi"
@@ -4341,7 +4306,7 @@ msgstr "r:totient,au:φ,phi"
 
 #: data/functions.xml.in:1028
 msgid "n"
-msgstr ""
+msgstr "n"
 
 #: data/functions.xml.in:1032
 msgid "Fibonacci Number"
@@ -4352,41 +4317,36 @@ msgid "r:fibonacci"
 msgstr "r:fibonacci"
 
 #: data/functions.xml.in:1034
-#, fuzzy
-#| msgid "Returns the number of elements in a vector."
 msgid "Returns the n-th term of the Fibonacci sequence."
-msgstr "Retourne le nombre d'éléments dans un vecteur."
+msgstr "Retourne le n-ième terme de la suite de Fibonacci."
 
 #: data/functions.xml.in:1043
-#, fuzzy
 msgid "Multiples"
-msgstr "Multiplier"
+msgstr "Multiples"
 
 #: data/functions.xml.in:1044
-#, fuzzy
 msgid "r:multiples"
-msgstr "r:multisolve"
+msgstr "r:multiples"
 
 #: data/functions.xml.in:1045
-#, fuzzy
 msgid "Returns all multiples of a value in the specified range."
-msgstr "Retourne un vecteur avec les éléments listés."
+msgstr "Retourne tous les multiples d'une valeur dans l'intervalle indiqué."
 
 #: data/functions.xml.in:1063
 msgid "Digit sum"
-msgstr ""
+msgstr "Somme des chiffres"
 
 #: data/functions.xml.in:1064
 msgid "r:digitSum"
-msgstr ""
+msgstr "r:digitSum"
 
 #: data/functions.xml.in:1076
 msgid "Digital Root"
-msgstr ""
+msgstr "Racine numérique"
 
 #: data/functions.xml.in:1077
 msgid "r:digitalRoot"
-msgstr ""
+msgstr "r:digitalRoot"
 
 #: data/functions.xml.in:1089 data/functions.xml.in:1090
 msgid "Rounding"
@@ -4411,15 +4371,23 @@ msgid ""
 "even (1), half to odd (2), half toward zero (3), half up (4), half down (5), "
 "half random (6), toward zero (7), away from zero (8), up (9), down (10)"
 msgstr ""
+"Arrondit à l'entier ou au nombre décimal le plus proche. Si le second "
+"argument est zéro, la valeur est arrondie à l'entier le plus proche ; sinon, "
+"elle est arrondie au nombre de chiffres correspondant à droite (si positif) "
+"ou à gauche (si négatif) du séparateur décimal.\n"
+"\n"
+"Méthodes d'arrondi disponibles (3e argument) : moitié en s'éloignant de zéro "
+"(0), moitié à pair (1), moitié à impair (2), moitié vers zéro (3), moitié "
+"vers le haut (4), moitié vers le bas (5), moitié aléatoire (6), vers zéro "
+"(7), loin de zéro (8), vers le haut (9), vers le bas (10)"
 
 #: data/functions.xml.in:1101
 msgid "Number of decimals"
 msgstr "Nombre de décimales"
 
 #: data/functions.xml.in:1104
-#, fuzzy
 msgid "Rounding method"
-msgstr "Arrondi"
+msgstr "Méthode d'arrondi"
 
 #: data/functions.xml.in:1108
 msgid "Round Downwards"
@@ -4462,14 +4430,12 @@ msgid "r:frac"
 msgstr "r:frac"
 
 #: data/functions.xml.in:1143
-#, fuzzy
 msgid "Integer Digits"
-msgstr "Division d'entier"
+msgstr "Chiffres d'un entier"
 
 #: data/functions.xml.in:1144
-#, fuzzy
 msgid "r:integerDigits"
-msgstr "r:isInteger"
+msgstr "r:integerDigits"
 
 #: data/functions.xml.in:1152 data/functions.xml.in:4436
 #: data/functions.xml.in:4447 data/functions.xml.in:4462
@@ -4478,65 +4444,64 @@ msgid "Length"
 msgstr "Longueur"
 
 #: data/functions.xml.in:1156
-#, fuzzy
 msgid "Get Digit"
-msgstr "Octal"
+msgstr "Lire un chiffre"
 
 #: data/functions.xml.in:1157
-#, fuzzy
 msgid "r:digitGet,numberDigit"
-msgstr "r:isInteger"
+msgstr "r:digitGet,numberDigit"
 
 #: data/functions.xml.in:1158
 msgid ""
 "Returns digit at specified position (index of first digit left of decimal "
 "sign is zero)."
 msgstr ""
+"Retourne le chiffre à la position indiquée (l'index du premier chiffre à "
+"gauche du séparateur décimal est zéro)."
 
 #: data/functions.xml.in:1163 data/functions.xml.in:1177
 #: data/functions.xml.in:3860 data/functions.xml.in:3905
-#, fuzzy
 msgid "Position"
-msgstr "Position en x"
+msgstr "Position"
 
 #: data/functions.xml.in:1170
-#, fuzzy
 msgid "Set Digit"
-msgstr "Ensemble de chiffres"
+msgstr "Modifier un chiffre"
 
 #: data/functions.xml.in:1171
 msgid "r:digitSet"
-msgstr ""
+msgstr "r:digitSet"
 
 #: data/functions.xml.in:1172
 msgid ""
 "Sets the digit at specified position (index of first digit left of decimal "
 "sign is zero)."
 msgstr ""
+"Modifie le chiffre à la position indiquée (l'index du premier chiffre à "
+"gauche du séparateur décimal est zéro)."
 
 #: data/functions.xml.in:1187
 msgid "Clip"
-msgstr ""
+msgstr "Borner"
 
 #: data/functions.xml.in:1188
-#, fuzzy
 msgid "r:clip"
-msgstr "r:classe"
+msgstr "r:clip"
 
 #: data/functions.xml.in:1189
 msgid ""
 "Clips or limits the input value to be between the lower and upper bounds."
 msgstr ""
+"Limite la valeur d'entrée à l'intervalle compris entre les bornes inférieure "
+"et supérieure."
 
 #: data/functions.xml.in:1196
-#, fuzzy
 msgid "Lower bound"
-msgstr "Limite inférieure"
+msgstr "Borne inférieure"
 
 #: data/functions.xml.in:1200
-#, fuzzy
 msgid "Upper bound"
-msgstr "Limite supérieure"
+msgstr "Borne supérieure"
 
 #: data/functions.xml.in:1206
 msgid "Number Bases"
@@ -4580,6 +4545,36 @@ msgid ""
 "is manually selected, the specified expression is always converted to a "
 "single number."
 msgstr ""
+"Retourne une valeur à partir d'une expression dans la base de numération "
+"indiquée. Pour les bases comprises entre -62 et 62, les expressions "
+"mathématiques complètes (opérateurs et fonctions compris) sont prises en "
+"charge ; pour les autres bases, l'expression indiquée est convertie en un "
+"seul nombre.\n"
+"\n"
+"Les bases ≤ 36 utilisent les chiffres 0-9 et A-Z (insensibles à la casse).\n"
+"\n"
+"Les bases comprises entre 37 et 62 utilisent comme chiffres des lettres "
+"sensibles à la casse (0-9, A-Z, a-z) ('z' vaut 61).\n"
+"\n"
+"Les bases supérieures à 62 utilisent des caractères Unicode comme chiffres, "
+"avec le code du caractère comme valeur (p. ex. '0' vaut 48). Les caractères "
+"d'échappement sont alors pris en charge (p. ex. '\\0' = 0, '\\523' = 523, "
+"'\\x7f' = 127).\n"
+"\n"
+"Les bases négatives utilisent les mêmes chiffres que les bases positives "
+"correspondantes, et les chiffres des bases non entières sont déterminés en "
+"arrondissant la base en s'éloignant de zéro. Par défaut, les bases qui ne "
+"sont pas des nombres réels utilisent les chiffres 0-9 et A-Z.\n"
+"\n"
+"L'ensemble de chiffres utilisé peut être choisi avec le troisième argument "
+"(0 par défaut, pour une sélection automatique). Indiquez 1 pour les chiffres "
+"0-9 et A-Z, 2 pour 0-9, A-Z et a-z, 3 pour les chiffres Unicode et 4 pour "
+"les mots téléphoniques (p. ex. ABC=2, DEF=3, etc.), ou saisissez une chaîne "
+"de texte contenant tous les chiffres dans l'ordre croissant (p. ex. "
+"\"0123456789\"), éventuellement séparés par des points-virgules (pour "
+"permettre plusieurs chiffres équivalents, p. ex. \"0;aA1;bB2;cC3\"). Lorsque "
+"l'ensemble de chiffres est choisi manuellement, l'expression indiquée est "
+"toujours convertie en un seul nombre."
 
 #: data/functions.xml.in:1228
 msgid "Set of digits"
@@ -4590,9 +4585,8 @@ msgstr "Ensemble de chiffres"
 #: data/functions.xml.in:1281 data/functions.xml.in:1292
 #: data/functions.xml.in:1306 data/functions.xml.in:1959
 #: data/functions.xml.in:3699
-#, fuzzy
 msgid "Reverse conversion"
-msgstr "Arccosinus"
+msgstr "Conversion inverse"
 
 #: data/functions.xml.in:1235
 msgid "Binary"
@@ -4608,6 +4602,9 @@ msgid ""
 "numbers beginning with '1' are interpreted as negative binary numbers using "
 "two's complement."
 msgstr ""
+"Retourne une valeur à partir d'une expression binaire. Si complément à deux "
+"est vrai, les nombres commençant par '1' sont interprétés comme des nombres "
+"binaires négatifs en complément à deux."
 
 #: data/functions.xml.in:1239
 msgid "Binary number"
@@ -4663,6 +4660,9 @@ msgid ""
 "numbers beginning with 8 or higher are interpreted as negative hexadecimal "
 "numbers using two's complement."
 msgstr ""
+"Retourne une valeur à partir d'une expression hexadécimale. Si complément à "
+"deux est vrai, les nombres commençant par 8 ou plus sont interprétés comme "
+"des nombres hexadécimaux négatifs en complément à deux."
 
 #: data/functions.xml.in:1275
 msgid "Hexadecimal number"
@@ -4670,7 +4670,7 @@ msgstr "Nombre hexadécimal"
 
 #: data/functions.xml.in:1285
 msgid "Bijective base-26"
-msgstr ""
+msgstr "Base 26 bijective"
 
 #: data/functions.xml.in:1286
 msgid "r:bijective"
@@ -4681,13 +4681,14 @@ msgid ""
 "Returns a value from an expression in bijective base-26. Conversion in the "
 "opposite direction is also supported."
 msgstr ""
+"Retourne une valeur à partir d'une expression en base 26 bijective. La "
+"conversion dans le sens inverse est aussi prise en charge."
 
 #: data/functions.xml.in:1289
 msgid "Bijective base-26 number"
-msgstr ""
+msgstr "Nombre en base 26 bijective"
 
 #: data/functions.xml.in:1296
-#, fuzzy
 msgid "Binary-Coded Decimal (BCD)"
 msgstr "Décimal codé binaire (DCB)"
 
@@ -4696,14 +4697,13 @@ msgid "r:bcd"
 msgstr "dcb"
 
 #: data/functions.xml.in:1299
-#, fuzzy
 msgid "Binary-coded decimal number"
-msgstr "Nombre hexadécimal"
+msgstr "Nombre décimal codé binaire"
 
 #. Packed binary-coded decimal
 #: data/functions.xml.in:1303
 msgid "Packed"
-msgstr ""
+msgstr "Compacté"
 
 #: data/functions.xml.in:1311
 msgid "Integers"
@@ -4835,6 +4835,7 @@ msgstr "Fonction zêta de Riemann"
 #: data/functions.xml.in:1394
 msgid "Calculates Hurwitz zeta function if the second argument is not 1."
 msgstr ""
+"Calcule la fonction zêta de Hurwitz si le second argument est différent de 1."
 
 #: data/functions.xml.in:1395
 msgid "r:zeta"
@@ -4846,7 +4847,7 @@ msgstr "Point intégral"
 
 #: data/functions.xml.in:1400
 msgid "Hurwitz zeta argument"
-msgstr ""
+msgstr "Argument de la fonction zêta de Hurwitz"
 
 #: data/functions.xml.in:1404
 msgid "Kronecker Delta"
@@ -4854,11 +4855,11 @@ msgstr "Symbole de Kronecker"
 
 #: data/functions.xml.in:1405
 msgid "r:kronecker,kronecker_delta"
-msgstr ""
+msgstr "r:kronecker,kronecker_delta"
 
 #: data/functions.xml.in:1406
 msgid "Returns 0 if i != j and 1 if i = j."
-msgstr ""
+msgstr "Retourne 0 si i != j et 1 si i = j."
 
 #: data/functions.xml.in:1409
 msgid "Value 1 (i)"
@@ -4893,10 +4894,8 @@ msgid "r:sigmoid"
 msgstr "r:sigmoid"
 
 #: data/functions.xml.in:1447
-#, fuzzy
-#| msgid "Special Functions"
 msgid "Step Functions"
-msgstr "Fonction remarquable"
+msgstr "Fonctions échelon"
 
 #: data/functions.xml.in:1449
 msgid "Heaviside Step Function"
@@ -4911,6 +4910,8 @@ msgid ""
 "Discontinuous function also known as \"unit step function\". Returns 0 if x "
 "< 0, 1 if x > 0, and 1/2 if x = 0."
 msgstr ""
+"Fonction discontinue, aussi appelée « fonction échelon unité ». Retourne 0 "
+"si x < 0, 1 si x > 0 et 1/2 si x = 0."
 
 #: data/functions.xml.in:1454
 msgid "Dirac Delta Function"
@@ -4922,7 +4923,7 @@ msgstr "r:dirac,au:δ"
 
 #: data/functions.xml.in:1456
 msgid "Returns 0 if x is non-zero, and infinity if x is zero."
-msgstr ""
+msgstr "Retourne 0 si x est non nul et l'infini si x est nul."
 
 #: data/functions.xml.in:1459
 msgid "Ramp Function"
@@ -4975,7 +4976,7 @@ msgstr "r:im,au:ℑ"
 
 #: data/functions.xml.in:1507
 msgid "Principal Argument"
-msgstr "Argument principale"
+msgstr "Argument principal"
 
 #: data/functions.xml.in:1508
 msgid "r:arg"
@@ -5006,6 +5007,8 @@ msgid ""
 "Returns the principal square root (for positive values the positive root is "
 "returned)."
 msgstr ""
+"Retourne la racine carrée principale (pour les valeurs positives, la racine "
+"positive est retournée)."
 
 #: data/functions.xml.in:1534
 msgid "Cube Root"
@@ -5016,10 +5019,8 @@ msgid "r:cbrt,aou:∛"
 msgstr "r:cbrt,aou:∛"
 
 #: data/functions.xml.in:1536
-#, fuzzy
-#| msgid "Returns the highest value."
 msgid "Returns the third real root."
-msgstr "Retourne la plus grande valeur."
+msgstr "Retourne la racine cubique réelle."
 
 #: data/functions.xml.in:1542
 msgid "Nth root"
@@ -5034,6 +5035,8 @@ msgid ""
 "Returns the real root. For negative values the degree must be odd. Complex "
 "values are not allowed."
 msgstr ""
+"Retourne la racine réelle. Pour les valeurs négatives, le degré doit être "
+"impair. Les valeurs complexes ne sont pas acceptées."
 
 #. nth root argument
 #: data/functions.xml.in:1550 data/functions.xml.in:1561
@@ -5041,14 +5044,12 @@ msgid "Degree (n)"
 msgstr "n"
 
 #: data/functions.xml.in:1554
-#, fuzzy
 msgid "All Roots"
-msgstr "r:root"
+msgstr "Toutes les racines"
 
 #: data/functions.xml.in:1555
-#, fuzzy
 msgid "r:allroots"
-msgstr "r:root"
+msgstr "r:allroots"
 
 #: data/functions.xml.in:1565 data/functions.xml.in:4392
 msgid "Square"
@@ -5095,6 +5096,8 @@ msgid ""
 "Returns the inverse function for x*e^x as ln() does for e^x. Only the "
 "principal branch and real valued results are currently supported."
 msgstr ""
+"Retourne la réciproque de x*e^x, comme ln() pour e^x. Seuls la branche "
+"principale et les résultats réels sont actuellement pris en charge."
 
 #: data/functions.xml.in:1603
 msgid "Branch"
@@ -5109,14 +5112,12 @@ msgid "r:cis"
 msgstr "r:cis"
 
 #: data/functions.xml.in:1614
-#, fuzzy
 msgid "Power Tower"
-msgstr "Chevaux"
+msgstr "Tour de puissances"
 
 #: data/functions.xml.in:1615
-#, fuzzy
 msgid "r:powertower"
-msgstr "r:rood,p:roods"
+msgstr "r:powertower"
 
 #: data/functions.xml.in:1625
 msgid "Base-2 Logarithm"
@@ -5124,7 +5125,7 @@ msgstr "Logarithme en base 2"
 
 #: data/functions.xml.in:1626
 msgid "rs:log2,lb,o:log_2"
-msgstr ""
+msgstr "rs:log2,lb,o:log_2"
 
 #: data/functions.xml.in:1635
 msgid "Base-10 Logarithm"
@@ -5132,7 +5133,7 @@ msgstr "Logarithme en base 10"
 
 #: data/functions.xml.in:1636
 msgid "rs:log10,lg,o:log_10"
-msgstr ""
+msgstr "rs:log10,lg,o:log_10"
 
 #: data/functions.xml.in:1645
 msgid "2 raised to the power X"
@@ -5164,7 +5165,7 @@ msgstr "Retourne la racine carrée de x * pi"
 
 #: data/functions.xml.in:1666
 msgid "Non-negative value"
-msgstr "Valeur strictement positive"
+msgstr "Valeur positive ou nulle"
 
 #: data/functions.xml.in:1672
 msgid "Trigonometry"
@@ -5285,6 +5286,8 @@ msgid ""
 "Computes the principal value of the argument function applied to the complex "
 "number x+iy."
 msgstr ""
+"Calcule la valeur principale de la fonction argument appliquée au nombre "
+"complexe x+iy."
 
 #: data/functions.xml.in:1736
 msgid "Y"
@@ -5318,10 +5321,8 @@ msgid "r:radtodef"
 msgstr "r:radtodef"
 
 #: data/functions.xml.in:1750
-#, fuzzy
-#| msgid "Radiance"
 msgid "Radians"
-msgstr "Luminance énergétique"
+msgstr "Radians"
 
 #: data/functions.xml.in:1754
 msgid "Default Angle Unit to Radians"
@@ -5332,10 +5333,8 @@ msgid "r:deftorad"
 msgstr "r:deftorad"
 
 #: data/functions.xml.in:1762
-#, fuzzy
-#| msgid "Cosecant"
 msgid "Secant"
-msgstr "Cosécante"
+msgstr "Sécante"
 
 #: data/functions.xml.in:1763
 msgid "r:sec"
@@ -5435,7 +5434,7 @@ msgstr "Divers"
 
 #: data/functions.xml.in:1867
 msgid "IEEE 754 Floating-Point"
-msgstr ""
+msgstr "Virgule flottante IEEE 754"
 
 #: data/functions.xml.in:1868
 msgid "r:float"
@@ -5448,10 +5447,14 @@ msgid ""
 "third argument (exponent bits) is set to zero, the standard number of "
 "exponent bits will be used (e.g. 8 for 32-bit format)."
 msgstr ""
+"Lit un nombre dans un format à virgule flottante IEEE 754. Le nombre est lu "
+"comme un nombre binaire, sauf s'il contient d'autres chiffres que 1 ou 0. Si "
+"le troisième argument (bits d'exposant) vaut zéro, le nombre standard de "
+"bits d'exposant est utilisé (p. ex. 8 pour le format 32 bits)."
 
 #: data/functions.xml.in:1871
 msgid "Floating-point number (binary)"
-msgstr ""
+msgstr "Nombre à virgule flottante (binaire)"
 
 #: data/functions.xml.in:1874 data/functions.xml.in:1891
 #: data/functions.xml.in:1908 data/functions.xml.in:1925
@@ -5462,21 +5465,18 @@ msgstr "Nombre de bits"
 #: data/functions.xml.in:1877 data/functions.xml.in:1894
 #: data/functions.xml.in:1911 data/functions.xml.in:1928
 #: data/functions.xml.in:1945
-#, fuzzy
-#| msgid "Number of bits"
 msgid "Number of exponent bits"
-msgstr "Nombre de bits"
+msgstr "Nombre de bits d'exposant"
 
 #: data/functions.xml.in:1880 data/functions.xml.in:1897
 #: data/functions.xml.in:1914 data/functions.xml.in:1931
 #: data/functions.xml.in:1948
-#, fuzzy
 msgid "Position of sign bit"
-msgstr "Infini positif"
+msgstr "Position du bit de signe"
 
 #: data/functions.xml.in:1884
 msgid "IEEE 754 Floating-Point Bits"
-msgstr ""
+msgstr "Bits de virgule flottante IEEE 754"
 
 #: data/functions.xml.in:1885
 msgid "r:floatBits"
@@ -5489,10 +5489,14 @@ msgid ""
 "(exponent bits) is set to zero, the standard number of exponent bits will be "
 "used (e.g. 8 for 32-bit format)."
 msgstr ""
+"Convertit une valeur en nombre dans un format à virgule flottante IEEE 754 "
+"et retourne le nombre correspondant à sa représentation binaire. Si le "
+"troisième argument (bits d'exposant) vaut zéro, le nombre standard de bits "
+"d'exposant est utilisé (p. ex. 8 pour le format 32 bits)."
 
 #: data/functions.xml.in:1901
 msgid "IEEE 754 Floating-Point Error"
-msgstr ""
+msgstr "Erreur de virgule flottante IEEE 754"
 
 #: data/functions.xml.in:1902
 msgid "r:floatError"
@@ -5505,10 +5509,15 @@ msgid ""
 "third argument (exponent bits) is set to zero, the standard number of "
 "exponent bits will be used (e.g. 8 for 32-bit format)."
 msgstr ""
+"Calcule l'erreur (la différence entre la valeur d'origine et la valeur "
+"convertie) lors de la conversion d'une valeur dans un format à virgule "
+"flottante IEEE 754. Si le troisième argument (bits d'exposant) vaut zéro, le "
+"nombre standard de bits d'exposant est utilisé (p. ex. 8 pour le format 32 "
+"bits)."
 
 #: data/functions.xml.in:1918
 msgid "IEEE 754 Floating-Point Components"
-msgstr ""
+msgstr "Composantes de virgule flottante IEEE 754"
 
 #: data/functions.xml.in:1919
 msgid "r:floatParts"
@@ -5521,10 +5530,14 @@ msgid ""
 "bits) is set to zero, the standard number of exponent bits will be used "
 "(e.g. 8 for 32-bit format)."
 msgstr ""
+"Convertit une valeur en nombre dans un format à virgule flottante IEEE 754 "
+"et retourne le signe, l'exposant et la mantisse dans un vecteur. Si le "
+"troisième argument (bits d'exposant) vaut zéro, le nombre standard de bits "
+"d'exposant est utilisé (p. ex. 8 pour le format 32 bits)."
 
 #: data/functions.xml.in:1935
 msgid "IEEE 754 Floating-Point Value"
-msgstr ""
+msgstr "Valeur de virgule flottante IEEE 754"
 
 #: data/functions.xml.in:1936
 msgid "r:floatValue"
@@ -5536,6 +5549,10 @@ msgid ""
 "point format. If the third argument (exponent bits) is set to zero, the "
 "standard number of exponent bits will be used (e.g. 8 for 32-bit format)."
 msgstr ""
+"Retourne la valeur la plus proche pouvant être représentée dans un format à "
+"virgule flottante IEEE 754. Si le troisième argument (bits d'exposant) vaut "
+"zéro, le nombre standard de bits d'exposant est utilisé (p. ex. 8 pour le "
+"format 32 bits)."
 
 #: data/functions.xml.in:1952
 msgid "Roman Number"
@@ -5555,11 +5572,11 @@ msgstr "Chiffre romain"
 
 #: data/functions.xml.in:1963
 msgid "Distance Between GPS Coordinates"
-msgstr ""
+msgstr "Distance entre coordonnées GPS"
 
 #: data/functions.xml.in:1964
 msgid "r:geodistance,gpsdistance"
-msgstr ""
+msgstr "r:geodistance,gpsdistance"
 
 #: data/functions.xml.in:1965
 msgid ""
@@ -5569,34 +5586,36 @@ msgid ""
 "decimal degrees), an angle (e.g. with degree unit), or a text string ending "
 "with N, S, E, or W (S for negative latitude, W for negative longitude)."
 msgstr ""
+"Calcule la distance entre deux coordonnées géodésiques avec les formules de "
+"Vincenty (système géodésique WGS 84) ou, en cas d'échec, la formule de "
+"haversine. Chaque coordonnée peut être indiquée par une valeur numérique (en "
+"degrés décimaux), un angle (p. ex. avec l'unité degré) ou une chaîne de "
+"texte se terminant par N, S, E ou W (S pour une latitude négative, W pour "
+"une longitude négative)."
 
 #: data/functions.xml.in:1967
-#, fuzzy
 msgid "Latitude 1"
-msgstr "Magnitude"
+msgstr "Latitude 1"
 
 #: data/functions.xml.in:1970
-#, fuzzy
 msgid "Longitude 1"
-msgstr "Magnitude"
+msgstr "Longitude 1"
 
 #: data/functions.xml.in:1973
-#, fuzzy
 msgid "Latitude 2"
-msgstr "Magnitude"
+msgstr "Latitude 2"
 
 #: data/functions.xml.in:1976
-#, fuzzy
 msgid "Longitude 2"
-msgstr "Magnitude"
+msgstr "Longitude 2"
 
 #: data/functions.xml.in:1980
 msgid "Convert to/from Q Format (Fixed Point)"
-msgstr ""
+msgstr "Conversion vers/depuis le format Q (virgule fixe)"
 
 #: data/functions.xml.in:1981
 msgid "r:qFormat"
-msgstr ""
+msgstr "r:qFormat"
 
 #: data/functions.xml.in:1984
 msgid ""
@@ -5605,38 +5624,39 @@ msgid ""
 "sign bit. If the value is an integer, and the fourth argument is false, the "
 "value is converted from fixed point, otherwise to."
 msgstr ""
+"Convertit vers ou depuis un nombre à virgule fixe. Correspond au format "
+"Qm.n, où m est le deuxième argument et n le troisième. m n'inclut pas le bit "
+"de signe. Si la valeur est un entier et que le quatrième argument est faux, "
+"la valeur est convertie depuis la virgule fixe ; sinon, elle est convertie "
+"vers la virgule fixe."
 
 #: data/functions.xml.in:1990 data/functions.xml.in:2010
-#, fuzzy
 msgid "Bits (integer part)"
-msgstr "n (entier)"
+msgstr "Bits (partie entière)"
 
 #: data/functions.xml.in:1994 data/functions.xml.in:2014
-#, fuzzy
 msgid "Bits (fraction part)"
-msgstr "Partie fractionnaire"
+msgstr "Bits (partie fractionnaire)"
 
 #: data/functions.xml.in:1998
 msgid "Always convert to"
-msgstr ""
+msgstr "Toujours convertir vers"
 
 #: data/functions.xml.in:2002
 msgid "Q Format Error (Fixed Point)"
-msgstr ""
+msgstr "Erreur du format Q (virgule fixe)"
 
 #: data/functions.xml.in:2003
-#, fuzzy
 msgid "r:qError"
-msgstr "r:error"
+msgstr "r:qError"
 
 #: data/functions.xml.in:2019
 msgid "Body Mass Index (BMI)"
 msgstr "Indice de masse corporelle (IMC)"
 
 #: data/functions.xml.in:2020
-#, fuzzy
 msgid "r:bmi"
-msgstr "-r:bmi"
+msgstr "r:bmi"
 
 #: data/functions.xml.in:2021
 msgid ""
@@ -5686,6 +5706,12 @@ msgid ""
 "and 1+6. Stripes are optional and only used for nested RAID levels (except "
 "1+0)."
 msgstr ""
+"Calcule la capacité des disques d'une grappe RAID utilisable pour le "
+"stockage de données. Si la combinaison du nombre de disques et du niveau "
+"RAID n'est pas valide, zéro est retourné. Les niveaux RAID pris en charge "
+"sont 0, 1, 2, 3, 4, 5, 6, 1+0/10, 0+1, 5+0/50, 6+0/60 et 1+6. Les bandes "
+"(stripes) sont facultatives et ne servent que pour les niveaux RAID "
+"imbriqués (sauf 1+0)."
 
 #: data/functions.xml.in:2046
 msgid "RAID level"
@@ -5705,29 +5731,27 @@ msgstr "Bandes"
 
 #: data/functions.xml.in:2061
 msgid "RAM Latency"
-msgstr ""
+msgstr "Latence de la RAM"
 
 #: data/functions.xml.in:2062
-#, fuzzy
 msgid "r:ramlatency"
-msgstr "Devise"
+msgstr "r:ramlatency"
 
 #: data/functions.xml.in:2066
-#, fuzzy
 msgid "Data Rate"
-msgstr "Ensembles de données"
+msgstr "Débit de données"
 
 #: data/functions.xml.in:2069
 msgid "CAS Latency"
-msgstr ""
+msgstr "Latence CAS"
 
 #: data/functions.xml.in:2073
 msgid "Word"
-msgstr ""
+msgstr "Mot"
 
 #: data/functions.xml.in:2077
 msgid "Transfers per Clock Cycle"
-msgstr ""
+msgstr "Transferts par cycle d'horloge"
 
 #: data/functions.xml.in:2082
 msgid "Depth of Field"
@@ -5747,16 +5771,23 @@ msgid ""
 "(Nikon, Pentax, Sony), 3=\"APS-C\" (Canon), 4=\"4/3\" (Four Thirds System), "
 "or 5='1\"' (Nikon 1, Sony RX10, Sony RX100) - for a diameter based on d/1500."
 msgstr ""
+"Retourne la distance estimée entre les objets les plus proches et les plus "
+"éloignés qui sont nets de façon acceptable sur une photo (profondeur de "
+"champ). Indiquez la distance focale (p. ex. 50 mm) et la distance (p. ex. 5 "
+"m) avec des unités, et le nombre f sans unité (2.8, 4.0, 5.6, etc.). "
+"Indiquez soit une limite de diamètre du cercle de confusion (p. ex. 0.05 "
+"mm), soit la taille du capteur de l'appareil - 0=\"35mm\", 1=\"APS-H\", "
+"2=\"APS-CN\" (Nikon, Pentax, Sony), 3=\"APS-C\" (Canon), 4=\"4/3\" (système "
+"Four Thirds) ou 5='1\"' (Nikon 1, Sony RX10, Sony RX100) - pour un diamètre "
+"basé sur d/1500."
 
 #: data/functions.xml.in:2088
-#, fuzzy
-#| msgid "Length"
 msgid "Focal Length"
-msgstr "Longueur"
+msgstr "Distance focale"
 
 #: data/functions.xml.in:2091
 msgid "F-stop (aperture)"
-msgstr ""
+msgstr "Nombre f (ouverture)"
 
 #: data/functions.xml.in:2095
 msgid "Distance"
@@ -5764,11 +5795,11 @@ msgstr "Distance"
 
 #: data/functions.xml.in:2098
 msgid "Circle of confusion or sensor size"
-msgstr ""
+msgstr "Cercle de confusion ou taille du capteur"
 
 #: data/functions.xml.in:2102
 msgid "American Wire Gauge Cross-Section Area"
-msgstr ""
+msgstr "Section de fil AWG (American Wire Gauge)"
 
 #: data/functions.xml.in:2103
 msgid "r:awg"
@@ -5780,14 +5811,17 @@ msgid ""
 "000=-2, 0000=-3, 00000=-4, etc). For conversion to AWG, use an equation "
 "(e.g. awg(x) = 20 mm^2)."
 msgstr ""
+"Pour les calibres plus gros que 0000 (4/0), utilisez des valeurs négatives "
+"(00=-1, 000=-2, 0000=-3, 00000=-4, etc.). Pour convertir en AWG, utilisez "
+"une équation (p. ex. awg(x) = 20 mm^2)."
 
 #: data/functions.xml.in:2107 data/functions.xml.in:2116
 msgid "AWG"
-msgstr ""
+msgstr "AWG"
 
 #: data/functions.xml.in:2111
 msgid "American Wire Gauge Diameter"
-msgstr ""
+msgstr "Diamètre de fil AWG (American Wire Gauge)"
 
 #: data/functions.xml.in:2112
 msgid "r:awgd"
@@ -5799,16 +5833,17 @@ msgid ""
 "000=-2, 0000=-3, 00000=-4, etc). For conversion to AWG, use an equation "
 "(e.g. awgd(x) = 5 mm)."
 msgstr ""
+"Pour les calibres plus gros que 0000 (4/0), utilisez des valeurs négatives "
+"(00=-1, 000=-2, 0000=-3, 00000=-4, etc.). Pour convertir en AWG, utilisez "
+"une équation (p. ex. awgd(x) = 5 mm)."
 
 #: data/functions.xml.in:2120
 msgid "Drill Bit Size"
-msgstr ""
+msgstr "Taille de foret"
 
 #: data/functions.xml.in:2121
-#, fuzzy
-#| msgid "-r:quadrillion"
 msgid "r:drillbit"
-msgstr "trilliard"
+msgstr "r:drillbit"
 
 #: data/functions.xml.in:2122
 msgid ""
@@ -5816,12 +5851,14 @@ msgid ""
 "diameter value with length unit, or drill bit diameter (with length unit), "
 "if argument is an integer or an upper-case character (quoted)"
 msgstr ""
+"Retourne le numéro ou la lettre de calibre du foret si l'argument est une "
+"fraction ou un diamètre avec unité de longueur, ou le diamètre du foret "
+"(avec unité de longueur) si l'argument est un entier ou une lettre majuscule "
+"(entre guillemets)"
 
 #: data/functions.xml.in:2128
-#, fuzzy
-#| msgid "Millimeter of Water"
 msgid "Diameter or Gauge"
-msgstr "Millimètre de colone d'eau"
+msgstr "Diamètre ou calibre"
 
 #: data/functions.xml.in:2133
 msgid "Statistics"
@@ -5836,9 +5873,8 @@ msgid "Sum (total)"
 msgstr "Somme (total)"
 
 #: data/functions.xml.in:2138
-#, fuzzy
 msgid "r:total,r:add"
-msgstr "r:total"
+msgstr "r:total,r:add"
 
 #: data/functions.xml.in:2140 data/functions.xml.in:2187
 #: data/functions.xml.in:2195 data/functions.xml.in:2203
@@ -5900,10 +5936,8 @@ msgid "Returns the most frequently occurring value."
 msgstr "Retourne la valeur qui apparaît le plus souvent."
 
 #: data/functions.xml.in:2182
-#, fuzzy
-#| msgid "Tangent"
 msgid "Range"
-msgstr "Tangente"
+msgstr "Étendue"
 
 #: data/functions.xml.in:2183
 msgid "r:range"
@@ -5915,7 +5949,7 @@ msgstr "Calcule la différence entre la valeur minimale et maximale."
 
 #: data/functions.xml.in:2191
 msgid "Median"
-msgstr "Médianne"
+msgstr "Médiane"
 
 #: data/functions.xml.in:2192
 msgid "r:median"
@@ -5975,15 +6009,14 @@ msgid "r:rand"
 msgstr "r:rand"
 
 #: data/functions.xml.in:2265
-#, fuzzy
 msgid ""
 "Generates uniformly distributed pseudo-random numbers. Returns real numbers "
 "between 0 and 1, if ceil is zero (default), or integers between 1 and "
 "(including) ceil."
 msgstr ""
-"Génère un nombre pseudo-aléatoire. Retourne un nombre réel entre 0 et 1, si "
-"le plafond est zéro (valeur par défaut), ou un entier entre 1 et le plafond "
-"(inclusivement)."
+"Génère des nombres pseudo-aléatoires uniformément distribués. Retourne des "
+"nombres réels entre 0 et 1 si le plafond est zéro (par défaut), ou des "
+"entiers entre 1 et le plafond (inclus)."
 
 #: data/functions.xml.in:2267
 msgid "Ceil"
@@ -5997,10 +6030,8 @@ msgid "Number of values"
 msgstr "Nombre de valeurs"
 
 #: data/functions.xml.in:2274
-#, fuzzy
-#| msgid "Normal Distribution"
 msgid "Normally Distributed Random Number"
-msgstr "Loi normale"
+msgstr "Nombre aléatoire (loi normale)"
 
 #: data/functions.xml.in:2275
 msgid "r:randnorm"
@@ -6011,16 +6042,12 @@ msgid "Mean"
 msgstr "Moyenne"
 
 #: data/functions.xml.in:2280
-#, fuzzy
-#| msgid "Standard deviation (σ)"
 msgid "Standard deviation"
-msgstr "Écart type (σ)"
+msgstr "Écart type"
 
 #: data/functions.xml.in:2287
-#, fuzzy
-#| msgid "Poisson Distribution"
 msgid "Poisson Distributed Random Number"
-msgstr "Loi de Poisson"
+msgstr "Nombre aléatoire (loi de Poisson)"
 
 #: data/functions.xml.in:2288
 msgid "r:randpoisson"
@@ -6029,11 +6056,11 @@ msgstr "r:randpoisson"
 #: data/functions.xml.in:2290 data/functions.xml.in:2660
 #: data/functions.xml.in:2677 data/functions.xml.in:2767
 msgid "Rate (λ)"
-msgstr "intensité (λ)"
+msgstr "Intensité (λ)"
 
 #: data/functions.xml.in:2297
 msgid "Uniformly Distributed Random Number"
-msgstr ""
+msgstr "Nombre aléatoire (loi uniforme)"
 
 #: data/functions.xml.in:2298
 msgid "r:randuniform"
@@ -6059,11 +6086,12 @@ msgid "r:randbetween"
 msgstr "r:randbetween"
 
 #: data/functions.xml.in:2317
-#, fuzzy
 msgid ""
 "Returns uniformly distributed random integers between (including) bottom and "
 "top."
-msgstr "Retourne un entier entre le bas et le haut (inclusivement)."
+msgstr ""
+"Retourne des entiers aléatoires uniformément distribués entre le bas et le "
+"haut (inclus)."
 
 #: data/functions.xml.in:2321
 msgid "Bottom"
@@ -6074,26 +6102,20 @@ msgid "Top"
 msgstr "Haut"
 
 #: data/functions.xml.in:2332
-#, fuzzy
-#| msgid "Random Number"
 msgid "Exponential Random Number"
-msgstr "Nombre aléatoire"
+msgstr "Nombre aléatoire (loi exponentielle)"
 
 #: data/functions.xml.in:2333
 msgid "r:randexp"
 msgstr "r:randexp"
 
 #: data/functions.xml.in:2336
-#, fuzzy
-#| msgid "Separator"
 msgid "Rate parameter"
-msgstr "Séparateur"
+msgstr "Paramètre d'intensité"
 
 #: data/functions.xml.in:2345
-#, fuzzy
-#| msgid "Rayleigh Distribution"
 msgid "Rayleigh Distributed Random Number"
-msgstr "Distribution de Rayleigh"
+msgstr "Nombre aléatoire (loi de Rayleigh)"
 
 #: data/functions.xml.in:2346
 msgid "r:randrayleigh"
@@ -6101,7 +6123,7 @@ msgstr "r:randrayleigh"
 
 #: data/functions.xml.in:2349
 msgid "Sigma"
-msgstr ""
+msgstr "Sigma"
 
 #: data/functions.xml.in:2359
 msgid "Means"
@@ -6137,13 +6159,11 @@ msgstr "r:trimmean"
 
 #: data/functions.xml.in:2397
 msgid "Trimmed percentage (at each end)"
-msgstr ""
+msgstr "Pourcentage tronqué (à chaque extrémité)"
 
 #: data/functions.xml.in:2401
-#, fuzzy
-#| msgid "Trimmed Mean"
 msgid "Winsorized Mean"
-msgstr "Moyenne tronquée"
+msgstr "Moyenne winsorisée"
 
 #: data/functions.xml.in:2402
 msgid "r:winsormean"
@@ -6151,7 +6171,7 @@ msgstr "r:winsormean"
 
 #: data/functions.xml.in:2412
 msgid "Winsorized percentage (at each end)"
-msgstr ""
+msgstr "Pourcentage winsorisé (à chaque extrémité)"
 
 #: data/functions.xml.in:2416
 msgid "Weighted Mean"
@@ -6174,10 +6194,8 @@ msgid "r:rms"
 msgstr "r:rms"
 
 #: data/functions.xml.in:2438
-#, fuzzy
-#| msgid "Momentum"
 msgid "Moments"
-msgstr "Quantité de mouvement"
+msgstr "Moments"
 
 #: data/functions.xml.in:2440
 msgid "Standard Deviation (entire population)"
@@ -6228,10 +6246,8 @@ msgid "r:meandev"
 msgstr "r:meandev"
 
 #: data/functions.xml.in:2497
-#, fuzzy
-#| msgid "Radiance"
 msgid "Covariance"
-msgstr "Luminance énergétique"
+msgstr "Covariance"
 
 #: data/functions.xml.in:2498
 msgid "r:cov,r:covar"
@@ -6251,7 +6267,7 @@ msgstr "Donnée 2"
 
 #: data/functions.xml.in:2511
 msgid "Pooled Variance"
-msgstr ""
+msgstr "Variance groupée"
 
 #: data/functions.xml.in:2512
 msgid "r:poolvar"
@@ -6263,12 +6279,11 @@ msgstr "Régression"
 
 #: data/functions.xml.in:2527
 msgid "Simple Linear Fit"
-msgstr ""
+msgstr "Régression linéaire simple"
 
 #: data/functions.xml.in:2528
-#, fuzzy
 msgid "r:linearfit"
-msgstr "r:linearfunction"
+msgstr "r:linearfit"
 
 #: data/functions.xml.in:2529
 msgid ""
@@ -6278,28 +6293,30 @@ msgid ""
 "is used for sequential y values (with x values 1, 2, ..., n). It is possible "
 "to pass both x and y values in a two column matrix as the first argument."
 msgstr ""
+"Retourne la fonction linéaire estimée, pour un ensemble de valeurs x et y, "
+"par régression linéaire simple avec une seule variable explicative et la "
+"méthode des moindres carrés ordinaires. Si le vecteur des valeurs y est "
+"vide, le premier argument est utilisé comme valeurs y successives (avec les "
+"valeurs x 1, 2, ..., n). Il est possible de passer les valeurs x et y dans "
+"une matrice à deux colonnes comme premier argument."
 
 #: data/functions.xml.in:2535 data/functions.xml.in:2551
 #: data/functions.xml.in:2567
-#, fuzzy
 msgid "X values"
-msgstr "Valeur"
+msgstr "Valeurs de x"
 
 #: data/functions.xml.in:2538 data/functions.xml.in:2554
 #: data/functions.xml.in:2570
-#, fuzzy
 msgid "Y values"
-msgstr "Valeur"
+msgstr "Valeurs de y"
 
 #: data/functions.xml.in:2542
-#, fuzzy
 msgid "Quadratic Fit"
-msgstr "Moyenne quadratique (RMS)"
+msgstr "Régression quadratique"
 
 #: data/functions.xml.in:2543
-#, fuzzy
 msgid "r:quadraticfit"
-msgstr "r:quartile"
+msgstr "r:quadraticfit"
 
 #: data/functions.xml.in:2544
 msgid ""
@@ -6308,16 +6325,19 @@ msgid ""
 "values (with x values 1, 2, ..., n). It is possible to pass both x and y "
 "values in a two column matrix as the first argument."
 msgstr ""
+"Ajuste les données à un polynôme de degré 2 par la méthode des moindres "
+"carrés. Si le vecteur des valeurs y est vide, le premier argument est "
+"utilisé comme valeurs y successives (avec les valeurs x 1, 2, ..., n). Il "
+"est possible de passer les valeurs x et y dans une matrice à deux colonnes "
+"comme premier argument."
 
 #: data/functions.xml.in:2558
-#, fuzzy
 msgid "Cubic Fit"
-msgstr "Mètre cube"
+msgstr "Régression cubique"
 
 #: data/functions.xml.in:2559
-#, fuzzy
 msgid "r:cubicfit"
-msgstr "r:cube"
+msgstr "r:cubicfit"
 
 #: data/functions.xml.in:2560
 msgid ""
@@ -6326,6 +6346,11 @@ msgid ""
 "values (with x values 1, 2, ..., n). It is possible to pass both x and y "
 "values in a two column matrix as the first argument."
 msgstr ""
+"Ajuste les données à un polynôme de degré 3 par la méthode des moindres "
+"carrés. Si le vecteur des valeurs y est vide, le premier argument est "
+"utilisé comme valeurs y successives (avec les valeurs x 1, 2, ..., n). Il "
+"est possible de passer les valeurs x et y dans une matrice à deux colonnes "
+"comme premier argument."
 
 #: data/functions.xml.in:2575
 msgid "Correlation"
@@ -6336,13 +6361,12 @@ msgid "Pearson's Correlation Coefficient"
 msgstr "Coefficient de corrélation de Pearson"
 
 #: data/functions.xml.in:2578
-#, fuzzy
 msgid "r:pearson,r:correl,r:cor"
-msgstr "r:pearson,r:correl"
+msgstr "r:pearson,r:correl,r:cor"
 
 #: data/functions.xml.in:2588
 msgid "Spearman's Rho"
-msgstr ""
+msgstr "Rho de Spearman"
 
 #: data/functions.xml.in:2589
 msgid "r:spearman"
@@ -6353,10 +6377,8 @@ msgid "Statistical Tests"
 msgstr "Test statistique"
 
 #: data/functions.xml.in:2603
-#, fuzzy
-#| msgid "Paired T-Test"
 msgid "Unpaired T-Test"
-msgstr "Test du T"
+msgstr "Test t non apparié"
 
 #: data/functions.xml.in:2604
 msgid "r:ttest"
@@ -6387,6 +6409,8 @@ msgid ""
 "Returns the probability mass or cumulative distribution function of the "
 "binomial distribution."
 msgstr ""
+"Retourne la fonction de masse ou la fonction de répartition de la loi "
+"binomiale."
 
 #: data/functions.xml.in:2634
 msgid "Number of successes (k)"
@@ -6408,7 +6432,7 @@ msgstr "Probabilité (p)"
 #: data/functions.xml.in:2918 data/functions.xml.in:2934
 #: data/functions.xml.in:2970 data/functions.xml.in:3009
 msgid "Cumulative"
-msgstr ""
+msgstr "Cumulée"
 
 #: data/functions.xml.in:2651
 msgid "Exponential Distribution"
@@ -6419,21 +6443,16 @@ msgid "r:expondist"
 msgstr "r:expondist"
 
 #: data/functions.xml.in:2653
-#, fuzzy
-#| msgid ""
-#| "Returns the probability density p(x) at x for a Pareto distribution with "
-#| "exponent and scale. (from Gnumeric)"
 msgid ""
 "Returns the probability density or cumulative distribution function of the "
 "exponential distribution."
 msgstr ""
-"Retourne la densité de probabilité p(x) au x choisi pour une distribution de "
-"Pareto avec l'exposant et l'échelle. (utilise Gnumeric)"
+"Retourne la densité de probabilité ou la fonction de répartition de la loi "
+"exponentielle."
 
 #: data/functions.xml.in:2668
-#, fuzzy
 msgid "Exponential Inverse Cumulative Distribution"
-msgstr "Loi normale"
+msgstr "Fonction de répartition inverse (loi exponentielle)"
 
 #: data/functions.xml.in:2669
 msgid "r:expinv"
@@ -6443,7 +6462,7 @@ msgstr "r:expinv"
 #: data/functions.xml.in:2851 data/functions.xml.in:2886
 #: data/functions.xml.in:2943 data/functions.xml.in:2979
 msgid "P"
-msgstr ""
+msgstr "P"
 
 #: data/functions.xml.in:2682
 msgid "Logistic Distribution"
@@ -6454,16 +6473,12 @@ msgid "r:logistic"
 msgstr "r:logistic"
 
 #: data/functions.xml.in:2684
-#, fuzzy
-#| msgid ""
-#| "Returns the probability density p(x) at x for a Pareto distribution with "
-#| "exponent and scale. (from Gnumeric)"
 msgid ""
 "Returns the probability density or cumulative distribution function of the "
 "logistic distribution."
 msgstr ""
-"Retourne la densité de probabilité p(x) au x choisi pour une distribution de "
-"Pareto avec l'exposant et l'échelle. (utilise Gnumeric)"
+"Retourne la densité de probabilité ou la fonction de répartition de la loi "
+"logistique."
 
 #: data/functions.xml.in:2690
 msgid "Scale (s)"
@@ -6482,16 +6497,12 @@ msgid "r:normdist"
 msgstr "r:normdist"
 
 #: data/functions.xml.in:2703
-#, fuzzy
-#| msgid ""
-#| "Returns the probability density p(x) at x for a Pareto distribution with "
-#| "exponent and scale. (from Gnumeric)"
 msgid ""
 "Returns the probability density or cumulative distribution function of the "
 "normal distribution."
 msgstr ""
-"Retourne la densité de probabilité p(x) au x choisi pour une distribution de "
-"Pareto avec l'exposant et l'échelle. (utilise Gnumeric)"
+"Retourne la densité de probabilité ou la fonction de répartition de la loi "
+"normale."
 
 #: data/functions.xml.in:2709 data/functions.xml.in:2729
 msgid "Mean (μ)"
@@ -6502,14 +6513,12 @@ msgid "Standard deviation (σ)"
 msgstr "Écart type (σ)"
 
 #: data/functions.xml.in:2720
-#, fuzzy
 msgid "Inverse Normal Cumulative Distribution"
-msgstr "Loi normale"
+msgstr "Fonction de répartition inverse (loi normale)"
 
 #: data/functions.xml.in:2721
-#, fuzzy
 msgid "r:normdistinv"
-msgstr "r:normdist"
+msgstr "r:normdistinv"
 
 #: data/functions.xml.in:2737
 msgid "Pareto Distribution"
@@ -6520,16 +6529,12 @@ msgid "r:pareto"
 msgstr "r:pareto"
 
 #: data/functions.xml.in:2739
-#, fuzzy
-#| msgid ""
-#| "Returns the probability density p(x) at x for a Rayleigh distribution "
-#| "with scale parameter sigma. (from Gnumeric)"
 msgid ""
 "Returns the probability density or cumulative distribution function of the "
 "Pareto distribution."
 msgstr ""
-"Retourne la densité de probabilité p(x) au x choisi pour une distribution de "
-"Rayleigh avec le paramètre d'échelle sigma. (utilise Gnumeric)"
+"Retourne la densité de probabilité ou la fonction de répartition de la loi "
+"de Pareto."
 
 #: data/functions.xml.in:2746 data/functions.xml.in:2910
 msgid "Shape (α)"
@@ -6548,84 +6553,65 @@ msgid "r:poisson"
 msgstr "r:poisson"
 
 #: data/functions.xml.in:2760
-#, fuzzy
-#| msgid ""
-#| "Returns the probability density p(x) at x for a Pareto distribution with "
-#| "exponent and scale. (from Gnumeric)"
 msgid ""
 "Returns the probability density or cumulative distribution function of the "
 "Poisson distribution."
 msgstr ""
-"Retourne la densité de probabilité p(x) au x choisi pour une distribution de "
-"Pareto avec l'exposant et l'échelle. (utilise Gnumeric)"
+"Retourne la densité de probabilité ou la fonction de répartition de la loi "
+"de Poisson."
 
 #: data/functions.xml.in:2775
 msgid "Rayleigh Distribution"
-msgstr "Distribution de Rayleigh"
+msgstr "Loi de Rayleigh"
 
 #: data/functions.xml.in:2776
 msgid "r:rayleigh"
 msgstr "r:rayleigh"
 
 #: data/functions.xml.in:2777
-#, fuzzy
-#| msgid ""
-#| "Returns the probability density p(x) at x for a Pareto distribution with "
-#| "exponent and scale. (from Gnumeric)"
 msgid ""
 "Returns the probability density or cumulative distribution function of the "
 "Rayleigh distribution."
 msgstr ""
-"Retourne la densité de probabilité p(x) au x choisi pour une distribution de "
-"Pareto avec l'exposant et l'échelle. (utilise Gnumeric)"
+"Retourne la densité de probabilité ou la fonction de répartition de la loi "
+"de Rayleigh."
 
 #: data/functions.xml.in:2784 data/functions.xml.in:2803
 msgid "Scale (σ)"
 msgstr "Échelle (σ)"
 
 #: data/functions.xml.in:2792
-#, fuzzy
-#| msgid "Rayleigh Distribution"
 msgid "Rayleigh Tail Distribution"
-msgstr "Distribution de Rayleigh"
+msgstr "Loi de Rayleigh (queue)"
 
 #: data/functions.xml.in:2793
 msgid "r:rayleightail"
 msgstr "r:rayleightail"
 
 #: data/functions.xml.in:2794
-#, fuzzy
-#| msgid ""
-#| "Returns the probability density p(x) at x for a Rayleigh distribution "
-#| "with scale parameter sigma. (from Gnumeric)"
 msgid ""
 "Returns the probability density p(x) at x for a Rayleigh tail distribution "
 "with scale parameter sigma and a lower limit. (from Gnumeric)"
 msgstr ""
-"Retourne la densité de probabilité p(x) au x choisi pour une distribution de "
-"Rayleigh avec le paramètre d'échelle sigma. (utilise Gnumeric)"
+"Retourne la densité de probabilité p(x) en x pour une loi de Rayleigh "
+"(queue) de paramètre d'échelle sigma et de limite inférieure donnée. "
+"(d'après Gnumeric)"
 
 #: data/functions.xml.in:2808
 msgid "Gamma Distribution"
 msgstr "Loi Gamma"
 
 #: data/functions.xml.in:2809
-#, fuzzy
-#| msgid "r:gamma"
 msgid "r:gammadist"
-msgstr "r:gamma"
+msgstr "r:gammadist"
 
 #: data/functions.xml.in:2810
-#, fuzzy
-#| msgid ""
-#| "Returns the probability density p(x) at x for a Rayleigh distribution "
-#| "with scale parameter sigma. (from Gnumeric)"
 msgid ""
 "Returns the probability density or cumulative distribution function of the "
 "gamma distribution."
 msgstr ""
-"Retourne la densité de probabilité p(x) au x choisi pour une distribution de "
-"Rayleigh avec le paramètre d'échelle sigma. (utilise Gnumeric)"
+"Retourne la densité de probabilité ou la fonction de répartition de la loi "
+"gamma."
 
 #: data/functions.xml.in:2817 data/functions.xml.in:2874
 #: data/functions.xml.in:2895
@@ -6641,71 +6627,56 @@ msgid "Chi-Square Distribution"
 msgstr "Loi du chi carré"
 
 #: data/functions.xml.in:2830
-#, fuzzy
-#| msgid "r:tdist"
 msgid "r:chisqdist"
-msgstr "r:tdist"
+msgstr "r:chisqdist"
 
 #: data/functions.xml.in:2831
-#, fuzzy
-#| msgid ""
-#| "Returns the probability density p(x) at x for a Pareto distribution with "
-#| "exponent and scale. (from Gnumeric)"
 msgid ""
 "Returns the probability density or cumulative distribution function of the "
 "chi-square distribution."
 msgstr ""
-"Retourne la densité de probabilité p(x) au x choisi pour une distribution de "
-"Pareto avec l'exposant et l'échelle. (utilise Gnumeric)"
+"Retourne la densité de probabilité ou la fonction de répartition de la loi "
+"du chi carré."
 
 #: data/functions.xml.in:2838 data/functions.xml.in:2856
 msgid "Degrees of freedom (k)"
-msgstr "degrés de liberté (k)"
+msgstr "Degrés de liberté (k)"
 
 #: data/functions.xml.in:2846
-#, fuzzy
 msgid "Inverse of Chi-Square Cumulative Distribution"
-msgstr "Loi du chi carré"
+msgstr "Fonction de répartition inverse (loi du chi carré)"
 
 #: data/functions.xml.in:2847
-#, fuzzy
 msgid "r:chisqdistinv"
-msgstr "r:tdist"
+msgstr "r:chisqdistinv"
 
 #: data/functions.xml.in:2861
 msgid "Weibull Distribution"
 msgstr "Loi de Weibull"
 
 #: data/functions.xml.in:2862
-#, fuzzy
-#| msgid "r:betadist"
 msgid "r:weibulldist"
-msgstr "r:betadist"
+msgstr "r:weibulldist"
 
 #: data/functions.xml.in:2863
-#, fuzzy
-#| msgid ""
-#| "Returns the probability density p(x) at x for a Pareto distribution with "
-#| "exponent and scale. (from Gnumeric)"
 msgid ""
 "Returns the probability density or cumulative distribution function of the "
 "Weibull distribution."
 msgstr ""
-"Retourne la densité de probabilité p(x) au x choisi pour une distribution de "
-"Pareto avec l'exposant et l'échelle. (utilise Gnumeric)"
+"Retourne la densité de probabilité ou la fonction de répartition de la loi "
+"de Weibull."
 
 #: data/functions.xml.in:2870 data/functions.xml.in:2891
 msgid "Scale (λ)"
 msgstr "Échelle (λ)"
 
 #: data/functions.xml.in:2882
-#, fuzzy
 msgid "Weibull Inverse Cumulative Distribution"
-msgstr "Loi normale"
+msgstr "Fonction de répartition inverse (loi de Weibull)"
 
 #: data/functions.xml.in:2883
 msgid "r:wblinv"
-msgstr ""
+msgstr "r:wblinv"
 
 #: data/functions.xml.in:2900
 msgid "Beta Distribution"
@@ -6716,16 +6687,12 @@ msgid "r:betadist"
 msgstr "r:betadist"
 
 #: data/functions.xml.in:2902
-#, fuzzy
-#| msgid ""
-#| "Returns the probability density p(x) at x for a Pareto distribution with "
-#| "exponent and scale. (from Gnumeric)"
 msgid ""
 "Returns the probability density or cumulative distribution function of the "
 "beta distribution."
 msgstr ""
-"Retourne la densité de probabilité p(x) au x choisi pour une distribution de "
-"Pareto avec l'exposant et l'échelle. (utilise Gnumeric)"
+"Retourne la densité de probabilité ou la fonction de répartition de la loi "
+"bêta."
 
 #: data/functions.xml.in:2914
 msgid "Shape (β)"
@@ -6740,30 +6707,24 @@ msgid "r:tdist"
 msgstr "r:tdist"
 
 #: data/functions.xml.in:2924
-#, fuzzy
-#| msgid ""
-#| "Returns the probability density p(x) at x for a Pareto distribution with "
-#| "exponent and scale. (from Gnumeric)"
 msgid ""
 "Returns the probability density or cumulative distribution function of the "
 "Student's t distribution."
 msgstr ""
-"Retourne la densité de probabilité p(x) au x choisi pour une distribution de "
-"Pareto avec l'exposant et l'échelle. (utilise Gnumeric)"
+"Retourne la densité de probabilité ou la fonction de répartition de la loi "
+"de Student."
 
 #: data/functions.xml.in:2930 data/functions.xml.in:2948
 msgid "Degrees of freedom (v)"
 msgstr "Degrés de liberté (v)"
 
 #: data/functions.xml.in:2938
-#, fuzzy
 msgid "Inverse Cumulative Student's t-distribution"
-msgstr "Loi de Student"
+msgstr "Fonction de répartition inverse (loi de Student)"
 
 #: data/functions.xml.in:2939
-#, fuzzy
 msgid "r:tdistinv"
-msgstr "r:tdist"
+msgstr "r:tdistinv"
 
 #: data/functions.xml.in:2953
 msgid "F-distribution"
@@ -6774,16 +6735,11 @@ msgid "r:fdist"
 msgstr "r:fdist"
 
 #: data/functions.xml.in:2955
-#, fuzzy
-#| msgid ""
-#| "Returns the probability density p(x) at x for a Pareto distribution with "
-#| "exponent and scale. (from Gnumeric)"
 msgid ""
 "Returns the probability density or cumulative distribution function of the F-"
 "distribution."
 msgstr ""
-"Retourne la densité de probabilité p(x) au x choisi pour une distribution de "
-"Pareto avec l'exposant et l'échelle. (utilise Gnumeric)"
+"Retourne la densité de probabilité ou la fonction de répartition de la loi F."
 
 #: data/functions.xml.in:2962 data/functions.xml.in:2984
 msgid "Degrees of freedom (numerator)"
@@ -6794,36 +6750,28 @@ msgid "Degrees of freedom (denominator)"
 msgstr "Degrés de liberté (dénominateur)"
 
 #: data/functions.xml.in:2974
-#, fuzzy
 msgid "Inverse Cumulative F-distribution"
-msgstr "Loi normale"
+msgstr "Fonction de répartition inverse (loi F)"
 
 #: data/functions.xml.in:2975
-#, fuzzy
 msgid "r:fdistinv"
-msgstr "r:fdist"
+msgstr "r:fdistinv"
 
 #: data/functions.xml.in:2993
 msgid "Cauchy Distribution"
 msgstr "Loi de Cauchy"
 
 #: data/functions.xml.in:2994
-#, fuzzy
-#| msgid "r:betadist"
 msgid "r:cauchydist"
-msgstr "r:betadist"
+msgstr "r:cauchydist"
 
 #: data/functions.xml.in:2995
-#, fuzzy
-#| msgid ""
-#| "Returns the probability density p(x) at x for a Pareto distribution with "
-#| "exponent and scale. (from Gnumeric)"
 msgid ""
 "Returns the probability density or cumulative distribution function of the "
 "Cauchy distribution."
 msgstr ""
-"Retourne la densité de probabilité p(x) au x choisi pour une distribution de "
-"Pareto avec l'exposant et l'échelle. (utilise Gnumeric)"
+"Retourne la densité de probabilité ou la fonction de répartition de la loi "
+"de Cauchy."
 
 #: data/functions.xml.in:3002
 msgid "Location (x_0)"
@@ -6853,6 +6801,11 @@ msgid ""
 "2697 BCE and chinese leap months are indicated by adding 12 to the month "
 "number (e.g. leap month 4 = 16)."
 msgstr ""
+"Retourne une date. Les calendriers disponibles sont grégorien (1), hébreu "
+"(2), islamique (3), persan (4), indien (5), chinois (6), julien (7), "
+"milankovic (8), copte (9), éthiopien (10) et égyptien (11). L'année chinoise "
+"utilise une époque de 2697 av. J.-C. et les mois intercalaires chinois sont "
+"indiqués en ajoutant 12 au numéro du mois (p. ex. mois intercalaire 4 = 16)."
 
 #: data/functions.xml.in:3021 data/functions.xml.in:3037
 #: data/functions.xml.in:3143
@@ -6958,21 +6911,22 @@ msgstr ""
 
 #: data/functions.xml.in:3094
 msgid "Calendar years, months, and days between dates"
-msgstr ""
+msgstr "Années, mois et jours calendaires entre deux dates"
 
 #: data/functions.xml.in:3095
 msgid "r:ymd"
-msgstr ""
+msgstr "r:ymd"
 
 #: data/functions.xml.in:3096
 msgid ""
 "Returns a vector with the number of calendar years, months, and days (and "
 "optionally hours, minutes, and seconds) between two dates."
 msgstr ""
+"Retourne un vecteur contenant le nombre d'années, de mois et de jours "
+"calendaires (et éventuellement d'heures, de minutes et de secondes) entre "
+"deux dates."
 
 #: data/functions.xml.in:3105
-#, fuzzy
-#| msgid "Add Time"
 msgid "Add time"
 msgstr "Ajouter du temps"
 
@@ -7049,20 +7003,20 @@ msgstr "r:timevalue"
 #: data/functions.xml.in:3163
 msgid "Returns the time part, in fractional hours, of a date and time value."
 msgstr ""
+"Retourne la partie heure, en heures décimales, d'une valeur de date et "
+"d'heure."
 
 #: data/functions.xml.in:3169
 msgid "Date to Unix Timestamp"
-msgstr "Date selon l'horodatage Unix"
+msgstr "Date vers horodatage Unix"
 
 #: data/functions.xml.in:3170
 msgid "r:timestamp"
 msgstr "r:timestamp"
 
 #: data/functions.xml.in:3176
-#, fuzzy
-#| msgid "Date to Unix Timestamp"
 msgid "Unix Timestamp to Date"
-msgstr "Date selon l'horodatage Unix"
+msgstr "Horodatage Unix vers date"
 
 #: data/functions.xml.in:3177
 msgid "r:stamptodate,unix2date"
@@ -7073,12 +7027,13 @@ msgid ""
 "Returns the local date and time represented by the specified Unix timestamp "
 "(seconds, excluding leap seconds, since 1970-01-01). Supports time units."
 msgstr ""
+"Retourne la date et l'heure locales correspondant à l'horodatage Unix "
+"indiqué (secondes écoulées depuis le 1970-01-01, sans les secondes "
+"intercalaires). Les unités de temps sont acceptées."
 
 #: data/functions.xml.in:3180
-#, fuzzy
-#| msgid "r:timestamp"
 msgid "Timestamp"
-msgstr "r:timestamp"
+msgstr "Horodatage"
 
 #: data/functions.xml.in:3184
 msgid "Add Days"
@@ -7131,6 +7086,8 @@ msgid ""
 "Adds a time value to a date. The value can be positive or negative, but must "
 "use a unit based on seconds (such as day and year)."
 msgstr ""
+"Ajoute une durée à une date. La valeur peut être positive ou négative, mais "
+"doit utiliser une unité basée sur la seconde (comme le jour et l'année)."
 
 #: data/functions.xml.in:3223 data/units.xml.in:934
 msgid "Time"
@@ -7150,6 +7107,9 @@ msgid ""
 "date. This value corresponds to an angle between 0 and 360 degrees. 0 "
 "represents new moon, 0.5 full moon, and 0.25 and 0.75 quarter moons."
 msgstr ""
+"Retourne la phase lunaire à la date indiquée, sous forme de nombre entre 0 "
+"et 1. Cette valeur correspond à un angle entre 0 et 360 degrés. 0 représente "
+"la nouvelle lune, 0.5 la pleine lune, et 0.25 et 0.75 les quartiers de lune."
 
 #: data/functions.xml.in:3236
 msgid "Find Lunar Phase"
@@ -7168,26 +7128,28 @@ msgid ""
 "rad = 180° which corresponds to a value of 0.5). Values above 1, without "
 "unit, are interpreted as degrees."
 msgstr ""
+"Retourne la date à laquelle la phase lunaire indiquée se produit. La "
+"recherche avance à partir de la date indiquée. La phase lunaire est indiquée "
+"par un nombre entre 0 et 1, où 0 représente la nouvelle lune, 0.5 la pleine "
+"lune, et 0.25 et 0.75 les quartiers de lune. Les angles sont aussi acceptés "
+"(p. ex. π rad = 180°, ce qui correspond à une valeur de 0.5). Les valeurs "
+"supérieures à 1, sans unité, sont interprétées comme des degrés."
 
 #: data/functions.xml.in:3240
 msgid "Lunar phase"
 msgstr "Phase lunaire"
 
 #: data/functions.xml.in:3243
-#, fuzzy
-#| msgid "First date"
 msgid "Start date"
-msgstr "Première date"
+msgstr "Date de départ"
 
 #: data/functions.xml.in:3247
 msgid "Days in Month"
 msgstr "Jours du mois"
 
 #: data/functions.xml.in:3248
-#, fuzzy
-#| msgid "Days in Month"
 msgid "r:daysInMonth"
-msgstr "Jours du mois"
+msgstr "r:daysInMonth"
 
 #: data/functions.xml.in:3258 data/variables.xml.in:926
 msgid "Utilities"
@@ -7212,6 +7174,11 @@ msgid ""
 "used (the exact values depends on the current internal precision), which can "
 "be useful for avoidance of invalid results at the endpoints."
 msgstr ""
+"Retourne un intervalle fermé avec les bornes indiquées. Si exclure les "
+"bornes est vrai, les valeurs à virgule flottante les plus proches en "
+"direction du point central sont utilisées (les valeurs exactes dépendent de "
+"la précision interne actuelle), ce qui peut servir à éviter des résultats "
+"invalides aux bornes."
 
 #: data/functions.xml.in:3266
 msgid "Lower endpoint"
@@ -7222,10 +7189,8 @@ msgid "Upper endpoint"
 msgstr "Limite supérieure"
 
 #: data/functions.xml.in:3272
-#, fuzzy
-#| msgid "Lower endpoint"
 msgid "Exclude endpoints"
-msgstr "Limite inférieure"
+msgstr "Exclure les bornes"
 
 #: data/functions.xml.in:3276 data/functions.xml.in:3283
 msgid "Uncertainty"
@@ -7239,6 +7204,7 @@ msgstr "r:uncertainty"
 msgid ""
 "Specifies the absolute or relative (default) uncertainty/error of a value."
 msgstr ""
+"Indique l'incertitude/erreur absolue ou relative (par défaut) d'une valeur."
 
 #: data/functions.xml.in:3286 data/functions.xml.in:3321
 msgid "Uncertainty is relative"
@@ -7249,30 +7215,24 @@ msgid "Lower Endpoint (interval)"
 msgstr "Limite inférieure (intervalle)"
 
 #: data/functions.xml.in:3291
-#, fuzzy
-#| msgid "Lower endpoint"
 msgid "r:lowerEndpoint"
-msgstr "Limite inférieure"
+msgstr "r:lowerEndpoint"
 
 #: data/functions.xml.in:3292
-#, fuzzy
 msgid "Returns the lower endpoint of a numerical interval."
-msgstr "Retourne la transposée d'une matrice."
+msgstr "Retourne la limite inférieure d'un intervalle numérique."
 
 #: data/functions.xml.in:3298
 msgid "Upper Endpoint (interval)"
 msgstr "Limite supérieure (intervalle)"
 
 #: data/functions.xml.in:3299
-#, fuzzy
-#| msgid "Upper endpoint"
 msgid "r:upperEndpoint"
-msgstr "Limite supérieure"
+msgstr "r:upperEndpoint"
 
 #: data/functions.xml.in:3300
-#, fuzzy
 msgid "Returns the upper endpoint of a numerical interval."
-msgstr "Retourne la transposée d'une matrice."
+msgstr "Retourne la limite supérieure d'un intervalle numérique."
 
 #: data/functions.xml.in:3306
 msgid "Midpoint (interval)"
@@ -7280,34 +7240,35 @@ msgstr "Point central (intervalle)"
 
 #: data/functions.xml.in:3307
 msgid "r:midpoint,valuePart"
-msgstr ""
+msgstr "r:midpoint,valuePart"
 
 #: data/functions.xml.in:3308
 msgid ""
 "Returns the midpoint between the endpoints of a numerical interval, or the "
 "value part of a value with uncertainty/error."
 msgstr ""
+"Retourne le point central entre les limites d'un intervalle numérique, ou la "
+"partie valeur d'une valeur avec incertitude/erreur."
 
 #: data/functions.xml.in:3314
 msgid "Get Uncertainty"
 msgstr "Récupérer les incertitudes"
 
 #: data/functions.xml.in:3315
-#, fuzzy
-#| msgid "r:error"
 msgid "r:errorPart"
-msgstr "r:error"
+msgstr "r:errorPart"
 
 #: data/functions.xml.in:3316
-#, fuzzy
 msgid ""
 "Returns the absolute (default) or relative uncertainty/error of a numerical "
 "value."
-msgstr "Retourne la transposée d'une matrice."
+msgstr ""
+"Retourne l'incertitude/erreur absolue (par défaut) ou relative d'une valeur "
+"numérique."
 
 #: data/functions.xml.in:3326
 msgid "Plot Functions and Vectors"
-msgstr ""
+msgstr "Tracer des fonctions et des vecteurs"
 
 #: data/functions.xml.in:3327
 msgid "r:plot"
@@ -7327,7 +7288,7 @@ msgstr "Valeur maximum de x"
 
 #: data/functions.xml.in:3339
 msgid "Options"
-msgstr ""
+msgstr "Options"
 
 #: data/functions.xml.in:3343
 msgid "Unicode Value"
@@ -7344,6 +7305,10 @@ msgid ""
 "argument is true, each separate code unit (8, 16, or 32 bits depending on "
 "encoding) is placed in a vector."
 msgstr ""
+"Encode un caractère Unicode ou une chaîne de texte dans le format choisi. "
+"Les encodages pris en charge sont UTF-8 (0), UTF-16 (1) et UTF-32 (2). Si le "
+"troisième argument est vrai, chaque unité de code (8, 16 ou 32 bits selon "
+"l'encodage) est placée dans un vecteur."
 
 #: data/functions.xml.in:3347
 msgid "Character"
@@ -7382,10 +7347,8 @@ msgid "Concatenate Strings"
 msgstr "Concaténer les chaînes"
 
 #: data/functions.xml.in:3372
-#, fuzzy
-#| msgid "r:concatenate"
 msgid "r:concatenate,strcat"
-msgstr "r:concatenate"
+msgstr "r:concatenate,strcat"
 
 #: data/functions.xml.in:3374
 msgid "Text string 1"
@@ -7396,28 +7359,20 @@ msgid "Text string 2"
 msgstr "Chaîne de texte 2"
 
 #: data/functions.xml.in:3381
-#, fuzzy
-#| msgid "Concatenate Strings"
 msgid "Convert to String"
-msgstr "Concaténer les chaînes"
+msgstr "Convertir en chaîne"
 
 #: data/functions.xml.in:3382
-#, fuzzy
-#| msgid "r:stderr"
 msgid "r:string"
-msgstr "r:stderr"
+msgstr "r:string"
 
 #: data/functions.xml.in:3391
-#, fuzzy
-#| msgid "Convert Matrix to Vector"
 msgid "Convert to Characters Vector"
-msgstr "Convertir une matrice en vecteur"
+msgstr "Convertir en vecteur de caractères"
 
 #: data/functions.xml.in:3393
-#, fuzzy
-#| msgid "Character"
 msgid "r:characters"
-msgstr "Caractère"
+msgstr "r:characters"
 
 #: data/functions.xml.in:3395
 msgid "Text string"
@@ -7458,23 +7413,20 @@ msgid "Precalculate expression"
 msgstr "Expression précalculée"
 
 #: data/functions.xml.in:3416
-#, fuzzy
-#| msgid "Stripes"
 msgid "Strip Units"
-msgstr "Bandes"
+msgstr "Retirer les unités"
 
 #: data/functions.xml.in:3417
 msgid "r:nounit,strip_units"
 msgstr "r:nounit,strip_units"
 
 #: data/functions.xml.in:3418
-#, fuzzy
 msgid ""
 "Removes all units from an expression. No unit conversion or prefix changes "
 "are performed before the removal."
 msgstr ""
-"Enlève toutes les unités de l'expression. L'expression est calculée avant la "
-"suppression."
+"Retire toutes les unités d'une expression. Aucune conversion d'unité ni "
+"aucun changement de préfixe n'est effectué avant le retrait."
 
 #: data/functions.xml.in:3425
 msgid "Process Vector Elements"
@@ -7554,10 +7506,9 @@ msgid "r:select"
 msgstr "r:select"
 
 #: data/functions.xml.in:3499
-#, fuzzy
-#| msgid "Returns a vector with the elements from multiple vectors."
 msgid "Returns a vector with the elements that fulfil the specified condition."
-msgstr "Retourne un vecteur avec les éléments de plusieurs vecteurs."
+msgstr ""
+"Retourne un vecteur avec les éléments qui remplissent la condition indiquée."
 
 #: data/functions.xml.in:3504 data/functions.xml.in:3521
 #: data/functions.xml.in:3774
@@ -7569,28 +7520,24 @@ msgid "Select first match"
 msgstr "Sélectionner la première occurrence"
 
 #: data/functions.xml.in:3514
-#, fuzzy
-#| msgid "Select Vector Elements"
 msgid "Find Vector Elements"
-msgstr "Sélectionner les éléments de vecteur"
+msgstr "Trouver des éléments de vecteur"
 
 #: data/functions.xml.in:3515
-#, fuzzy
-#| msgid "Returns a vector with the elements from multiple vectors."
 msgid ""
 "Returns a vector with the positions of elements that fulfil the specified "
 "condition."
-msgstr "Retourne un vecteur avec les éléments de plusieurs vecteurs."
+msgstr ""
+"Retourne un vecteur avec les positions des éléments qui remplissent la "
+"condition indiquée."
 
 #: data/functions.xml.in:3516
 msgid "r:find"
-msgstr ""
+msgstr "r:find"
 
 #: data/functions.xml.in:3530
-#, fuzzy
-#| msgid "End column"
 msgid "Add value column"
-msgstr "Colonne de fin"
+msgstr "Ajouter une colonne de valeurs"
 
 #: data/functions.xml.in:3535
 msgid "r:function"
@@ -7664,6 +7611,19 @@ msgid ""
 "\n"
 "The \":=\" operator (e.g. var1:=10) is a shortcut for this function."
 msgstr ""
+"Enregistre une valeur dans une variable ou sauvegarde une expression comme "
+"fonction.\n"
+"\n"
+"Une fonction est créée si le nom contient des parenthèses (p. ex. \"f()\"). "
+"Les arguments de la fonction peuvent être indiqués dans le nom (p. ex. "
+"\"save(a+b,f(a,b))\"). Sinon, l'expression doit désigner les arguments de la "
+"fonction par \\x, \\y, \\z, \\a, \\b, ..., ou x, y, z (p. ex. "
+"\"save(x+y,f())\").\n"
+"\n"
+"Si une fonction a été créée, l'expression traitée de la fonction est "
+"retournée sous forme de chaîne de texte ; sinon, la valeur est retournée.\n"
+"\n"
+"L'opérateur \":=\" (p. ex. var1:=10) est un raccourci pour cette fonction."
 
 #: data/functions.xml.in:3592
 msgid "Category"
@@ -7671,7 +7631,7 @@ msgstr "Catégorie"
 
 #: data/functions.xml.in:3602
 msgid "RPN Stack Register"
-msgstr "Registre de pile NPI"
+msgstr "Registre de pile RPN"
 
 #: data/functions.xml.in:3603
 msgid "r:register"
@@ -7679,7 +7639,7 @@ msgstr "r:register"
 
 #: data/functions.xml.in:3604
 msgid "Returns the value of a RPN stack register."
-msgstr "Retourne la valeur d'un registre de pile NPI."
+msgstr "Retourne la valeur d'un registre de pile RPN."
 
 #: data/functions.xml.in:3606
 msgid "Index"
@@ -7687,7 +7647,7 @@ msgstr "Index"
 
 #: data/functions.xml.in:3610
 msgid "RPN Stack Vector"
-msgstr "Vecteur de pile NPI"
+msgstr "Vecteur de pile RPN"
 
 #: data/functions.xml.in:3611
 msgid "r:stack"
@@ -7695,13 +7655,11 @@ msgstr "r:stack"
 
 #: data/functions.xml.in:3612
 msgid "Returns the RPN stack as a vector."
-msgstr "Retourne la pile NPI sous forme de vecteur."
+msgstr "Retourne la pile RPN sous forme de vecteur."
 
 #: data/functions.xml.in:3615
-#, fuzzy
-#| msgid "Number"
 msgid "Is Number"
-msgstr "Nombre"
+msgstr "Est un nombre"
 
 #: data/functions.xml.in:3616
 msgid "r:isNumber"
@@ -7712,12 +7670,12 @@ msgid ""
 "Returns true if evaluated argument value is explicitly a real, complex, or "
 "infinite number (has number type)."
 msgstr ""
+"Retourne vrai si la valeur évaluée de l'argument est explicitement un nombre "
+"réel, complexe ou infini (de type nombre)."
 
 #: data/functions.xml.in:3623
-#, fuzzy
-#| msgid "r:isReal"
 msgid "Is Real"
-msgstr "r:isReal"
+msgstr "Est un nombre réel"
 
 #: data/functions.xml.in:3624
 msgid "r:isReal"
@@ -7728,12 +7686,12 @@ msgid ""
 "Returns true if evaluated argument value is explicitly a real number (has "
 "number type with zero imaginary part)."
 msgstr ""
+"Retourne vrai si la valeur évaluée de l'argument est explicitement un nombre "
+"réel (de type nombre avec une partie imaginaire nulle)."
 
 #: data/functions.xml.in:3631
-#, fuzzy
-#| msgid "r:isRational"
 msgid "Is Rational"
-msgstr "r:isRational"
+msgstr "Est un nombre rationnel"
 
 #: data/functions.xml.in:3632
 msgid "r:isRational"
@@ -7744,12 +7702,12 @@ msgid ""
 "Returns true if evaluated argument value is explicitly a rational number "
 "(has rational type)."
 msgstr ""
+"Retourne vrai si la valeur évaluée de l'argument est explicitement un nombre "
+"rationnel (de type rationnel)."
 
 #: data/functions.xml.in:3639
-#, fuzzy
-#| msgid "Integers"
 msgid "Is Integer"
-msgstr "Entiers"
+msgstr "Est un entier"
 
 #: data/functions.xml.in:3640
 msgid "r:isInteger"
@@ -7760,12 +7718,12 @@ msgid ""
 "Returns true if evaluated argument value is explicitly an integer (has "
 "integer type)."
 msgstr ""
+"Retourne vrai si la valeur évaluée de l'argument est explicitement un entier "
+"(de type entier)."
 
 #: data/functions.xml.in:3648
-#, fuzzy
-#| msgid "r:representsNumber"
 msgid "Represents Number"
-msgstr "r:representsNumber"
+msgstr "Représente un nombre"
 
 #: data/functions.xml.in:3649
 msgid "r:representsNumber"
@@ -7776,12 +7734,12 @@ msgid ""
 "Returns true if value is or represents a number (scalar without unit). False "
 "negatives are allowed."
 msgstr ""
+"Retourne vrai si la valeur est ou représente un nombre (scalaire sans "
+"unité). Les faux négatifs sont possibles."
 
 #: data/functions.xml.in:3656
-#, fuzzy
-#| msgid "r:representsReal"
 msgid "Represents Real"
-msgstr "r:representsReal"
+msgstr "Représente un nombre réel"
 
 #: data/functions.xml.in:3657
 msgid "r:representsReal"
@@ -7792,12 +7750,12 @@ msgid ""
 "Returns true if value is or represents a real number. False negatives are "
 "allowed."
 msgstr ""
+"Retourne vrai si la valeur est ou représente un nombre réel. Les faux "
+"négatifs sont possibles."
 
 #: data/functions.xml.in:3664
-#, fuzzy
-#| msgid "r:representsRational"
 msgid "Represents Rational"
-msgstr "r:representsRational"
+msgstr "Représente un nombre rationnel"
 
 #: data/functions.xml.in:3665
 msgid "r:representsRational"
@@ -7808,12 +7766,12 @@ msgid ""
 "Returns true if value is or represents a rational number. False negatives "
 "are allowed."
 msgstr ""
+"Retourne vrai si la valeur est ou représente un nombre rationnel. Les faux "
+"négatifs sont possibles."
 
 #: data/functions.xml.in:3672
-#, fuzzy
-#| msgid "r:representsInteger"
 msgid "Represents Integer"
-msgstr "r:representsInteger"
+msgstr "Représente un entier"
 
 #: data/functions.xml.in:3673
 msgid "r:representsInteger"
@@ -7824,29 +7782,28 @@ msgid ""
 "Returns true if value is or represents an integer. False negatives are "
 "allowed."
 msgstr ""
+"Retourne vrai si la valeur est ou représente un entier. Les faux négatifs "
+"sont possibles."
 
 #: data/functions.xml.in:3681
 msgid "External Command"
-msgstr ""
+msgstr "Commande externe"
 
 #: data/functions.xml.in:3682
-#, fuzzy
 msgid "r:command"
-msgstr "r:compound"
+msgstr "r:command"
 
 #: data/functions.xml.in:3684
-#, fuzzy
 msgid "Command"
-msgstr "r:compound"
+msgstr "Commande"
 
 #: data/functions.xml.in:3691
 msgid "LaTeX"
-msgstr ""
+msgstr "LaTeX"
 
 #: data/functions.xml.in:3692
-#, fuzzy
 msgid "r:latex"
-msgstr "Devise"
+msgstr "r:latex"
 
 #: data/functions.xml.in:3693
 msgid ""
@@ -7854,6 +7811,9 @@ msgid ""
 "any expression that begins and ends with $ and contains a backslash is "
 "interpreted using this function."
 msgstr ""
+"Retourne une valeur à partir d'une expression LaTeX amsmath et/ou siunitx. "
+"Notez que toute expression qui commence et se termine par $ et contient une "
+"barre oblique inverse est interprétée avec cette fonction."
 
 #: data/functions.xml.in:3704
 msgid "Logical"
@@ -7890,32 +7850,27 @@ msgstr "Fonction 'faire'"
 
 #: data/functions.xml.in:3732
 msgid "For Each Element...Do"
-msgstr ""
+msgstr "For each...do (pour chaque élément...faire)"
 
 #: data/functions.xml.in:3733
-#, fuzzy
 msgid "r:foreach"
-msgstr "r:for"
+msgstr "r:foreach"
 
 #: data/functions.xml.in:3752
 msgid "While...Do"
-msgstr ""
+msgstr "While...do (tant que...faire)"
 
 #: data/functions.xml.in:3753
-#, fuzzy
-#| msgid "Chile"
 msgid "r:while"
-msgstr "Chili"
+msgstr "r:while"
 
 #: data/functions.xml.in:3757
-#, fuzzy
-#| msgid "For condition"
 msgid "While condition"
-msgstr "Condition de boucle for"
+msgstr "Condition de boucle while"
 
 #: data/functions.xml.in:3770
 msgid "If...Then...Else"
-msgstr "Si...sinon..alors"
+msgstr "Si...alors...sinon"
 
 #: data/functions.xml.in:3771
 msgid "r:if"
@@ -7937,7 +7892,7 @@ msgstr "Expression si la condition N'EST PAS remplie"
 
 #: data/functions.xml.in:3783
 msgid "Assume false if not true"
-msgstr ""
+msgstr "Considérer comme faux si non vrai"
 
 #: data/functions.xml.in:3787
 msgid "Bitwise Exclusive OR"
@@ -7965,6 +7920,9 @@ msgid ""
 "argument specifies the number of steps that each binary bit is shifted to "
 "the left (use negative values for right shift)."
 msgstr ""
+"Applique un décalage de bits logique ou arithmétique à un entier. Le second "
+"argument indique de combien de positions chaque bit est décalé vers la "
+"gauche (utilisez des valeurs négatives pour un décalage vers la droite)."
 
 #: data/functions.xml.in:3809
 msgid "r:shift"
@@ -7972,13 +7930,11 @@ msgstr "r:shift"
 
 #: data/functions.xml.in:3817
 msgid "Arithmetic shift using two's complement"
-msgstr ""
+msgstr "Décalage arithmétique en complément à deux"
 
 #: data/functions.xml.in:3821
-#, fuzzy
-#| msgid "Two's complement"
 msgid "Bitwise Complement (Not)"
-msgstr "Complément à deux"
+msgstr "Complément bit à bit (NON)"
 
 #: data/functions.xml.in:3822
 msgid ""
@@ -7986,6 +7942,10 @@ msgid ""
 "1 for signed and 0 for unsigned). If bit width is zero, the smallest "
 "necessary number of bits (of 8, 16, 32, 64, 128, ...) will be used."
 msgstr ""
+"Applique un NON bit à bit à un entier de largeur en bits et de signe "
+"indiqués (1 pour signé, 0 pour non signé). Si la largeur en bits est zéro, "
+"le plus petit nombre de bits nécessaire (parmi 8, 16, 32, 64, 128, ...) est "
+"utilisé."
 
 #: data/functions.xml.in:3823
 msgid "r:bitcmp"
@@ -7994,19 +7954,16 @@ msgstr "r:bitcmp"
 #: data/functions.xml.in:3828 data/functions.xml.in:3845
 #: data/functions.xml.in:3866 data/functions.xml.in:3890
 msgid "Bit width"
-msgstr ""
+msgstr "Largeur en bits"
 
 #: data/functions.xml.in:3831 data/functions.xml.in:3848
 #: data/functions.xml.in:3869 data/functions.xml.in:3893
-#, fuzzy
 msgid "Signed integer"
 msgstr "Entier signé"
 
 #: data/functions.xml.in:3835
-#, fuzzy
-#| msgid "Min iterations"
 msgid "Bit Rotation"
-msgstr "Itérations min."
+msgstr "Rotation de bits"
 
 #: data/functions.xml.in:3836
 msgid ""
@@ -8016,15 +7973,20 @@ msgid ""
 "(use negative values for right shift). If bit width is zero, the smallest "
 "necessary number of bits (of 8, 16, 32, 64, 128, ...) will be used."
 msgstr ""
+"Applique un décalage circulaire de bits à un entier de largeur en bits et de "
+"signe indiqués (1 pour signé, 0 pour non signé). Le second argument indique "
+"de combien de positions chaque bit est décalé vers la gauche (utilisez des "
+"valeurs négatives pour un décalage vers la droite). Si la largeur en bits "
+"est zéro, le plus petit nombre de bits nécessaire (parmi 8, 16, 32, 64, 128, "
+"...) est utilisé."
 
 #: data/functions.xml.in:3837
 msgid "r:bitrot"
 msgstr "r:bitrot"
 
 #: data/functions.xml.in:3852
-#, fuzzy
 msgid "Set Bit"
-msgstr "Ensemble de chiffres"
+msgstr "Modifier un bit"
 
 #: data/functions.xml.in:3853
 msgid ""
@@ -8032,16 +7994,18 @@ msgid ""
 "is 1. Specify bit width and signedness (use 1 for signed and 0 for unsigned) "
 "to allow sign changes when the most significant bit is set."
 msgstr ""
+"Modifie le bit à la position indiquée. L'index du bit de poids faible est 1. "
+"Indiquez la largeur en bits et le signe (1 pour signé, 0 pour non signé) "
+"pour permettre les changements de signe quand le bit de poids fort est "
+"modifié."
 
 #: data/functions.xml.in:3855
-#, fuzzy
 msgid "r:bitset"
-msgstr "r:bitrot"
+msgstr "r:bitset"
 
 #: data/functions.xml.in:3873
-#, fuzzy
 msgid "Set Multiple Bits"
-msgstr "Multiplier"
+msgstr "Modifier plusieurs bits"
 
 #: data/functions.xml.in:3874
 msgid ""
@@ -8050,26 +8014,26 @@ msgid ""
 "bit width and signedness (use 1 for signed and 0 for unsigned) to allow sign "
 "changes when the most significant bit is set."
 msgstr ""
+"Remplace les bits de la plage indiquée par les bits d'un entier (index 1 à "
+"la longueur de la plage). L'index du bit de poids faible est 1. Indiquez la "
+"largeur en bits et le signe (1 pour signé, 0 pour non signé) pour permettre "
+"les changements de signe quand le bit de poids fort est modifié."
 
 #: data/functions.xml.in:3876
-#, fuzzy
 msgid "r:setbits"
-msgstr "r:bitrot"
+msgstr "r:setbits"
 
 #: data/functions.xml.in:3881
-#, fuzzy
 msgid "First position"
-msgstr "Position en x"
+msgstr "Première position"
 
 #: data/functions.xml.in:3884 data/functions.xml.in:3908
-#, fuzzy
 msgid "Last position"
-msgstr "Position en x"
+msgstr "Dernière position"
 
 #: data/functions.xml.in:3897
-#, fuzzy
 msgid "Get Bit"
-msgstr "Ensemble de chiffres"
+msgstr "Lire un bit"
 
 #: data/functions.xml.in:3898
 msgid ""
@@ -8078,32 +8042,30 @@ msgid ""
 "position to, and including, last position are returned as a new binary "
 "number."
 msgstr ""
+"Retourne le bit à la position indiquée. L'index du bit de poids faible est "
+"1. Si le dernier index est non nul, les bits de la (première) position "
+"jusqu'à la dernière position incluse sont retournés sous forme d'un nouveau "
+"nombre binaire."
 
 #: data/functions.xml.in:3900
-#, fuzzy
 msgid "r:bitget"
-msgstr "r:bitrot"
+msgstr "r:bitget"
 
 #: data/functions.xml.in:3912
-#, fuzzy
-#| msgid "Min iterations"
 msgid "Bit Population Count"
-msgstr "Itérations min."
+msgstr "Nombre de bits à 1"
 
 #: data/functions.xml.in:3913
-#, fuzzy
 msgid ""
 "Returns the number of 1 bits in the binary representation of the specified "
 "integer."
 msgstr ""
-"Retourne le nombre de périodes nécessaires à un investissement pour "
-"atteindre un valeur désirée."
+"Retourne le nombre de bits à 1 dans la représentation binaire de l'entier "
+"indiqué."
 
 #: data/functions.xml.in:3915
-#, fuzzy
-#| msgid "r:cot"
 msgid "r:popCount"
-msgstr "r:cot"
+msgstr "r:popCount"
 
 #: data/functions.xml.in:3922
 msgid "Algebra"
@@ -8189,7 +8151,7 @@ msgstr "Équation"
 #: data/functions.xml.in:3976 data/functions.xml.in:4081
 #: data/functions.xml.in:4196
 msgid "With respect to"
-msgstr ""
+msgstr "Par rapport à"
 
 #: data/functions.xml.in:3980
 msgid "Solve differential equation"
@@ -8213,20 +8175,22 @@ msgid ""
 "in the equation should be in the format diff(y, x). Only first-order "
 "differential equations are currently supported."
 msgstr ""
+"Résout une équation différentielle et retourne la valeur de y(x). La dérivée "
+"doit être écrite dans l'équation sous la forme diff(y, x). Seules les "
+"équations différentielles du premier ordre sont actuellement prises en "
+"charge."
 
 #: data/functions.xml.in:3995
 msgid "Solve using Newton's Method"
-msgstr ""
+msgstr "Résoudre par la méthode de Newton"
 
 #: data/functions.xml.in:3996
-#, fuzzy
 msgid "r:newtonsolve"
-msgstr "r:solve"
+msgstr "r:newtonsolve"
 
 #: data/functions.xml.in:4001
-#, fuzzy
 msgid "Initial estimate"
-msgstr "Valeur initiale"
+msgstr "Estimation initiale"
 
 #: data/functions.xml.in:4007 data/functions.xml.in:4029
 #: data/variables.xml.in:928
@@ -8240,22 +8204,19 @@ msgstr "Itérations max."
 
 #: data/functions.xml.in:4014
 msgid "Solve using Secant Method"
-msgstr ""
+msgstr "Résoudre par la méthode de la sécante"
 
 #: data/functions.xml.in:4015
-#, fuzzy
 msgid "r:secantsolve"
-msgstr "r:solve"
+msgstr "r:secantsolve"
 
 #: data/functions.xml.in:4020
-#, fuzzy
 msgid "Initial estimate 1"
-msgstr "Valeur initiale"
+msgstr "Estimation initiale 1"
 
 #: data/functions.xml.in:4023
-#, fuzzy
 msgid "Initial estimate 2"
-msgstr "Valeur initiale"
+msgstr "Estimation initiale 2"
 
 #: data/functions.xml.in:4036
 msgid "Solve for two variables"
@@ -8387,30 +8348,29 @@ msgid ""
 "left (below) if direction is -1, or limit from right (above) if direction is "
 "+1."
 msgstr ""
+"Retourne la limite bilatérale de la fonction si la direction est zéro, la "
+"limite à gauche (par valeurs inférieures) si la direction est -1, ou la "
+"limite à droite (par valeurs supérieures) si la direction est +1."
 
 #: data/functions.xml.in:4154
 msgid "r:limit"
 msgstr "r:limit"
 
 #: data/functions.xml.in:4159
-#, fuzzy
-#| msgid "Value for zero"
 msgid "Value to approach"
-msgstr "Valeur pour zéro"
+msgstr "Valeur à approcher"
 
 #: data/functions.xml.in:4165
 msgid "Direction"
 msgstr "Direction"
 
 #: data/functions.xml.in:4169
-#, fuzzy
 msgid "Limit with Multiple Variables"
-msgstr "Résoudre variables multiples"
+msgstr "Limite à plusieurs variables"
 
 #: data/functions.xml.in:4170
-#, fuzzy
 msgid "r:multilimit"
-msgstr "r:limit"
+msgstr "r:multilimit"
 
 #: data/functions.xml.in:4171
 msgid ""
@@ -8418,16 +8378,17 @@ msgid ""
 "recursively, for one variable in each iteration, with the result of each "
 "iteration used as function in the next."
 msgstr ""
+"Retourne la limite d'une fonction à plusieurs variables. La limite est "
+"calculée de façon récursive, pour une variable à chaque itération, le "
+"résultat de chaque itération servant de fonction pour la suivante."
 
 #: data/functions.xml.in:4182
-#, fuzzy
 msgid "Value vector"
-msgstr "Variable du vecteur"
+msgstr "Vecteur de valeurs"
 
 #: data/functions.xml.in:4185
-#, fuzzy
 msgid "Direction vector"
-msgstr "Direction"
+msgstr "Vecteur de directions"
 
 #: data/functions.xml.in:4189
 msgid "Extreme Values"
@@ -8558,18 +8519,16 @@ msgid "Regularized Incomplete Beta Function"
 msgstr "Fonction bêta incomplète régularisée"
 
 #: data/functions.xml.in:4252
-#, fuzzy
 msgid "r:betainc"
-msgstr "r:beta"
+msgstr "r:betainc"
 
 #: data/functions.xml.in:4255
 msgid "Inverse Regularized Incomplete Beta Function"
 msgstr "Inverse de fonction bêta incomplète régularisée"
 
 #: data/functions.xml.in:4256
-#, fuzzy
 msgid "r:betaincinv"
-msgstr "r:beta"
+msgstr "r:betaincinv"
 
 #: data/functions.xml.in:4261
 msgid "Geometry"
@@ -8766,10 +8725,8 @@ msgid "r:cube_sa"
 msgstr "r:cube_sa"
 
 #: data/functions.xml.in:4430
-#, fuzzy
-#| msgid "Rectangle Area"
 msgid "Rectangle"
-msgstr "Aire de rectangle"
+msgstr "Rectangle"
 
 #: data/functions.xml.in:4432
 msgid "Rectangle Area"
@@ -8950,10 +8907,8 @@ msgid "Trapezoid"
 msgstr "Trapèze"
 
 #: data/functions.xml.in:4598
-#, fuzzy
-#| msgid "Trapezoid"
 msgid "Trapezoid Area"
-msgstr "Trapèze"
+msgstr "Aire d'un trapèze"
 
 #: data/functions.xml.in:4599
 msgid "r:trapezoid"
@@ -9012,7 +8967,7 @@ msgstr "Variable de prix"
 
 #: data/functions.xml.in:4637
 msgid "Sum-of-Years Digits Depreciation"
-msgstr ""
+msgstr "Amortissement selon la somme des chiffres des années"
 
 #: data/functions.xml.in:4638
 msgid "r:syd"
@@ -9039,10 +8994,8 @@ msgid "Cost"
 msgstr "Coût"
 
 #: data/functions.xml.in:4645 data/functions.xml.in:4665
-#, fuzzy
-#| msgid "Face value"
 msgid "Salvage value"
-msgstr "Valeur nominale"
+msgstr "Valeur résiduelle"
 
 #: data/functions.xml.in:4648 data/functions.xml.in:4668
 msgid "Life"
@@ -9054,7 +9007,7 @@ msgstr "Période"
 
 #: data/functions.xml.in:4655
 msgid "Straight Line Depreciation"
-msgstr ""
+msgstr "Amortissement linéaire"
 
 #: data/functions.xml.in:4656
 msgid "r:sln"
@@ -9080,7 +9033,7 @@ msgstr "Valeur actuelle"
 
 #: data/functions.xml.in:4673
 msgid "ra:pv"
-msgstr ""
+msgstr "ra:pv"
 
 #: data/functions.xml.in:4674
 msgid ""
@@ -9123,7 +9076,7 @@ msgstr "Valeur future"
 #: data/functions.xml.in:4906 data/functions.xml.in:4941
 #: data/functions.xml.in:5002
 msgid "Type"
-msgstr ""
+msgstr "Type"
 
 #: data/functions.xml.in:4695
 msgid "Nominal Interest Rate"
@@ -9158,10 +9111,8 @@ msgid "r:zero_coupon"
 msgstr "r:zero_coupon"
 
 #: data/functions.xml.in:4709
-#, fuzzy
-#| msgid "Calculates the area of a circle using the radius"
 msgid "Calculates the value of a zero-coupon (pure discount) bond."
-msgstr "Calcule l'aire d'un cercle d'après son rayon"
+msgstr "Calcule la valeur d'une obligation à coupon zéro (escompte pur)."
 
 #: data/functions.xml.in:4712 data/functions.xml.in:5247
 msgid "Face value"
@@ -9169,16 +9120,15 @@ msgstr "Valeur nominale"
 
 #: data/functions.xml.in:4722
 msgid "Treasury Bill Yield"
-msgstr ""
+msgstr "Rendement d'un bon du Trésor"
 
 #: data/functions.xml.in:4723
 msgid "r:tbillyield"
 msgstr "r:tbillyield"
 
 #: data/functions.xml.in:4724
-#, fuzzy
 msgid "Returns the yield for a treasury bill."
-msgstr "Retourne le prix pour 100 $ de valeur faciale de bons du trésor."
+msgstr "Retourne le rendement d'un bon du Trésor."
 
 #: data/functions.xml.in:4727 data/functions.xml.in:4742
 #: data/functions.xml.in:4757 data/functions.xml.in:5013
@@ -9186,10 +9136,8 @@ msgstr "Retourne le prix pour 100 $ de valeur faciale de bons du trésor."
 #: data/functions.xml.in:5117 data/functions.xml.in:5145
 #: data/functions.xml.in:5172 data/functions.xml.in:5196
 #: data/functions.xml.in:5221
-#, fuzzy
-#| msgid "Second date"
 msgid "Settlement date"
-msgstr "Deuxième date"
+msgstr "Date de règlement"
 
 #: data/functions.xml.in:4730 data/functions.xml.in:4745
 #: data/functions.xml.in:4760 data/functions.xml.in:5016
@@ -9205,16 +9153,15 @@ msgstr "Prix pour 100 $ de valeur faciale"
 
 #: data/functions.xml.in:4737
 msgid "Treasury Bill Price"
-msgstr ""
+msgstr "Prix d'un bon du Trésor"
 
 #: data/functions.xml.in:4738
 msgid "r:tbillprice"
 msgstr "r:tbillprice"
 
 #: data/functions.xml.in:4739
-#, fuzzy
 msgid "Returns the price per $100 face value for a treasury bill."
-msgstr "Retourne le prix pour 100 $ de valeur faciale de bons du trésor."
+msgstr "Retourne le prix pour 100 $ de valeur faciale d'un bon du Trésor."
 
 #: data/functions.xml.in:4748 data/functions.xml.in:4763
 #: data/functions.xml.in:5073 data/functions.xml.in:5230
@@ -9222,19 +9169,16 @@ msgid "Discount rate"
 msgstr "Taux d'actualisation"
 
 #: data/functions.xml.in:4752
-#, fuzzy
-#| msgid "Dose Equivalent"
 msgid "Treasury Bill Equivalent"
-msgstr "Dose équivalente"
+msgstr "Rendement équivalent obligataire d'un bon du Trésor"
 
 #: data/functions.xml.in:4753
 msgid "r:tbilleq"
 msgstr "r:tbilleq"
 
 #: data/functions.xml.in:4754
-#, fuzzy
 msgid "Returns the bond equivalent yield for a treasury bill."
-msgstr "Retourne le prix pour 100 $ de valeur faciale de bons du trésor."
+msgstr "Retourne le rendement équivalent obligataire d'un bon du Trésor."
 
 #: data/functions.xml.in:4767
 msgid "Interest paid on a given period of an investment (ISPMT)"
@@ -9250,10 +9194,8 @@ msgstr "Calcule l'intérêt d'un investissement payé sur une période donnée."
 
 #: data/functions.xml.in:4772 data/functions.xml.in:4889
 #: data/functions.xml.in:4985
-#, fuzzy
-#| msgid "Nominal interest rate"
 msgid "Periodic interest rate"
-msgstr "Taux d'intérêt nominal"
+msgstr "Taux d'intérêt périodique"
 
 #: data/functions.xml.in:4775 data/functions.xml.in:4892
 msgid "Amortizement period"
@@ -9275,7 +9217,6 @@ msgid "r:pmt"
 msgstr "r:pmt"
 
 #: data/functions.xml.in:4789
-#, fuzzy
 msgid ""
 "Returns the amount of payment (negative) each period for a loan based on a "
 "constant interest rate and constant payments (each payment is equal "
@@ -9290,25 +9231,30 @@ msgid ""
 "and enter the total number of months (12 times number of years) in the "
 "periods field."
 msgstr ""
-"Retourne le montant des versements d'un emprunt basé sur un taux d'intérêt "
-"constant (tous les versements sont égaux).\n"
+"Retourne le montant du versement (négatif) de chaque période pour un emprunt "
+"basé sur un taux d'intérêt constant et des versements constants (tous les "
+"versements sont égaux).\n"
 "\n"
-"Si type = 1 alors le paiement est réalisé en début de période, si type = 0 "
-"(ou omis) il est fait en fin de chaque période."
+"Si type = 1, le versement est effectué au début de la période. Si type = 0 "
+"(ou omis), il est effectué à la fin de chaque période.\n"
+"\n"
+"Notez que le taux d'intérêt correspond ici au taux de chaque période : si "
+"vous calculez avec un taux annuel, chaque période est interprétée comme une "
+"année entière. Pour obtenir des versements mensuels, divisez le taux "
+"d'intérêt annuel par 12 et indiquez le nombre total de mois (12 fois le "
+"nombre d'années) comme nombre de périodes."
 
 #: data/functions.xml.in:4797 data/functions.xml.in:4872
 msgid "Rate"
 msgstr "Taux"
 
 #: data/functions.xml.in:4813
-#, fuzzy
 msgid "Rate of investment"
-msgstr "Investissement"
+msgstr "Taux de rendement d'un investissement"
 
 #: data/functions.xml.in:4814
-#, fuzzy
 msgid "r:rate"
-msgstr "r:intrate"
+msgstr "r:rate"
 
 #: data/functions.xml.in:4815
 msgid ""
@@ -9320,15 +9266,21 @@ msgid ""
 "Note that the optional guess is needed because there can be more than one "
 "valid result. It defaults to 10%."
 msgstr ""
+"Calcule le taux de rendement.\n"
+"\n"
+"Si type = 1, le versement est effectué au début de la période. Si type = 0 "
+"(ou omis), il est effectué à la fin de chaque période.\n"
+"\n"
+"Notez que l'estimation facultative est nécessaire, car il peut y avoir "
+"plusieurs résultats valides. Sa valeur par défaut est 10 %."
 
 #: data/functions.xml.in:4840
 msgid "Guess"
-msgstr ""
+msgstr "Estimation"
 
 #: data/functions.xml.in:4844
-#, fuzzy
 msgid "Periods of an investment"
-msgstr "Investissement"
+msgstr "Périodes d'un investissement"
 
 #: data/functions.xml.in:4845
 msgid "r:nper"
@@ -9349,14 +9301,9 @@ msgstr ""
 "défaut) pour paiement en fin de période."
 
 #: data/functions.xml.in:4867
-#, fuzzy
-#| msgid ""
-#| "Returns the number of periods needed for an investment to attain a "
-#| "desired value."
 msgid "Periods for investment to attain desired value"
 msgstr ""
-"Retourne le nombre de périodes nécessaires à un investissement pour "
-"atteindre un valeur désirée."
+"Périodes nécessaires pour qu'un investissement atteigne une valeur souhaitée"
 
 #: data/functions.xml.in:4868
 msgid "r:g_duration"
@@ -9416,7 +9363,7 @@ msgstr "Valeur Future"
 
 #: data/functions.xml.in:4923
 msgid "ra:fv,a:FV"
-msgstr ""
+msgstr "ra:fv,a:FV"
 
 #: data/functions.xml.in:4924
 msgid ""
@@ -9465,12 +9412,12 @@ msgid ""
 "Returns the value of an investment, given the principal, nominal interest "
 "rate, compounding frequency and time."
 msgstr ""
+"Retourne la valeur d'un investissement à partir du capital, du taux "
+"d'intérêt nominal, de la fréquence de capitalisation et de la durée."
 
 #: data/functions.xml.in:4971
-#, fuzzy
-#| msgid "Coupons per year"
 msgid "Periods per year"
-msgstr "Coupons par an"
+msgstr "Périodes par an"
 
 #: data/functions.xml.in:4978
 msgid "Payment of an annuity going towards interest (IPMT)"
@@ -9509,8 +9456,8 @@ msgid ""
 msgstr ""
 "Retourne le taux d'intérêt pour une obligation entièrement investie.\n"
 "\n"
-"La base est les manière de compter les jours que vous souhaitez utiliser : "
-"0 : US 30/360 (par défaut), 1 : jours réels, 2: jours réels/360, 3: jours "
+"La base est la manière de compter les jours que vous souhaitez utiliser : 0 "
+": US 30/360 (par défaut), 1 : jours réels, 2: jours réels/360, 3: jours "
 "réels/365 or 4: Européenne 30/360.La date de contrat doit être antérieure à "
 "l'échéance."
 
@@ -9584,8 +9531,8 @@ msgid ""
 msgstr ""
 "Retourne le montant reçu à échéance pour un investissement en obligation.\n"
 "\n"
-"La base est les manière de compter les jours que vous souhaitez utiliser : "
-"0 : US 30/360 (par défaut), 1 : jours réels, 2: jours réels/360, 3: jours "
+"La base est la manière de compter les jours que vous souhaitez utiliser : 0 "
+": US 30/360 (par défaut), 1 : jours réels, 2: jours réels/360, 3: jours "
 "réels/365 or 4: Européenne 30/360.La date de contrat doit être antérieure à "
 "l'échéance."
 
@@ -9604,10 +9551,15 @@ msgid ""
 "Basis is the type of day counting you want to use: 0: US 30/360 (default), "
 "1: real days, 2: real days/360, 3: real days/365 or 4: European 30/360."
 msgstr ""
+"Retourne le taux d'escompte d'une obligation.\n"
+"\n"
+"La base est la manière de compter les jours que vous souhaitez utiliser : 0 "
+": US 30/360 (par défaut), 1 : jours réels, 2 : jours réels/360, 3 : jours "
+"réels/365 ou 4 : Européenne 30/360."
 
 #: data/functions.xml.in:5107
 msgid "Accrued interest of security paying at maturity"
-msgstr "Intérêt de sécurité cumulé payé à maturité"
+msgstr "Intérêts courus d'une obligation payant à l'échéance"
 
 #: data/functions.xml.in:5108
 msgid "r:accrintm"
@@ -9624,26 +9576,26 @@ msgstr ""
 "Retourne les intérêts cumulés d'une obligation dont le versement à lieu à "
 "échéance.\n"
 "\n"
-"La base est les manière de compter les jours que vous souhaitez utiliser : "
-"0 : US 30/360 (par défaut), 1 : jours réels, 2: jours réels/360, 3: jours "
+"La base est la manière de compter les jours que vous souhaitez utiliser : 0 "
+": US 30/360 (par défaut), 1 : jours réels, 2: jours réels/360, 3: jours "
 "réels/365 or 4: Européenne 30/360."
 
 #: data/functions.xml.in:5114 data/functions.xml.in:5139
 #: data/functions.xml.in:5227
 msgid "Issue date"
-msgstr "Date de fin"
+msgstr "Date d'émission"
 
 #: data/functions.xml.in:5120 data/functions.xml.in:5148
 msgid "Annual rate of security"
-msgstr "Taux de sécurité annuel"
+msgstr "Taux annuel de l'obligation"
 
 #: data/functions.xml.in:5123 data/functions.xml.in:5151
 msgid "Par value"
-msgstr "Par valeur"
+msgstr "Valeur au pair"
 
 #: data/functions.xml.in:5132
 msgid "Accrued interest of security with periodic interest payments"
-msgstr "Intérêt de sécurité cumulé avec paiements périodiques"
+msgstr "Intérêts courus d'une obligation à paiements périodiques"
 
 #: data/functions.xml.in:5133
 msgid "r:accrint"
@@ -9661,7 +9613,7 @@ msgstr ""
 "périodiques.\n"
 "\n"
 "Les fréquences autorisées sont 1 - annuelle, 2 - semestrielle ou 4 - "
-"trimestrielle. La base est les manière de compter les jours que vous "
+"trimestrielle. La base est la manière de compter les jours que vous "
 "souhaitez utiliser : 0 : US 30/360 (par défaut), 1 : jours réels, 2: jours "
 "réels/360, 3: jours réels/365 or 4: Européenne 30/360."
 
@@ -9692,8 +9644,8 @@ msgstr ""
 "Retourne le nombre de coupons à payer entre la date de transaction et "
 "l'échéance.\n"
 "\n"
-"La base est les manière de compter les jours que vous souhaitez utiliser : "
-"0 : US 30/360 (par défaut), 1 : jours réels, 2: jours réels/360, 3: jours "
+"La base est la manière de compter les jours que vous souhaitez utiliser : 0 "
+": US 30/360 (par défaut), 1 : jours réels, 2: jours réels/360, 3: jours "
 "réels/365 or 4: Européenne 30/360.La date de contrat doit être antérieure à "
 "l'échéance."
 
@@ -9753,17 +9705,15 @@ msgstr "Revenu annuel"
 
 #: data/functions.xml.in:5242
 msgid "Level-Coupon Bond"
-msgstr ""
+msgstr "Obligation à coupon fixe"
 
 #: data/functions.xml.in:5243
 msgid "r:level_coupon"
 msgstr "r:level_coupon"
 
 #: data/functions.xml.in:5244
-#, fuzzy
-#| msgid "Calculates the norm/length of a vector."
 msgid "Calculates the value of a level-coupon bond."
-msgstr "Calcule la norme/longueur d'un vecteur."
+msgstr "Calcule la valeur d'une obligation à coupon fixe."
 
 #: data/functions.xml.in:5250
 msgid "Coupon rate"
@@ -9815,55 +9765,52 @@ msgid "Uranus"
 msgstr "Uranus"
 
 #: data/planets.xml.in:131
-#, fuzzy
 msgid "Sun"
-msgstr "Soudan"
+msgstr "Soleil"
 
 #: data/prefixes.xml.in:4
 msgid "ar:q,r:quecto"
-msgstr ""
+msgstr "ar:q,r:quecto"
 
 #: data/prefixes.xml.in:8
-#, fuzzy
 msgid "ar:r,r:ronto"
-msgstr "r:rood,p:roods"
+msgstr "ar:r,r:ronto"
 
 #: data/prefixes.xml.in:12
 msgid "ar:y,r:yocto"
-msgstr ""
+msgstr "ar:y,r:yocto"
 
 #: data/prefixes.xml.in:16
 msgid "ar:z,r:zepto"
-msgstr ""
+msgstr "ar:z,r:zepto"
 
 #: data/prefixes.xml.in:20
 msgid "ar:a,r:atto"
-msgstr ""
+msgstr "ar:a,r:atto"
 
 #: data/prefixes.xml.in:24
 msgid "ar:f,r:femto"
-msgstr ""
+msgstr "ar:f,r:femto"
 
 #: data/prefixes.xml.in:28
 msgid "ar:p,r:pico"
-msgstr ""
+msgstr "ar:p,r:pico"
 
 #: data/prefixes.xml.in:32
 msgid "ar:n,r:nano"
-msgstr ""
+msgstr "ar:n,r:nano"
 
 #: data/prefixes.xml.in:36
-#, fuzzy
 msgid "aur:μ,auor:µ,ar:u,r:micro"
-msgstr "au:Σ,au:∑,r:sum"
+msgstr "aur:μ,auor:µ,ar:u,r:micro"
 
 #: data/prefixes.xml.in:40
 msgid "ar:m,r:milli"
-msgstr ""
+msgstr "ar:m,r:milli"
 
 #: data/prefixes.xml.in:44
 msgid "ar:c,r:centi"
-msgstr ""
+msgstr "ar:c,r:centi"
 
 #: data/prefixes.xml.in:48
 msgid "ar:d,r:deci"
@@ -9875,11 +9822,11 @@ msgstr "a:da,déca"
 
 #: data/prefixes.xml.in:56
 msgid "ar:h,r:hecto"
-msgstr ""
+msgstr "ar:h,r:hecto"
 
 #: data/prefixes.xml.in:60
 msgid "ar:k,r:kilo"
-msgstr ""
+msgstr "ar:k,r:kilo"
 
 #: data/prefixes.xml.in:64
 msgid "ar:M,r:mega"
@@ -9887,7 +9834,7 @@ msgstr "a:M,méga"
 
 #: data/prefixes.xml.in:68
 msgid "ar:G,r:giga"
-msgstr ""
+msgstr "ar:G,r:giga"
 
 #: data/prefixes.xml.in:72
 msgid "ar:T,r:tera"
@@ -9899,29 +9846,27 @@ msgstr "a:P,péta"
 
 #: data/prefixes.xml.in:80
 msgid "ar:E,r:exa"
-msgstr ""
+msgstr "ar:E,r:exa"
 
 #: data/prefixes.xml.in:84
-#, fuzzy
 msgid "ar:Z,r:zetta"
-msgstr "a:Zi,zébi"
+msgstr "ar:Z,r:zetta"
 
 #: data/prefixes.xml.in:88
 msgid "ar:Y,r:yotta"
-msgstr ""
+msgstr "ar:Y,r:yotta"
 
 #: data/prefixes.xml.in:92
 msgid "ar:R,r:ronna"
-msgstr ""
+msgstr "ar:R,r:ronna"
 
 #: data/prefixes.xml.in:96
-#, fuzzy
 msgid "ar:Q,r:quetta"
-msgstr "a:Zi,zébi"
+msgstr "ar:Q,r:quetta"
 
 #: data/prefixes.xml.in:100
 msgid "ar:Ki,r:kibi"
-msgstr ""
+msgstr "ar:Ki,r:kibi"
 
 #: data/prefixes.xml.in:104
 msgid "ar:Mi,r:mebi"
@@ -9929,7 +9874,7 @@ msgstr "a:Mi,mébi"
 
 #: data/prefixes.xml.in:108
 msgid "ar:Gi,r:gibi"
-msgstr ""
+msgstr "ar:Gi,r:gibi"
 
 #: data/prefixes.xml.in:112
 msgid "ar:Ti,r:tebi"
@@ -9941,7 +9886,7 @@ msgstr "a:Pi,pébi"
 
 #: data/prefixes.xml.in:120
 msgid "ar:Ei,r:exbi"
-msgstr ""
+msgstr "ar:Ei,r:exbi"
 
 #: data/prefixes.xml.in:124
 msgid "ar:Zi,r:zebi"
@@ -9949,17 +9894,15 @@ msgstr "a:Zi,zébi"
 
 #: data/prefixes.xml.in:128
 msgid "ar:Yi,r:yobi"
-msgstr ""
+msgstr "ar:Yi,r:yobi"
 
 #: data/prefixes.xml.in:132
-#, fuzzy
 msgid "ar:Ri,r:robi"
-msgstr "a:Mi,mébi"
+msgstr "ar:Ri,r:robi"
 
 #: data/prefixes.xml.in:136
-#, fuzzy
 msgid "ar:Qi,r:quebi"
-msgstr "a:Mi,mébi"
+msgstr "ar:Qi,r:quebi"
 
 #. Unit category
 #: data/units.xml.in:5
@@ -9972,7 +9915,7 @@ msgstr "Mètre"
 
 #: data/units.xml.in:9
 msgid "ar:m,meter,p:meters,metre,p:metres"
-msgstr "ar:m,meter,p:meters,metre,p:metres"
+msgstr "mètre,p:mètres,ar:m,meter,p:meters,metre,p:metres"
 
 #: data/units.xml.in:13
 msgid "Kilometer"
@@ -9999,14 +9942,12 @@ msgid "Nanometer"
 msgstr "Nanomètre"
 
 #: data/units.xml.in:67
-#, fuzzy
 msgid "Micron"
-msgstr "micro"
+msgstr "Micron"
 
 #: data/units.xml.in:68
-#, fuzzy
 msgid "r:micron,p:microns"
-msgstr "r:mois,p:mois"
+msgstr "r:micron,p:microns"
 
 #: data/units.xml.in:77
 msgid "Nautical Mile"
@@ -10015,22 +9956,23 @@ msgstr "Mille marin"
 #: data/units.xml.in:78
 msgid "r:nautical_mile,p:nautical_miles,a:nmi"
 msgstr ""
+"mille_marin,p:milles_marins,mille_nautique,p:milles_nautiques,r:nautical_mile,p:nautical_miles,a:nmi"
 
 #: data/units.xml.in:86
 msgid "Ångström"
-msgstr ""
+msgstr "Ångström"
 
 #: data/units.xml.in:87
 msgid "aru:Å,aou:Å,u:ångström,angstrom"
-msgstr ""
+msgstr "aru:Å,aou:Å,u:ångström,angstrom"
 
 #: data/units.xml.in:96
 msgid "U.S. Survey Inch"
-msgstr ""
+msgstr "Pouce d'arpentage américain"
 
 #: data/units.xml.in:98
 msgid "as:in_US,aor:US_in,US_inch,p:US_inches"
-msgstr ""
+msgstr "as:in_US,aor:US_in,US_inch,p:US_inches"
 
 #: data/units.xml.in:106
 msgid "Inch"
@@ -10038,7 +9980,7 @@ msgstr "Pouce"
 
 #: data/units.xml.in:108
 msgid "ar:in,inch,p:inches"
-msgstr ""
+msgstr "pouce,p:pouces,ar:in,a:po,inch,p:inches"
 
 #: data/units.xml.in:116
 msgid "Hand"
@@ -10046,7 +9988,7 @@ msgstr "Main"
 
 #: data/units.xml.in:118
 msgid "r:hand,p:hands"
-msgstr ""
+msgstr "r:hand,p:hands"
 
 #: data/units.xml.in:127
 msgid "Foot"
@@ -10054,23 +9996,23 @@ msgstr "Pied"
 
 #: data/units.xml.in:129
 msgid "ar:ft,foot,p:feet"
-msgstr ""
+msgstr "pied,p:pieds,ar:ft,foot,p:feet"
 
 #: data/units.xml.in:138
 msgid "U.S. Survey Foot"
-msgstr ""
+msgstr "Pied d'arpentage américain"
 
 #: data/units.xml.in:140
 msgid "as:ft_US,aor:US_ft,US_foot,p:US_feet"
-msgstr ""
+msgstr "as:ft_US,aor:US_ft,US_foot,p:US_feet"
 
 #: data/units.xml.in:149
 msgid "Link"
-msgstr ""
+msgstr "Chaînon"
 
 #: data/units.xml.in:151
 msgid "ar:li,link,p:links"
-msgstr ""
+msgstr "ar:li,link,p:links"
 
 #: data/units.xml.in:160
 msgid "Yard"
@@ -10078,24 +10020,23 @@ msgstr "Yard"
 
 #: data/units.xml.in:162
 msgid "ar:yd,yard,p:yards"
-msgstr ""
+msgstr "verge,p:verges,ar:yd,yard,p:yards"
 
 #: data/units.xml.in:171
 msgid "Rod (pole/perch)"
-msgstr ""
+msgstr "Rod (perche)"
 
 #: data/units.xml.in:173
 msgid "ar:rd,rod,p:rods"
-msgstr ""
+msgstr "ar:rd,rod,p:rods"
 
 #: data/units.xml.in:182
 msgid "U.S. Survey Rod"
-msgstr ""
+msgstr "Rod d'arpentage américain"
 
 #: data/units.xml.in:184
-#, fuzzy
 msgid "as:rd_US,aor:US_rd,US_rod,p:US_rods"
-msgstr "r:rood,p:roods"
+msgstr "as:rd_US,aor:US_rd,US_rod,p:US_rods"
 
 #: data/units.xml.in:193
 msgid "Fathom"
@@ -10103,23 +10044,23 @@ msgstr "Fathom"
 
 #: data/units.xml.in:195
 msgid "r:fathom,p:fathoms"
-msgstr ""
+msgstr "r:fathom,p:fathoms"
 
 #: data/units.xml.in:204
 msgid "Chain"
-msgstr ""
+msgstr "Chaîne"
 
 #: data/units.xml.in:206
 msgid "ar:ch,chain,p:chains"
-msgstr ""
+msgstr "chaîne,p:chaînes,ar:ch,chain,p:chains"
 
 #: data/units.xml.in:215
 msgid "Furlong"
-msgstr ""
+msgstr "Furlong"
 
 #: data/units.xml.in:217
 msgid "ar:fur,furlong,p:furlongs"
-msgstr ""
+msgstr "ar:fur,furlong,p:furlongs"
 
 #: data/units.xml.in:226
 msgid "Mile"
@@ -10127,23 +10068,23 @@ msgstr "Mile"
 
 #: data/units.xml.in:228
 msgid "ar:mi,mile,p:miles"
-msgstr ""
+msgstr "ar:mi,mile,p:miles"
 
 #: data/units.xml.in:237
 msgid "U.S. Survey Mile"
-msgstr ""
+msgstr "Mille d'arpentage américain"
 
 #: data/units.xml.in:239
 msgid "as:mi_US,aor:US_mi,US_mile,p:US_miles"
-msgstr ""
+msgstr "as:mi_US,aor:US_mi,US_mile,p:US_miles"
 
 #: data/units.xml.in:248
 msgid "Thou/mil (1/1000 in)"
-msgstr ""
+msgstr "Thou/mil (1/1000 de pouce)"
 
 #: data/units.xml.in:250
 msgid "r:thou,mil,po:mils"
-msgstr ""
+msgstr "r:thou,mil,po:mils"
 
 #: data/units.xml.in:258
 msgid "Astronomical Unit"
@@ -10152,23 +10093,23 @@ msgstr "Unité astronomique"
 #: data/units.xml.in:259
 msgid "a-cr:au,astronomical_unit,p:astronomical_units"
 msgstr ""
+"a:ua,unité_astronomique,p:unités_astronomiques,a-cr:au,astronomical_unit,p:astronomical_units"
 
 #: data/units.xml.in:267
 msgid "Light Year"
-msgstr "Année lumière"
+msgstr "Année-lumière"
 
 #: data/units.xml.in:268
 msgid "ar:ly,lightyear,p:lightyears"
-msgstr ""
+msgstr "a:al,année_lumière,p:années_lumière,ar:ly,lightyear,p:lightyears"
 
 #: data/units.xml.in:276
 msgid "Light Second"
 msgstr "Seconde lumière"
 
 #: data/units.xml.in:277
-#, fuzzy
 msgid "r:light_second,p:light_seconds"
-msgstr "seconde,p:secondes,second,p:seconds"
+msgstr "seconde_lumière,p:secondes_lumière,r:light_second,p:light_seconds"
 
 #: data/units.xml.in:285
 msgid "Light Minute"
@@ -10176,7 +10117,7 @@ msgstr "Minute lumière"
 
 #: data/units.xml.in:286
 msgid "r:light_minute,p:light_minutes"
-msgstr ""
+msgstr "minute_lumière,p:minutes_lumière,r:light_minute,p:light_minutes"
 
 #: data/units.xml.in:294
 msgid "Light Hour"
@@ -10184,7 +10125,7 @@ msgstr "Heure lumière"
 
 #: data/units.xml.in:295
 msgid "r:light_hour,p:light_hours"
-msgstr ""
+msgstr "heure_lumière,p:heures_lumière,r:light_hour,p:light_hours"
 
 #: data/units.xml.in:303
 msgid "Parsec"
@@ -10196,46 +10137,43 @@ msgstr "ar:pc,parsec,p:parsecs"
 
 #: data/units.xml.in:313
 msgid "Solar Radius (nominal)"
-msgstr ""
+msgstr "Rayon solaire (nominal)"
 
 #: data/units.xml.in:314
-#, fuzzy
 msgid "r:solar_radius,au:R_☉"
-msgstr "pourmyriade,au:‱"
+msgstr "rayon_solaire,p:rayons_solaires,r:solar_radius,au:R_☉"
 
 #: data/units.xml.in:322
-msgid "Pied du roi (French Royal Foot)"
-msgstr "Pied de roi"
+msgid "Pied du roi (Paris Foot)"
+msgstr "Pied du roi (pied de Paris)"
 
 #: data/units.xml.in:323
-#, fuzzy
-msgid "r:pied_du_roi,p:pieds_du_roi"
-msgstr "r:pied_de_roi"
+msgid "a:pied,r:pied_du_roi,p:pieds_du_roi"
+msgstr "r:pied_du_roi,p:pieds_du_roi"
 
 #: data/units.xml.in:331
-msgid "Pouce (French Royal Inch)"
-msgstr ""
+msgid "Pouce (Paris Inch)"
+msgstr "Pouce du roi (pouce de Paris)"
 
 #: data/units.xml.in:332
-#, fuzzy
-msgid "r:pouce,p:pouces"
-msgstr "ar:J,joule,p:joules"
+msgid "r:pouce_du_roi,p:pouces_du_roi"
+msgstr "r:pouce_du_roi,p:pouces_du_roi"
 
 #: data/units.xml.in:340
 msgid "Ligne"
-msgstr ""
+msgstr "Ligne"
 
 #: data/units.xml.in:341
 msgid "r:ligne,p:lignes"
-msgstr ""
+msgstr "r:ligne,p:lignes"
 
 #: data/units.xml.in:349
 msgid "Toise"
-msgstr ""
+msgstr "Toise"
 
 #: data/units.xml.in:350
 msgid "r:toise,p:toises"
-msgstr ""
+msgstr "r:toise,p:toises"
 
 #: data/units.xml.in:358
 msgid "Planck Length"
@@ -10247,19 +10185,19 @@ msgstr "Bohr (unité)"
 
 #: data/units.xml.in:378
 msgid "Electronvolt Distance"
-msgstr ""
+msgstr "Électronvolt (distance)"
 
 #: data/units.xml.in:418
 msgid "Natural Unit of Length"
-msgstr ""
+msgstr "Unité naturelle de longueur"
 
 #: data/units.xml.in:428
 msgid "Rack Unit"
-msgstr ""
+msgstr "Unité de rack"
 
 #: data/units.xml.in:430
 msgid "a:U,r:rack_unit,p:rack_units,a:RU"
-msgstr ""
+msgstr "a:U,r:rack_unit,p:rack_units,a:RU"
 
 #. Unit category
 #: data/units.xml.in:440
@@ -10272,11 +10210,11 @@ msgstr "Angle Plan"
 
 #: data/units.xml.in:445
 msgid "Radian"
-msgstr ""
+msgstr "Radian"
 
 #: data/units.xml.in:446
 msgid "ar:rad,radian,p:radians"
-msgstr ""
+msgstr "ar:rad,radian,p:radians"
 
 #. angle unit
 #: data/units.xml.in:451
@@ -10285,39 +10223,40 @@ msgstr "Degré"
 
 #: data/units.xml.in:452
 msgid "ar:deg,au:°,degree,p:degrees"
-msgstr ""
+msgstr "degré,p:degrés,ar:deg,au:°,degree,p:degrees"
 
 #: data/units.xml.in:461
 msgid "Gradian (Gon)"
-msgstr ""
+msgstr "Grade (gon)"
 
 #: data/units.xml.in:462
 msgid "ar:gra,gradian,p:gradians,gon,p:gons"
-msgstr ""
+msgstr "grade,p:grades,ar:gra,gradian,p:gradians,gon,p:gons"
 
 #: data/units.xml.in:471
 msgid "Arcminute"
-msgstr ""
+msgstr "Minute d'arc"
 
 #: data/units.xml.in:472
 msgid "ar:arcmin,arcminute,p:arcminutes"
-msgstr ""
+msgstr "ar:arcmin,arcminute,p:arcminutes"
 
 #: data/units.xml.in:480
 msgid "Arcsecond"
-msgstr ""
+msgstr "Seconde d'arc"
 
 #: data/units.xml.in:481
 msgid "ar:arcsec,arcsecond,p:arcseconds"
-msgstr ""
+msgstr "ar:arcsec,arcsecond,p:arcseconds"
 
 #: data/units.xml.in:489
 msgid "Turn"
-msgstr ""
+msgstr "Tour"
 
 #: data/units.xml.in:490
 msgid "a:tr,r:turn,p:turns,a:pla,a:rev,revolution,p:revolutions,a:cyc,cycle,p:cycles"
 msgstr ""
+"tour,p:tours,a:tr,r:turn,p:turns,a:pla,a:rev,revolution,p:revolutions,a:cyc,cycle,p:cycles"
 
 #: data/units.xml.in:499
 msgid "Solid Angle"
@@ -10329,7 +10268,7 @@ msgstr "Stéradian"
 
 #: data/units.xml.in:512
 msgid "ar:sr,steradian,p:steradians"
-msgstr ""
+msgstr "stéradian,p:stéradians,ar:sr,steradian,p:steradians"
 
 #: data/units.xml.in:521
 msgid "Angular Acceleration"
@@ -10366,7 +10305,7 @@ msgstr "Gramme"
 
 #: data/units.xml.in:587
 msgid "ar:g,gram,p:grams"
-msgstr "ar:g,gramme,p:grammes"
+msgstr "ar:g,gramme,p:grammes,gram,p:grams"
 
 #: data/units.xml.in:592
 msgid "Kilogram"
@@ -10382,7 +10321,7 @@ msgstr "Tonne métrique"
 
 #: data/units.xml.in:611
 msgid "ar:t,tonne,p:tonnes,ton,p:tons"
-msgstr ""
+msgstr "ar:t,tonne,p:tonnes,ton,p:tons"
 
 #: data/units.xml.in:620
 msgid "Grain"
@@ -10402,107 +10341,107 @@ msgstr "ar:pwt,pennyweight,p:pennyweights"
 
 #: data/units.xml.in:641
 msgid "Ounce (troy)"
-msgstr ""
+msgstr "Once (troy)"
 
 #: data/units.xml.in:643
 msgid "ars:oz_t,troy_ounce,p:troy_ounces"
-msgstr ""
+msgstr "once_troy,p:onces_troy,ars:oz_t,troy_ounce,p:troy_ounces"
 
 #: data/units.xml.in:652
 msgid "Pound (troy)"
-msgstr ""
+msgstr "Livre (troy)"
 
 #: data/units.xml.in:654
 msgid "ars:lb_t,troy_pound,p:troy_pounds"
-msgstr ""
+msgstr "livre_troy,p:livres_troy,ars:lb_t,troy_pound,p:troy_pounds"
 
 #: data/units.xml.in:663
 msgid "Dram"
-msgstr ""
+msgstr "Drachme"
 
 #: data/units.xml.in:665
 msgid "ar:dr,dram,p:drams"
-msgstr ""
+msgstr "ar:dr,dram,p:drams"
 
 #: data/units.xml.in:673
 msgid "Ounce"
-msgstr ""
+msgstr "Once"
 
 #: data/units.xml.in:675
 msgid "ar:oz,ounce,p:ounces"
-msgstr ""
+msgstr "once,p:onces,ar:oz,ounce,p:ounces"
 
 #: data/units.xml.in:683
 msgid "Pound"
-msgstr ""
+msgstr "Livre"
 
 #: data/units.xml.in:685
 msgid "ar:lb,aou:℔,pound,p:pounds"
-msgstr ""
+msgstr "livre,p:livres,ar:lb,aou:℔,pound,p:pounds"
 
 #: data/units.xml.in:694
 msgid "Short Hundredweight (Cental)"
-msgstr ""
+msgstr "Quintal court (cental)"
 
 #: data/units.xml.in:696
 msgid "ar:cwt,hundredweight,cental,p:hundredweights,centals"
-msgstr ""
+msgstr "ar:cwt,hundredweight,cental,p:hundredweights,centals"
 
 #: data/units.xml.in:704
 msgid "Long Hundredweight"
-msgstr ""
+msgstr "Quintal long"
 
 #: data/units.xml.in:706
 msgid "ar:l_cwt,long_hundredweight,p:long_hundredweights"
-msgstr ""
+msgstr "ar:l_cwt,long_hundredweight,p:long_hundredweights"
 
 #: data/units.xml.in:714
 msgid "Short Ton"
-msgstr ""
+msgstr "Tonne courte"
 
 #: data/units.xml.in:716
 msgid "ar:s_ton,short_ton,p:short_tons"
-msgstr ""
+msgstr "tonne_courte,p:tonnes_courtes,ar:s_ton,short_ton,p:short_tons"
 
 #: data/units.xml.in:724
 msgid "Long Ton"
-msgstr ""
+msgstr "Tonne longue"
 
 #: data/units.xml.in:726
 msgid "ar:l_ton,long_ton,p:long_tons"
-msgstr ""
+msgstr "tonne_longue,p:tonnes_longues,ar:l_ton,long_ton,p:long_tons"
 
 #: data/units.xml.in:734
 msgid "Stone"
-msgstr ""
+msgstr "Stone"
 
 #: data/units.xml.in:736
 msgid "r:stone,p:stones"
-msgstr ""
+msgstr "r:stone,p:stones"
 
 #: data/units.xml.in:745
 msgid "Carat"
-msgstr ""
+msgstr "Carat"
 
 #: data/units.xml.in:746
 msgid "r:carat,p:carats"
-msgstr ""
+msgstr "r:carat,p:carats"
 
 #: data/units.xml.in:754
 msgid "Pfund"
-msgstr ""
+msgstr "Pfund"
 
 #: data/units.xml.in:755
 msgid "r:pfund"
-msgstr ""
+msgstr "r:pfund"
 
 #: data/units.xml.in:763
 msgid "Zentner"
-msgstr ""
+msgstr "Zentner"
 
 #: data/units.xml.in:764
 msgid "r:zentner"
-msgstr ""
+msgstr "r:zentner"
 
 #: data/units.xml.in:772
 msgid "Planck Mass"
@@ -10510,11 +10449,11 @@ msgstr "Masse de Planck"
 
 #: data/units.xml.in:782
 msgid "Atomic/Natural Unit of Mass"
-msgstr ""
+msgstr "Unité atomique/naturelle de masse"
 
 #: data/units.xml.in:792
 msgid "Electronvolt Mass"
-msgstr "Masse de l'Électron"
+msgstr "Électronvolt (masse)"
 
 #: data/units.xml.in:806
 msgid "Atomic Mass Unit"
@@ -10523,6 +10462,7 @@ msgstr "Unité de masse atomique"
 #: data/units.xml.in:807
 msgid "ar:u,a:AMU,atomic_mass_unit,p:atomic_mass_units"
 msgstr ""
+"unité_de_masse_atomique,p:unités_de_masse_atomique,ar:u,a:AMU,atomic_mass_unit,p:atomic_mass_units"
 
 #: data/units.xml.in:815
 msgid "Dalton"
@@ -10530,29 +10470,27 @@ msgstr "Dalton"
 
 #: data/units.xml.in:816
 msgid "ar:Da,dalton,p:daltons"
-msgstr ""
+msgstr "ar:Da,dalton,p:daltons"
 
 #: data/units.xml.in:825
 msgid "Kilodalton"
 msgstr "Kilodalton"
 
 #: data/units.xml.in:834
-#, fuzzy
 msgid "Solar Mass"
-msgstr "Masse de Planck"
+msgstr "Masse solaire"
 
 #: data/units.xml.in:835
-#, fuzzy
 msgid "r:solar_mass,au:M_☉"
-msgstr "pourmyriade,au:‱"
+msgstr "masse_solaire,p:masses_solaires,r:solar_mass,au:M_☉"
 
 #: data/units.xml.in:843
 msgid "Slug"
-msgstr ""
+msgstr "Slug"
 
 #: data/units.xml.in:844
 msgid "r:slug,p:slugs"
-msgstr ""
+msgstr "r:slug,p:slugs"
 
 #: data/units.xml.in:855
 msgid "Kilogram per Cubic Meter"
@@ -10584,7 +10522,7 @@ msgstr "seconde,p:secondes,second,p:seconds"
 
 #: data/units.xml.in:943
 msgid "ar:min,minute,p:minutes"
-msgstr ""
+msgstr "ar:min,minute,p:minutes"
 
 #: data/units.xml.in:953
 msgid "ar:h,hour,p:hours,a:hr,a:hrs"
@@ -10592,7 +10530,7 @@ msgstr "heure,p:heures,hour,p:hours"
 
 #: data/units.xml.in:963
 msgid "ar:d,day,p:days"
-msgstr "jour,p:jours"
+msgstr "jour,p:jours,ar:d,day,p:days"
 
 #: data/units.xml.in:972
 msgid "Week"
@@ -10600,15 +10538,15 @@ msgstr "Semaine"
 
 #: data/units.xml.in:973
 msgid "r:week,p:weeks"
-msgstr "r:semaine,p:semaines"
+msgstr "semaine,p:semaines,r:week,p:weeks"
 
 #: data/units.xml.in:982
 msgid "Fortnight"
-msgstr ""
+msgstr "Quinzaine"
 
 #: data/units.xml.in:983
 msgid "r:fortnight,p:fortnights"
-msgstr ""
+msgstr "r:fortnight,p:fortnights"
 
 #: data/units.xml.in:991
 msgid "Julian Year"
@@ -10616,7 +10554,7 @@ msgstr "Année julienne"
 
 #: data/units.xml.in:992
 msgid "r:year,p:years,as:a_j,a:yr,annus"
-msgstr ""
+msgstr "année,p:années,an,p:ans,r:year,p:years,as:a_j,a:yr,annus"
 
 #: data/units.xml.in:993
 msgid ""
@@ -10625,27 +10563,33 @@ msgid ""
 "function, instead of subtraction, to calculate the exact number of calendar "
 "years between two dates."
 msgstr ""
+"Se comporte comme des années civiles lorsqu'on l'ajoute à une date ou la "
+"soustrait d'une date, mais vaut exactement 365,25 jours lors d'une "
+"conversion vers d'autres unités. Utilisez la fonction yearfrac(), plutôt "
+"qu'une soustraction, pour calculer le nombre exact d'années civiles entre "
+"deux dates."
 
 #: data/units.xml.in:1002
-#, fuzzy
 msgid "Mean Gregorian Year"
-msgstr "Dinar macédonien"
+msgstr "Année grégorienne moyenne"
 
 #: data/units.xml.in:1003
 msgid "ars:a_g,gregorian_year,p:gregorian_years"
 msgstr ""
+"année_grégorienne,p:années_grégoriennes,ars:a_g,gregorian_year,p:gregorian_years"
 
 #: data/units.xml.in:1011
 msgid "Mean Tropical Year"
-msgstr ""
+msgstr "Année tropique moyenne"
 
 #: data/units.xml.in:1012
 msgid "ars:a_t,tropical_year,p:tropical_years"
 msgstr ""
+"année_tropique,p:années_tropiques,ars:a_t,tropical_year,p:tropical_years"
 
 #: data/units.xml.in:1021
 msgid "r:month,p:months"
-msgstr "r:mois,p:mois"
+msgstr "mois,p:mois,r:month,p:months"
 
 #: data/units.xml.in:1029
 msgid "Planck Time"
@@ -10653,15 +10597,15 @@ msgstr "Temps de Planck"
 
 #: data/units.xml.in:1039
 msgid "Atomic Unit of Time"
-msgstr ""
+msgstr "Unité atomique de temps"
 
 #: data/units.xml.in:1054
 msgid "Natural Unit of Time"
-msgstr ""
+msgstr "Unité naturelle de temps"
 
 #: data/units.xml.in:1074
 msgid "Electronvolt Time"
-msgstr "Électron Volt"
+msgstr "Électronvolt (temps)"
 
 #. Unit category
 #: data/units.xml.in:1089
@@ -10690,16 +10634,15 @@ msgstr "Ampère"
 
 #: data/units.xml.in:1109
 msgid "ar:A,ampere,p:amperes,a-c:amp"
-msgstr "ar:A,ampère,p:ampères,a-c:amp"
+msgstr "ar:A,ampère,p:ampères,ampere,p:amperes,a-c:amp"
 
 #: data/units.xml.in:1113
 msgid "Abampere"
 msgstr "Abampère"
 
 #: data/units.xml.in:1114
-#, fuzzy
 msgid "r:abampere,a:abA,p:abamperes,a:Bi,biot"
-msgstr "ar:A,ampère,p:ampères,a-c:amp"
+msgstr "abampère,p:abampères,r:abampere,a:abA,p:abamperes,a:Bi,biot"
 
 #: data/units.xml.in:1123
 msgid "Current Density"
@@ -10731,11 +10674,11 @@ msgstr "r:abcoulomb,p:abcoulombs,a:abC,a:aC"
 
 #: data/units.xml.in:1179
 msgid "Statcoulomb (Franklin)"
-msgstr ""
+msgstr "Statcoulomb (franklin)"
 
 #: data/units.xml.in:1180
 msgid "r:statcoulomb,p:statcoulombs,a:statC,franklin,a:Fr,p:franklins,a:esu"
-msgstr ""
+msgstr "r:statcoulomb,p:statcoulombs,a:statC,franklin,a:Fr,p:franklins,a:esu"
 
 #: data/units.xml.in:1188
 msgid "Planck Charge"
@@ -10763,12 +10706,11 @@ msgstr "Coulomb mètre"
 
 #: data/units.xml.in:1261
 msgid "Debye"
-msgstr ""
+msgstr "Debye"
 
 #: data/units.xml.in:1262
-#, fuzzy
 msgid "ar:D,debye,p:debyes"
-msgstr "ar:dB,decibel,p:decibels"
+msgstr "ar:D,debye,p:debyes"
 
 #: data/units.xml.in:1271
 msgid "Electric Flux Density"
@@ -10792,27 +10734,27 @@ msgstr "ar:V,volt,p:volts"
 
 #: data/units.xml.in:1317
 msgid "Statvolt"
-msgstr ""
+msgstr "Statvolt"
 
 #: data/units.xml.in:1318
 msgid "r:statvolt,p:statvolts,a:statV"
-msgstr ""
+msgstr "r:statvolt,p:statvolts,a:statV"
 
 #: data/units.xml.in:1327
 msgid "Abvolt"
-msgstr ""
+msgstr "Abvolt"
 
 #: data/units.xml.in:1328
 msgid "r:abvolt,p:abvolts,a:abV"
-msgstr ""
+msgstr "r:abvolt,p:abvolts,a:abV"
 
 #: data/units.xml.in:1336
 msgid "Atomic Unit of Electric Potential"
-msgstr ""
+msgstr "Unité atomique de potentiel électrique"
 
 #: data/units.xml.in:1352
 msgid "Capacitance"
-msgstr ""
+msgstr "Capacité électrique"
 
 #: data/units.xml.in:1370
 msgid "Farad"
@@ -10836,12 +10778,11 @@ msgstr "Farad réciproque"
 
 #: data/units.xml.in:1406
 msgid "Daraf"
-msgstr ""
+msgstr "Daraf"
 
 #: data/units.xml.in:1407
-#, fuzzy
 msgid "r:daraf,p:darafs"
-msgstr "jour,p:jours"
+msgstr "r:daraf,p:darafs"
 
 #: data/units.xml.in:1416
 msgid "Electric Resistance"
@@ -10857,19 +10798,19 @@ msgstr "au:Ω,r:ohm,p:ohms,auio:Ω"
 
 #: data/units.xml.in:1444
 msgid "Abohm"
-msgstr ""
+msgstr "Abohm"
 
 #: data/units.xml.in:1445
 msgid "r:abohm,p:abohms,au:abΩ"
-msgstr ""
+msgstr "r:abohm,p:abohms,au:abΩ"
 
 #: data/units.xml.in:1454
 msgid "Statohm"
-msgstr ""
+msgstr "Statohm"
 
 #: data/units.xml.in:1455
 msgid "r:statohm,p:statohms,au:statΩ"
-msgstr ""
+msgstr "r:statohm,p:statohms,au:statΩ"
 
 #: data/units.xml.in:1464
 msgid "Electric Conductance"
@@ -10877,11 +10818,11 @@ msgstr "Conductance électrique"
 
 #: data/units.xml.in:1482
 msgid "Siemens"
-msgstr ""
+msgstr "Siemens"
 
 #: data/units.xml.in:1483
 msgid "ar:S,siemens,auio:℧"
-msgstr ""
+msgstr "ar:S,siemens,auio:℧"
 
 #: data/units.xml.in:1492
 msgid "Electric Field Strength"
@@ -10897,7 +10838,7 @@ msgstr "Newton par coulomb"
 
 #: data/units.xml.in:1523
 msgid "Atomic Unit of Electric Field"
-msgstr ""
+msgstr "Unité atomique de champ électrique"
 
 #: data/units.xml.in:1544
 msgid "Permittivity"
@@ -10909,23 +10850,23 @@ msgstr "Farad par mètre"
 
 #: data/units.xml.in:1562
 msgid "Inductance"
-msgstr ""
+msgstr "Inductance"
 
 #: data/units.xml.in:1580
 msgid "Henry"
-msgstr ""
+msgstr "Henry"
 
 #: data/units.xml.in:1581
 msgid "ar:H,henry,p:henrys"
-msgstr ""
+msgstr "ar:H,henry,p:henrys"
 
 #: data/units.xml.in:1590
 msgid "Abhenry"
-msgstr ""
+msgstr "Abhenry"
 
 #: data/units.xml.in:1591
 msgid "r:abhenry,p:abhenrys,a:abH"
-msgstr ""
+msgstr "r:abhenry,p:abhenrys,a:abH"
 
 #: data/units.xml.in:1600
 msgid "Permeability"
@@ -10953,15 +10894,15 @@ msgstr "Degré Celsius"
 
 #: data/units.xml.in:1628
 msgid "ar:oC,au:°C,au:℃,r:celsius,p:celsius,centigrade,p:centigrades"
-msgstr ""
+msgstr "ar:oC,au:°C,au:℃,r:celsius,p:celsius,centigrade,p:centigrades"
 
 #: data/units.xml.in:1638
 msgid "Degree Rankine"
-msgstr "Degrés Rankine"
+msgstr "Degré Rankine"
 
 #: data/units.xml.in:1640
 msgid "ar:oR,a:oRa,au:°R,au:°Ra,r:rankine"
-msgstr ""
+msgstr "ar:oR,a:oRa,au:°R,au:°Ra,r:rankine"
 
 #: data/units.xml.in:1648
 msgid "Degree Fahrenheit"
@@ -10969,7 +10910,7 @@ msgstr "Degré Fahrenheit"
 
 #: data/units.xml.in:1650
 msgid "ar:oF,au:°F,au:℉,r:fahrenheit"
-msgstr ""
+msgstr "ar:oF,au:°F,au:℉,r:fahrenheit"
 
 #: data/units.xml.in:1659
 msgid "Planck Temperature"
@@ -10977,7 +10918,7 @@ msgstr "Température de Planck"
 
 #: data/units.xml.in:1669
 msgid "Electronvolt Temperature"
-msgstr ""
+msgstr "Électronvolt (température)"
 
 #: data/units.xml.in:1684
 msgid "Substance"
@@ -10989,20 +10930,19 @@ msgstr "Mole"
 
 #: data/units.xml.in:1688
 msgid "ar:mol,mole,p:moles"
-msgstr ""
+msgstr "ar:mol,mole,p:moles"
 
 #: data/units.xml.in:1691
 msgid "Einstein (one mole of photons)"
-msgstr ""
+msgstr "Einstein (une mole de photons)"
 
 #: data/units.xml.in:1692
 msgid "r:einstein,p:einsteins"
 msgstr "r:einstein,p:einsteins"
 
 #: data/units.xml.in:1700
-#, fuzzy
 msgid "Molar Flux"
-msgstr "Flux magnétique"
+msgstr "Flux molaire"
 
 #: data/units.xml.in:1703
 msgid "Mole per Square Meter Second"
@@ -11037,15 +10977,12 @@ msgid "Mole per Cubic Decimeter"
 msgstr "Mole par décimètre cube"
 
 #: data/units.xml.in:1825
-#, fuzzy
 msgid "Molar"
-msgstr "Flux magnétique"
+msgstr "Molaire"
 
 #: data/units.xml.in:1826
-#, fuzzy
-#| msgid "r:mod"
 msgid "r:molar"
-msgstr "r:mod"
+msgstr "r:molar"
 
 #: data/units.xml.in:1836
 msgid "Catalytic Activity"
@@ -11100,24 +11037,20 @@ msgid "ar:sb,stilb,p:stilbs"
 msgstr "ar:sb,stilb,p:stilbs"
 
 #: data/units.xml.in:1920
-#, fuzzy
 msgid "Lambert"
-msgstr "Nombre"
+msgstr "Lambert"
 
 #: data/units.xml.in:1921
-#, fuzzy
 msgid "r:lambert,p:lamberts"
-msgstr "r:lambertw,productlog"
+msgstr "r:lambert,p:lamberts"
 
 #: data/units.xml.in:1929
-#, fuzzy
 msgid "Foot-Lambert"
-msgstr "Foot-candle"
+msgstr "Pied-lambert"
 
 #: data/units.xml.in:1930
-#, fuzzy
 msgid "r:foot_lambert,p:foot_lamberts"
-msgstr "ar:fc,footcandle,p:footcandles"
+msgstr "r:foot_lambert,p:foot_lamberts"
 
 #: data/units.xml.in:1939
 msgid "Luminous Flux"
@@ -11148,9 +11081,8 @@ msgid "Foot-Candle"
 msgstr "Foot-candle"
 
 #: data/units.xml.in:2011
-#, fuzzy
 msgid "ar:fc,foot_candle,p:foot_candles"
-msgstr "ar:fc,footcandle,p:footcandles"
+msgstr "ar:fc,foot_candle,p:foot_candles"
 
 #: data/units.xml.in:2020
 msgid "Phot"
@@ -11210,15 +11142,15 @@ msgstr "ar:a,are,p:ares"
 
 #: data/units.xml.in:2141
 msgid "Circular Mil"
-msgstr ""
+msgstr "Mil circulaire"
 
 #: data/units.xml.in:2143
 msgid "r:cmil,p:cmils"
-msgstr ""
+msgstr "r:cmil,p:cmils"
 
 #: data/units.xml.in:2151
 msgid "Thousand of Circular Mil"
-msgstr ""
+msgstr "Millier de mils circulaires"
 
 #: data/units.xml.in:2161
 msgid "Hectare"
@@ -11254,27 +11186,27 @@ msgstr "r:rood,p:roods"
 
 #: data/units.xml.in:2198
 msgid "Acre"
-msgstr ""
+msgstr "Acre"
 
 #: data/units.xml.in:2200
 msgid "r:acre,p:acres"
-msgstr ""
+msgstr "r:acre,p:acres"
 
 #: data/units.xml.in:2208
 msgid "Section"
-msgstr ""
+msgstr "Section"
 
 #: data/units.xml.in:2210
 msgid "r:section,p:sections"
-msgstr ""
+msgstr "r:section,p:sections"
 
 #: data/units.xml.in:2218
 msgid "Township"
-msgstr ""
+msgstr "Township"
 
 #: data/units.xml.in:2220
 msgid "r:township,p:townships"
-msgstr ""
+msgstr "r:township,p:townships"
 
 #: data/units.xml.in:2229
 msgid "Square Foot"
@@ -11290,12 +11222,11 @@ msgstr "Mile carrée"
 
 #: data/units.xml.in:2259
 msgid "Darcy"
-msgstr ""
+msgstr "Darcy"
 
 #: data/units.xml.in:2270
-#, fuzzy
 msgid "Millidarcy"
-msgstr "Millirem"
+msgstr "Millidarcy"
 
 #: data/units.xml.in:2281
 msgid "Volume"
@@ -11311,7 +11242,7 @@ msgstr "Litre"
 
 #: data/units.xml.in:2294
 msgid "ar:L,ar:l,aou:ℓ,liter,p:liters,litre,p:litres"
-msgstr ""
+msgstr "ar:L,ar:l,aou:ℓ,litre,p:litres,liter,p:liters"
 
 #: data/units.xml.in:2303
 msgid "Milliliter"
@@ -11339,11 +11270,11 @@ msgstr "Centimètre cube (cc)"
 
 #: data/units.xml.in:2352
 msgid "a-r:cc,ao-r:CC"
-msgstr ""
+msgstr "a-r:cc,ao-r:CC"
 
 #: data/units.xml.in:2360
 msgid "Fuel Economy"
-msgstr ""
+msgstr "Consommation de carburant"
 
 #: data/units.xml.in:2362
 msgid "Liter per Kilometer"
@@ -11359,7 +11290,7 @@ msgstr "Miles par gallon"
 
 #: data/units.xml.in:2408
 msgid "a-cr:mpg"
-msgstr ""
+msgstr "a-cr:mpg"
 
 #: data/units.xml.in:2417
 msgid "Cooking"
@@ -11371,7 +11302,7 @@ msgstr "Cuillère à café"
 
 #: data/units.xml.in:2420
 msgid "r:teaspoon,a:tsp,p:teaspoons"
-msgstr ""
+msgstr "cuillère_à_café,p:cuillères_à_café,r:teaspoon,a:tsp,p:teaspoons"
 
 #: data/units.xml.in:2429
 msgid "Dessertspoon"
@@ -11380,6 +11311,7 @@ msgstr "Cuillère à dessert"
 #: data/units.xml.in:2430
 msgid "r:dessertspoon,p:dessertspoons"
 msgstr ""
+"cuillère_à_dessert,p:cuillères_à_dessert,r:dessertspoon,p:dessertspoons"
 
 #: data/units.xml.in:2439
 msgid "Tablespoon"
@@ -11387,234 +11319,229 @@ msgstr "Cuillère à soupe"
 
 #: data/units.xml.in:2440
 msgid "r:tablespoon,a:tbsp,p:tablespoons"
-msgstr ""
+msgstr "cuillère_à_soupe,p:cuillères_à_soupe,r:tablespoon,a:tbsp,p:tablespoons"
 
 #: data/units.xml.in:2449
-#, fuzzy
-#| msgid "Teaspoon"
 msgid "U.S. Teaspoon"
-msgstr "Cuillère à café"
+msgstr "Cuillère à café américaine"
 
 #: data/units.xml.in:2451
 msgid "r:US_teaspoon,as:tsp_US,p:US_teaspoons"
-msgstr ""
+msgstr "r:US_teaspoon,as:tsp_US,p:US_teaspoons"
 
 #: data/units.xml.in:2460
-#, fuzzy
-#| msgid "Dessertspoon"
 msgid "U.S. Dessertspoon"
-msgstr "Cuillère à dessert"
+msgstr "Cuillère à dessert américaine"
 
 #: data/units.xml.in:2462
 msgid "r:US_dessertspoon,p:US_dessertspoons"
-msgstr ""
+msgstr "r:US_dessertspoon,p:US_dessertspoons"
 
 #: data/units.xml.in:2471
-#, fuzzy
-#| msgid "Tablespoon"
 msgid "U.S. Tablespoon"
-msgstr "Cuillère à soupe"
+msgstr "Cuillère à soupe américaine"
 
 #: data/units.xml.in:2473
 msgid "r:US_tablespoon,as:tbsp_US,p:US_tablespoons"
-msgstr ""
+msgstr "r:US_tablespoon,as:tbsp_US,p:US_tablespoons"
 
 #: data/units.xml.in:2482
 msgid "Cup (U.S. Legal)"
-msgstr ""
+msgstr "Tasse (légale américaine)"
 
 #: data/units.xml.in:2483
 msgid "r-c:cup,p-c:cups"
-msgstr ""
+msgstr "tasse,p:tasses,r-c:cup,p-c:cups"
 
 #: data/units.xml.in:2491
 msgid "U.S. Cup"
-msgstr ""
+msgstr "Tasse américaine"
 
 #: data/units.xml.in:2493
 msgid "ras:cup_US,US_cup,p:US_cups"
-msgstr ""
+msgstr "ras:cup_US,US_cup,p:US_cups"
 
 #: data/units.xml.in:2503
 msgid "Imperial Capacity"
-msgstr ""
+msgstr "Capacité impériale"
 
 #: data/units.xml.in:2505
 msgid "Imperial Fluid Ounce"
-msgstr ""
+msgstr "Once liquide impériale"
 
 #: data/units.xml.in:2507
 msgid "as:fl_oz_UK,aor:UK_fl_oz,imperial_fluid_ounce,p:imperial_fluid_ounces"
-msgstr ""
+msgstr "as:fl_oz_UK,aor:UK_fl_oz,imperial_fluid_ounce,p:imperial_fluid_ounces"
 
 #: data/units.xml.in:2515
 msgid "Imperial Gill"
-msgstr ""
+msgstr "Gill impérial"
 
 #: data/units.xml.in:2517
 msgid "as:gi_UK,aor:UK_gi,imperial_gill,p:imperial_gills"
-msgstr ""
+msgstr "as:gi_UK,aor:UK_gi,imperial_gill,p:imperial_gills"
 
 #: data/units.xml.in:2526
 msgid "Imperial Pint"
-msgstr ""
+msgstr "Pinte impériale"
 
 #: data/units.xml.in:2528
 msgid "as:pt_UK,aor:UK_pt,imperial_pint,p:imperial_pints"
-msgstr ""
+msgstr "as:pt_UK,aor:UK_pt,imperial_pint,p:imperial_pints"
 
 #: data/units.xml.in:2537
 msgid "Imperial Quart"
-msgstr ""
+msgstr "Quart impérial"
 
 #: data/units.xml.in:2539
 msgid "as:qt_UK,aor:UK_qt,imperial_quart,p:imperial_quarts"
-msgstr ""
+msgstr "as:qt_UK,aor:UK_qt,imperial_quart,p:imperial_quarts"
 
 #: data/units.xml.in:2548
 msgid "Imperial Gallon"
-msgstr ""
+msgstr "Gallon impérial"
 
 #: data/units.xml.in:2550
 msgid "as:gal_UK,aor:UK_gal,imperial_gallon,p:imperial_gallons"
-msgstr ""
+msgstr "as:gal_UK,aor:UK_gal,imperial_gallon,p:imperial_gallons"
 
 #: data/units.xml.in:2559
 msgid "Imperial Minim"
-msgstr ""
+msgstr "Minim impérial"
 
 #: data/units.xml.in:2561
 msgid "r:imperial_minim,p:imperial_minims"
-msgstr ""
+msgstr "r:imperial_minim,p:imperial_minims"
 
 #: data/units.xml.in:2569
 msgid "Imperial Fluid Scruple"
-msgstr ""
+msgstr "Scrupule liquide impérial"
 
 #: data/units.xml.in:2571
 msgid "r:imperial_fluid_scruple,p:imperial_fluid_scruples,ro:imperial_fluid_scuple"
 msgstr ""
+"r:imperial_fluid_scruple,p:imperial_fluid_scruples,ro:imperial_fluid_scuple"
 
 #: data/units.xml.in:2579
 msgid "Imperial Fluid Drachm"
-msgstr ""
+msgstr "Drachme liquide impériale"
 
 #: data/units.xml.in:2581
 msgid "as:fl_dr_UK,aor:UK_fl_dr,imperial_fluid_drachm,p:imperial_fluid_drachms"
 msgstr ""
+"as:fl_dr_UK,aor:UK_fl_dr,imperial_fluid_drachm,p:imperial_fluid_drachms"
 
 #: data/units.xml.in:2589
 msgid "Imperial Bushel"
-msgstr ""
+msgstr "Boisseau impérial"
 
 #: data/units.xml.in:2591
 msgid "as:bu_UK,aor:UK_bu,imperial_bushel,p:imperial_bushels"
-msgstr ""
+msgstr "as:bu_UK,aor:UK_bu,imperial_bushel,p:imperial_bushels"
 
 #: data/units.xml.in:2601
 msgid "U.S. Capacity"
-msgstr ""
+msgstr "Capacité américaine"
 
 #: data/units.xml.in:2603
 msgid "U.S. Fluid Ounce"
-msgstr ""
+msgstr "Once liquide américaine"
 
 #: data/units.xml.in:2605
 msgid "ar:fl_oz,fluid_ounce,p:fluid_ounces"
-msgstr ""
+msgstr "ar:fl_oz,fluid_ounce,p:fluid_ounces"
 
 #: data/units.xml.in:2613
 msgid "U.S. Gill"
-msgstr ""
+msgstr "Gill américain"
 
 #: data/units.xml.in:2615
 msgid "ar:gi,gill,p:gills"
-msgstr ""
+msgstr "ar:gi,gill,p:gills"
 
 #: data/units.xml.in:2623
 msgid "U.S. Liquid Pint"
-msgstr ""
+msgstr "Pinte liquide américaine"
 
 #: data/units.xml.in:2625
 msgid "ar:liq_pt,liquid_pint,p:liquid_pints"
-msgstr ""
+msgstr "ar:liq_pt,liquid_pint,p:liquid_pints"
 
 #: data/units.xml.in:2633
 msgid "U.S. Liquid Quart"
-msgstr ""
+msgstr "Quart liquide américain"
 
 #: data/units.xml.in:2635
 msgid "ar:liq_qt,liquid_quart,p:liquid_quarts"
-msgstr ""
+msgstr "ar:liq_qt,liquid_quart,p:liquid_quarts"
 
 #: data/units.xml.in:2643
 msgid "U.S. Minim"
-msgstr ""
+msgstr "Minim américain"
 
 #: data/units.xml.in:2645
 msgid "r:minim,p:minims"
-msgstr ""
+msgstr "r:minim,p:minims"
 
 #: data/units.xml.in:2653
 msgid "U.S. Fluid Drachm"
-msgstr ""
+msgstr "Drachme liquide américaine"
 
 #: data/units.xml.in:2655
 msgid "ar:fl_dr,fluid_drachm,p:fluid_drachms"
-msgstr ""
+msgstr "ar:fl_dr,fluid_drachm,p:fluid_drachms"
 
 #: data/units.xml.in:2663
 msgid "U.S. Dry Pint"
-msgstr ""
+msgstr "Pinte sèche américaine"
 
 #: data/units.xml.in:2665
 msgid "ar:dry_pt,dry_pint,p:dry_pints"
-msgstr ""
+msgstr "ar:dry_pt,dry_pint,p:dry_pints"
 
 #: data/units.xml.in:2673
 msgid "U.S. Dry Quart"
-msgstr ""
+msgstr "Quart sec américain"
 
 #: data/units.xml.in:2675
 msgid "ar:dry_qt,dry_quart,p:dry_quarts"
-msgstr ""
+msgstr "ar:dry_qt,dry_quart,p:dry_quarts"
 
 #: data/units.xml.in:2683
 msgid "U.S. Peck"
-msgstr ""
+msgstr "Peck américain"
 
 #: data/units.xml.in:2685
 msgid "ar:pk,peck,p:pecks"
-msgstr ""
+msgstr "ar:pk,peck,p:pecks"
 
 #: data/units.xml.in:2693
 msgid "U.S. Bushel"
-msgstr ""
+msgstr "Boisseau américain"
 
 #: data/units.xml.in:2695
 msgid "ar:bu,bushel,p:bushels"
-msgstr ""
+msgstr "boisseau,p:boisseaux,ar:bu,bushel,p:bushels"
 
 #: data/units.xml.in:2703
 msgid "U.S. Gallon"
-msgstr ""
+msgstr "Gallon américain"
 
 #: data/units.xml.in:2705
 msgid "ar:gal,gallon,p:gallons"
-msgstr ""
+msgstr "ar:gal,gallon,p:gallons"
 
 #: data/units.xml.in:2713
 msgid "U.S. Barrel (oil)"
-msgstr ""
+msgstr "Baril américain (pétrole)"
 
 #: data/units.xml.in:2715
 msgid "ar:bbl,barrel,p:barrels"
-msgstr ""
+msgstr "baril,p:barils,ar:bbl,barrel,p:barrels"
 
 #: data/units.xml.in:2723
-#, fuzzy
 msgid "Acre-Foot"
-msgstr "Pied"
+msgstr "Acre-pied"
 
 #: data/units.xml.in:2739
 msgid "Specific Volume"
@@ -11650,11 +11577,11 @@ msgstr "Centimètre cube par minute"
 
 #: data/units.xml.in:2841
 msgid "Sverdrup"
-msgstr ""
+msgstr "Sverdrup"
 
 #: data/units.xml.in:2842
 msgid "r:sverdrup"
-msgstr ""
+msgstr "r:sverdrup"
 
 #: data/units.xml.in:2850
 msgid "Cubic Foot per Minute"
@@ -11666,7 +11593,7 @@ msgstr "Pied cube par minute (CFM)"
 
 #: data/units.xml.in:2867
 msgid "a-cr:cfm"
-msgstr ""
+msgstr "a-cr:cfm"
 
 #: data/units.xml.in:2875
 msgid "Cubic Foot per Second"
@@ -11678,29 +11605,27 @@ msgstr "Pied cube par seconde (CFS)"
 
 #: data/units.xml.in:2892
 msgid "a-cr:cfs"
-msgstr ""
+msgstr "a-cr:cfs"
 
 #: data/units.xml.in:2916
 msgid "Gallons per Minute (U.S.)"
-msgstr ""
+msgstr "Gallons américains par minute"
 
 #: data/units.xml.in:2918
 msgid "a-cr:gpm"
-msgstr ""
+msgstr "a-cr:gpm"
 
 #: data/units.xml.in:2942
 msgid "Gallons per Hour (U.S.)"
-msgstr ""
+msgstr "Gallons américains par heure"
 
 #: data/units.xml.in:2944
-#, fuzzy
 msgid "a-cr:gph"
-msgstr "a-cr:psi"
+msgstr "a-cr:gph"
 
 #: data/units.xml.in:2952
-#, fuzzy
 msgid "Gallons per Second (U.S.)"
-msgstr "Radians par seconde"
+msgstr "Gallons américains par seconde"
 
 #: data/units.xml.in:2989
 msgid "Speed"
@@ -11720,7 +11645,7 @@ msgstr "Kilomètre par heure (kph)"
 
 #: data/units.xml.in:3022
 msgid "a-c-r:kph,a-c-r:kmph"
-msgstr ""
+msgstr "a-c-r:kph,a-c-r:kmph"
 
 #: data/units.xml.in:3031
 msgid "Nautical Mile per Hour"
@@ -11728,11 +11653,11 @@ msgstr "Mille marin par heure"
 
 #: data/units.xml.in:3045
 msgid "Knot"
-msgstr "Noeud"
+msgstr "Nœud"
 
 #: data/units.xml.in:3046
 msgid "r:knot,p:knots"
-msgstr ""
+msgstr "nœud,p:nœuds,noeud,p:noeuds,r:knot,p:knots"
 
 #: data/units.xml.in:3070
 msgid "Miles per Hour"
@@ -11740,7 +11665,7 @@ msgstr "Miles par heure"
 
 #: data/units.xml.in:3072
 msgid "a-cr:mph"
-msgstr ""
+msgstr "a-cr:mph"
 
 #: data/units.xml.in:3080
 msgid "Minutes per Kilometer"
@@ -11756,7 +11681,7 @@ msgstr "Vitesse de la lumière (unité)"
 
 #: data/units.xml.in:3117
 msgid "Atomic Unit of Velocity"
-msgstr ""
+msgstr "Unité atomique de vitesse"
 
 #: data/units.xml.in:3137
 msgid "Acceleration"
@@ -11780,37 +11705,31 @@ msgstr "Accélération normale de la pesanteur terrestre (unité)"
 
 #: data/units.xml.in:3166
 msgid "is:standard_gravity_unit,r:gee,p:gees"
-msgstr ""
+msgstr "is:standard_gravity_unit,r:gee,p:gees"
 
 #: data/units.xml.in:3174
-#, fuzzy
 msgid "Acceleration Change"
-msgstr "Accélération"
+msgstr "Variation de l'accélération"
 
 #: data/units.xml.in:3177
-#, fuzzy
 msgid "Meter per Second Cubed (Jerk)"
-msgstr "Mètre par seconde carrée"
+msgstr "Mètre par seconde au cube (à-coup)"
 
 #: data/units.xml.in:3191
-#, fuzzy
 msgid "Standard Gravity per Second"
-msgstr "Mètre carré par seconde"
+msgstr "Gravité standard par seconde"
 
 #: data/units.xml.in:3205
-#, fuzzy
 msgid "Meter per Second to the Fourth (Snap)"
-msgstr "Mètre par seconde carrée"
+msgstr "Mètre par seconde à la puissance quatre (snap)"
 
 #: data/units.xml.in:3219
-#, fuzzy
 msgid "Meter per Second to the Fifth (Crackle)"
-msgstr "Mètre par seconde carrée"
+msgstr "Mètre par seconde à la puissance cinq (crackle)"
 
 #: data/units.xml.in:3233
-#, fuzzy
 msgid "Meter per Second to the Sixth (Pop)"
-msgstr "Mètre par seconde"
+msgstr "Mètre par seconde à la puissance six (pop)"
 
 #: data/units.xml.in:3250
 msgid "Magnetism"
@@ -11818,7 +11737,7 @@ msgstr "Magnétisme"
 
 #: data/units.xml.in:3252
 msgid "Wave Number"
-msgstr ""
+msgstr "Nombre d'onde"
 
 #: data/units.xml.in:3255
 msgid "Reciprocal Meter"
@@ -11826,12 +11745,11 @@ msgstr "Mètre réciproque"
 
 #: data/units.xml.in:3264
 msgid "Kayser"
-msgstr ""
+msgstr "Kayser"
 
 #: data/units.xml.in:3265
-#, fuzzy
 msgid "r:kayser,p:kaysers"
-msgstr "r:bar,p:bars"
+msgstr "r:kayser,p:kaysers"
 
 #: data/units.xml.in:3274
 msgid "Magnetic Field Strength"
@@ -11931,40 +11849,39 @@ msgstr "Livre-force"
 
 #: data/units.xml.in:3483
 msgid "ar:lbf,pound_force"
-msgstr ""
+msgstr "livre_force,p:livres_force,ar:lbf,pound_force"
 
 #: data/units.xml.in:3492
-#, fuzzy
 msgid "Ounce-force"
-msgstr "Livre-force"
+msgstr "Once-force"
 
 #: data/units.xml.in:3493
 msgid "ar:ozf,ounce_force"
-msgstr ""
+msgstr "once_force,p:onces_force,ar:ozf,ounce_force"
 
 #: data/units.xml.in:3522
 msgid "Poundal"
-msgstr ""
+msgstr "Poundal"
 
 #: data/units.xml.in:3523
 msgid "r:poundal,p:poundals,a:pdl"
-msgstr ""
+msgstr "r:poundal,p:poundals,a:pdl"
 
 #: data/units.xml.in:3531
 msgid "Pond (Gram-Force)"
-msgstr ""
+msgstr "Pond (gramme-force)"
 
 #: data/units.xml.in:3532
 msgid "r:pond,p:ponds,a:gf"
-msgstr ""
+msgstr "r:pond,p:ponds,a:gf"
 
 #: data/units.xml.in:3541
 msgid "Kilopond (Kilogram-Force)"
-msgstr ""
+msgstr "Kilopond (kilogramme-force)"
 
 #: data/units.xml.in:3550
 msgid "Atomic Unit of Force"
-msgstr ""
+msgstr "Unité atomique de force"
 
 #: data/units.xml.in:3565
 msgid "Moment of Force"
@@ -11984,15 +11901,15 @@ msgstr "Kilogramme mètre par Seconde"
 
 #: data/units.xml.in:3605
 msgid "Electronvolt Momentum"
-msgstr "Électron Volt"
+msgstr "Électronvolt (quantité de mouvement)"
 
 #: data/units.xml.in:3619
 msgid "Natural Unit of Momentum"
-msgstr ""
+msgstr "Unité naturelle de quantité de mouvement"
 
 #: data/units.xml.in:3634
 msgid "Atomic Unit of Momentum"
-msgstr ""
+msgstr "Unité atomique de quantité de mouvement"
 
 #: data/units.xml.in:3650
 msgid "Pressure"
@@ -12012,21 +11929,19 @@ msgstr "Kilogramme par Mètre cube"
 
 #: data/units.xml.in:3707
 msgid "Pound-force per Square Inch (psi)"
-msgstr ""
+msgstr "Livre-force par pouce carré (psi)"
 
 #: data/units.xml.in:3709
 msgid "a-cr:psi"
 msgstr "a-cr:psi"
 
 #: data/units.xml.in:3717
-#, fuzzy
 msgid "Kilopound-force per Square Inch (ksi)"
-msgstr "Kilogramme par Mètre cube"
+msgstr "Kilolivre-force par pouce carré (ksi)"
 
 #: data/units.xml.in:3719
-#, fuzzy
 msgid "a-cr:ksi"
-msgstr "a-cr:psi"
+msgstr "a-cr:ksi"
 
 #: data/units.xml.in:3727
 msgid "Bar"
@@ -12042,7 +11957,7 @@ msgstr "Atmosphère"
 
 #: data/units.xml.in:3738
 msgid "ar:atm,atmosphere,p:atmospheres"
-msgstr ""
+msgstr "atmosphère,p:atmosphères,ar:atm,atmosphere,p:atmospheres"
 
 #: data/units.xml.in:3746
 msgid "Torr"
@@ -12050,16 +11965,15 @@ msgstr "Torr"
 
 #: data/units.xml.in:3747
 msgid "ar:Torr,torr,p:torrs"
-msgstr ""
+msgstr "ar:Torr,torr,p:torrs"
 
 #: data/units.xml.in:3755
 msgid "Meter of Mercury"
 msgstr "Mètre de mercure"
 
 #: data/units.xml.in:3756
-#, fuzzy
 msgid "ar:mHg"
-msgstr "ar:mmHg"
+msgstr "ar:mHg"
 
 #: data/units.xml.in:3766
 msgid "Millimeter of Mercury"
@@ -12079,19 +11993,19 @@ msgstr "ar:inHg"
 
 #: data/units.xml.in:3784
 msgid "Millitorr"
-msgstr ""
+msgstr "Millitorr"
 
 #: data/units.xml.in:3810
 msgid "Barye"
-msgstr ""
+msgstr "Barye"
 
 #: data/units.xml.in:3811
 msgid "ar:Ba,barye"
-msgstr ""
+msgstr "ar:Ba,barye"
 
 #: data/units.xml.in:3819
 msgid "Meter of Water"
-msgstr "Mètre de colone d'eau"
+msgstr "Mètre de colonne d'eau"
 
 #: data/units.xml.in:3820
 msgid "ar:mWC,a:mwg,au:mH₂O"
@@ -12099,19 +12013,19 @@ msgstr "a:mCE,au:mH₂O"
 
 #: data/units.xml.in:3828
 msgid "Millimeter of Water"
-msgstr "Millimètre de colone d'eau"
+msgstr "Millimètre de colonne d'eau"
 
 #: data/units.xml.in:3837
 msgid "Centimeter of Water"
-msgstr "Centimètre de colone d'eau"
+msgstr "Centimètre de colonne d'eau"
 
 #: data/units.xml.in:3846
 msgid "Inch of Water"
-msgstr "Pouce de colone d'eau"
+msgstr "Pouce de colonne d'eau"
 
 #: data/units.xml.in:3847
 msgid "ar:inWC,a:iwg,au:inH₂O"
-msgstr ""
+msgstr "ar:inWC,a:iwg,au:inH₂O"
 
 #: data/units.xml.in:3856
 msgid "Dynamic Viscosity"
@@ -12123,15 +12037,15 @@ msgstr "Pascal seconde"
 
 #: data/units.xml.in:3874
 msgid "Poise"
-msgstr ""
+msgstr "Poise"
 
 #: data/units.xml.in:3875
 msgid "ar:P,poise,p:poises"
-msgstr ""
+msgstr "ar:P,poise,p:poises"
 
 #: data/units.xml.in:3884
 msgid "Centipoise"
-msgstr ""
+msgstr "Centipoise"
 
 #: data/units.xml.in:3894
 msgid "Kinematic Viscosity"
@@ -12143,15 +12057,15 @@ msgstr "Mètre carré par seconde"
 
 #: data/units.xml.in:3912
 msgid "Stokes"
-msgstr ""
+msgstr "Stokes"
 
 #: data/units.xml.in:3913
 msgid "ar:St,stokes"
-msgstr ""
+msgstr "ar:St,stokes"
 
 #: data/units.xml.in:3922
 msgid "Centistokes"
-msgstr ""
+msgstr "Centistokes"
 
 #: data/units.xml.in:3932
 msgid "Surface Tension"
@@ -12175,7 +12089,7 @@ msgstr "ar:J,joule,p:joules"
 
 #: data/units.xml.in:3963
 msgid "Kilojoule"
-msgstr ""
+msgstr "Kilojoule"
 
 #: data/units.xml.in:3972
 msgid "Watt Hour"
@@ -12187,48 +12101,47 @@ msgstr "Kilowatt-heure"
 
 #: data/units.xml.in:4000
 msgid "Calorie (international table)"
-msgstr ""
+msgstr "Calorie (table internationale)"
 
 #: data/units.xml.in:4001
-#, fuzzy
 msgid "ars:cal_IT"
-msgstr "ars:cal_moyenne"
+msgstr "ars:cal_IT"
 
 #: data/units.xml.in:4009
 msgid "Calorie (thermochemical)"
-msgstr ""
+msgstr "Calorie (thermochimique)"
 
 #: data/units.xml.in:4010
 msgid "airs:cal_th,a:cal,c:calorie,cp:calories"
-msgstr ""
+msgstr "airs:cal_th,a:cal,c:calorie,cp:calories"
 
 #: data/units.xml.in:4018
 msgid "Kilocalorie"
-msgstr ""
+msgstr "Kilocalorie"
 
 #: data/units.xml.in:4027
 msgid "Calorie (capital C)"
-msgstr ""
+msgstr "Calorie (C majuscule)"
 
 #: data/units.xml.in:4028
 msgid "cr:Calorie,cp:Calories"
-msgstr ""
+msgstr "cr:Calorie,cp:Calories"
 
 #: data/units.xml.in:4036
 msgid "Gram of TNT"
-msgstr ""
+msgstr "Gramme de TNT"
 
 #: data/units.xml.in:4037
 msgid "a-cr:gTNT,gramTNT"
-msgstr ""
+msgstr "a-cr:gTNT,gramTNT"
 
 #: data/units.xml.in:4045
 msgid "Ton of TNT"
-msgstr ""
+msgstr "Tonne de TNT"
 
 #: data/units.xml.in:4046
 msgid "a-cr:tTNT,tonTNT"
-msgstr ""
+msgstr "a-cr:tTNT,tonTNT"
 
 #: data/units.xml.in:4054
 msgid "Calorie (15 degrees Celsius)"
@@ -12236,7 +12149,7 @@ msgstr "Calorie (15°C)"
 
 #: data/units.xml.in:4055
 msgid "ars:cal_fifteen"
-msgstr ""
+msgstr "ars:cal_fifteen"
 
 #: data/units.xml.in:4063
 msgid "Calorie (mean)"
@@ -12247,54 +12160,52 @@ msgid "ars:cal_mean"
 msgstr "ars:cal_moyenne"
 
 #: data/units.xml.in:4073
-#, fuzzy
 msgid "Calorie (IUNS)"
-msgstr "Calorie (moyenne)"
+msgstr "Calorie (IUNS)"
 
 #: data/units.xml.in:4074
-#, fuzzy
 msgid "ars:cal_IUNS"
-msgstr "ars:cal_moyenne"
+msgstr "ars:cal_IUNS"
 
 #: data/units.xml.in:4082
 msgid "British Thermal Unit (IT)"
-msgstr ""
+msgstr "British thermal unit (IT)"
 
 #: data/units.xml.in:4083
 msgid "ar:Btu"
-msgstr ""
+msgstr "ar:Btu"
 
 #: data/units.xml.in:4091
 msgid "Therm (IT)"
-msgstr ""
+msgstr "Therm (IT)"
 
 #: data/units.xml.in:4092
 msgid "r:therm,p:therms,a:thm"
-msgstr ""
+msgstr "r:therm,p:therms,a:thm"
 
 #: data/units.xml.in:4100
 msgid "Therm (ISO)"
-msgstr ""
+msgstr "Therm (ISO)"
 
 #: data/units.xml.in:4101
 msgid "r:therm_ISO,p:therms_ISO,a:thm_ISO"
-msgstr ""
+msgstr "r:therm_ISO,p:therms_ISO,a:thm_ISO"
 
 #: data/units.xml.in:4109
 msgid "Therm (U.S.)"
-msgstr ""
+msgstr "Therm (américain)"
 
 #: data/units.xml.in:4110
 msgid "r:therm_US,p:therms_US,a:thm_US"
-msgstr ""
+msgstr "r:therm_US,p:therms_US,a:thm_US"
 
 #: data/units.xml.in:4118
 msgid "Thermie"
-msgstr ""
+msgstr "Thermie"
 
 #: data/units.xml.in:4119
 msgid "r:thermie,p:thermies,a:th"
-msgstr ""
+msgstr "r:thermie,p:thermies,a:th"
 
 #: data/units.xml.in:4127
 msgid "Electronvolt"
@@ -12302,27 +12213,27 @@ msgstr "Électronvolt"
 
 #: data/units.xml.in:4128
 msgid "ar:eV,electronvolt,p:electronvolts"
-msgstr ""
+msgstr "électronvolt,p:électronvolts,ar:eV,electronvolt,p:electronvolts"
 
 #: data/units.xml.in:4138
 msgid "Erg"
-msgstr ""
+msgstr "Erg"
 
 #: data/units.xml.in:4139
 msgid "r:erg,p:ergs"
-msgstr ""
+msgstr "r:erg,p:ergs"
 
 #: data/units.xml.in:4147
 msgid "Foe"
-msgstr ""
+msgstr "Foe"
 
 #: data/units.xml.in:4148
 msgid "r:foe,p:foes"
-msgstr ""
+msgstr "r:foe,p:foes"
 
 #: data/units.xml.in:4157
 msgid "Foot-Pound Force"
-msgstr ""
+msgstr "Pied-livre force"
 
 #: data/units.xml.in:4171
 msgid "Hartree (Atomic Unit of Energy)"
@@ -12334,7 +12245,7 @@ msgstr "Rydberg (unité)"
 
 #: data/units.xml.in:4190
 msgid "Natural Unit of Energy"
-msgstr ""
+msgstr "Unité naturelle d'énergie"
 
 #: data/units.xml.in:4205
 msgid "Specific Energy"
@@ -12362,23 +12273,23 @@ msgstr "ar:W,watt,p:watts"
 
 #: data/units.xml.in:4264
 msgid "Horse Power"
-msgstr "Chevaux"
+msgstr "Cheval-vapeur mécanique (horsepower)"
 
 #: data/units.xml.in:4265
 msgid "ar:hp,horsepower,p:horsepowers"
-msgstr ""
+msgstr "ar:hp,horsepower,p:horsepowers"
 
 #: data/units.xml.in:4273
 msgid "Pferdestärke"
-msgstr ""
+msgstr "Pferdestärke (cheval-vapeur)"
 
 #: data/units.xml.in:4274
 msgid "ar:PS,u:pferdestärke"
-msgstr ""
+msgstr "cheval_vapeur,p:chevaux_vapeur,ar:PS,u:pferdestärke"
 
 #: data/units.xml.in:4282
 msgid "Decibel Milliwatt"
-msgstr ""
+msgstr "Décibel-milliwatt"
 
 #: data/units.xml.in:4283
 msgid "ar:dBm"
@@ -12398,21 +12309,19 @@ msgstr "Erg par seconde"
 
 #: data/units.xml.in:4317
 msgid "Solar Luminosity (nominal)"
-msgstr ""
+msgstr "Luminosité solaire (nominale)"
 
 #: data/units.xml.in:4318
 msgid "r:solar_luminosity,au:L_☉"
-msgstr ""
+msgstr "luminosité_solaire,p:luminosités_solaires,r:solar_luminosity,au:L_☉"
 
 #: data/units.xml.in:4341
-#, fuzzy
-#| msgid "Monte Carlo Integration"
 msgid "Ton of Refrigeration"
-msgstr "Méthode Monte-Carlo"
+msgstr "Tonne de réfrigération"
 
 #: data/units.xml.in:4342
 msgid "r:ton_refrigaration,ac:TOR"
-msgstr ""
+msgstr "r:ton_refrigaration,ac:TOR"
 
 #: data/units.xml.in:4351
 msgid "Entropy"
@@ -12468,7 +12377,7 @@ msgstr "Joule par mole kelvin"
 
 #: data/units.xml.in:4483
 msgid "Action"
-msgstr ""
+msgstr "Action"
 
 #: data/units.xml.in:4486
 msgid "Joule Second"
@@ -12484,27 +12393,27 @@ msgstr "Radioactivité"
 
 #: data/units.xml.in:4515
 msgid "Becquerel"
-msgstr ""
+msgstr "Becquerel"
 
 #: data/units.xml.in:4516
 msgid "ar:Bq,becquerel,p:becquerels"
-msgstr ""
+msgstr "ar:Bq,becquerel,p:becquerels"
 
 #: data/units.xml.in:4524
 msgid "Curie"
-msgstr ""
+msgstr "Curie"
 
 #: data/units.xml.in:4525
 msgid "ar:Ci,curie,p:curies"
-msgstr ""
+msgstr "ar:Ci,curie,p:curies"
 
 #: data/units.xml.in:4533
 msgid "Rutherford"
-msgstr ""
+msgstr "Rutherford"
 
 #: data/units.xml.in:4534
 msgid "ar:Rd,rutherford,p:rutherfords"
-msgstr ""
+msgstr "ar:Rd,rutherford,p:rutherfords"
 
 #: data/units.xml.in:4542
 msgid "Absorbed Dose"
@@ -12512,20 +12421,19 @@ msgstr "Dose absorbée"
 
 #: data/units.xml.in:4545
 msgid "Gray"
-msgstr ""
+msgstr "Gray"
 
 #: data/units.xml.in:4546
 msgid "ar:Gy,gray,p:grays"
-msgstr ""
+msgstr "ar:Gy,gray,p:grays"
 
 #: data/units.xml.in:4554
 msgid "Rad"
-msgstr ""
+msgstr "Rad"
 
 #: data/units.xml.in:4555
-#, fuzzy
 msgid "rs:rad_radioactivity"
-msgstr "Radioactivité"
+msgstr "rs:rad_radioactivity"
 
 #: data/units.xml.in:4563
 msgid "Erg per Gram"
@@ -12537,19 +12445,19 @@ msgstr "Dose équivalente"
 
 #: data/units.xml.in:4581
 msgid "Sievert"
-msgstr ""
+msgstr "Sievert"
 
 #: data/units.xml.in:4582
 msgid "ar:Sv,sievert,p:sieverts"
-msgstr ""
+msgstr "ar:Sv,sievert,p:sieverts"
 
 #: data/units.xml.in:4591
 msgid "Roentgen Equivalent Man (Rem)"
-msgstr ""
+msgstr "Équivalent röntgen homme (rem)"
 
 #: data/units.xml.in:4592
 msgid "ros:rem_radioactivity,a:rem"
-msgstr ""
+msgstr "ros:rem_radioactivity,a:rem"
 
 #: data/units.xml.in:4601
 msgid "Millirem"
@@ -12569,15 +12477,15 @@ msgstr "Röntgen"
 
 #: data/units.xml.in:4629
 msgid "ar:R,roentgen,röntgen,p:roentgens,p:röntgens"
-msgstr ""
+msgstr "ar:R,röntgen,p:röntgens,roentgen,p:roentgens"
 
 #: data/units.xml.in:4638
 msgid "Absorbed Dose Rate"
-msgstr ""
+msgstr "Débit de dose absorbée"
 
 #: data/units.xml.in:4641
 msgid "Gray per Second"
-msgstr ""
+msgstr "Gray par seconde"
 
 #: data/units.xml.in:4656
 msgid "Millirem per Hour"
@@ -12589,19 +12497,19 @@ msgstr "Ratio"
 
 #: data/units.xml.in:4674
 msgid "Neper"
-msgstr ""
+msgstr "Néper"
 
 #: data/units.xml.in:4675
 msgid "ar:Np,neper,p:nepers"
-msgstr ""
+msgstr "néper,p:népers,ar:Np,neper,p:nepers"
 
 #: data/units.xml.in:4678
 msgid "Bel"
-msgstr ""
+msgstr "Bel"
 
 #: data/units.xml.in:4679
 msgid "r:bel,p:bels"
-msgstr ""
+msgstr "r:bel,p:bels"
 
 #: data/units.xml.in:4687
 msgid "Decibel"
@@ -12617,45 +12525,44 @@ msgstr "Information"
 
 #: data/units.xml.in:4699
 msgid "Bit (Binary Digit)"
-msgstr ""
+msgstr "Bit (chiffre binaire)"
 
 #: data/units.xml.in:4700
 msgid "r:bit,p:bits,shannon,p:shannons,c:Sh,binary_digit,p:binary_digits"
-msgstr ""
+msgstr "r:bit,p:bits,shannon,p:shannons,c:Sh,binary_digit,p:binary_digits"
 
 #: data/units.xml.in:4704
 msgid "Nat"
-msgstr ""
+msgstr "Nat"
 
 #: data/units.xml.in:4705
-#, fuzzy
 msgid "r:nat,p:nats"
-msgstr "ar:W,watt,p:watts"
+msgstr "r:nat,p:nats"
 
 #: data/units.xml.in:4713
 msgid "Trit (Ternary Digit)"
-msgstr ""
+msgstr "Trit (chiffre ternaire)"
 
 #: data/units.xml.in:4714
 msgid "r:trit,p:trits,trinary_digit,p:trinary_digits,ternary_digit,p:ternary_digits"
 msgstr ""
+"r:trit,p:trits,trinary_digit,p:trinary_digits,ternary_digit,p:ternary_digits"
 
 #: data/units.xml.in:4722
-#, fuzzy
 msgid "Octal Digit"
-msgstr "Octal"
+msgstr "Chiffre octal"
 
 #: data/units.xml.in:4723
 msgid "r:octal_digit,p:octal_digits"
-msgstr ""
+msgstr "r:octal_digit,p:octal_digits"
 
 #: data/units.xml.in:4731
 msgid "Hartley (Decimal Digit)"
-msgstr ""
+msgstr "Hartley (chiffre décimal)"
 
 #: data/units.xml.in:4732
 msgid "r:hartley,p:hartleys,a:Hart,dit,p:dits,decimal_digit,p:decimal_digits"
-msgstr ""
+msgstr "r:hartley,p:hartleys,a:Hart,dit,p:dits,decimal_digit,p:decimal_digits"
 
 #: data/units.xml.in:4740
 msgid "Byte (8-bit)"
@@ -12663,41 +12570,40 @@ msgstr "Octet (8 bits)"
 
 #: data/units.xml.in:4741
 msgid "r:byte,a:B,p:bytes,octet,p:octets,a:o"
-msgstr ""
+msgstr "octet,p:octets,a:o,r:byte,p:bytes,a:B"
 
 #: data/units.xml.in:4750
 msgid "Nibble (Hexadecimal Digit)"
-msgstr ""
+msgstr "Quartet (chiffre hexadécimal)"
 
 #: data/units.xml.in:4751
 msgid "r:nibble,p:nibbles,nybble,p:nybbles,semioctet,p:semioctets,hex_digit,p:hex_digits,hexadecimal_digit,p:hexadecimal_digits"
 msgstr ""
+"quartet,p:quartets,r:nibble,p:nibbles,nybble,p:nybbles,semioctet,p:semioctets,hex_digit,p:hex_digits,hexadecimal_digit,p:hexadecimal_digits"
 
 #: data/units.xml.in:4759
 msgid "Tribble"
-msgstr ""
+msgstr "Tribble"
 
 #: data/units.xml.in:4760
 msgid "r:tribble,p:tribbles"
-msgstr ""
+msgstr "r:tribble,p:tribbles"
 
 #: data/units.xml.in:4768
 msgid "Nonet"
-msgstr ""
+msgstr "Nonet"
 
 #: data/units.xml.in:4769
-#, fuzzy
 msgid "r:nonet,p:nonets"
-msgstr "ar:N,newton,p:newtons"
+msgstr "r:nonet,p:nonets"
 
 #: data/units.xml.in:4777
 msgid "Declet"
-msgstr ""
+msgstr "Declet"
 
 #: data/units.xml.in:4778
-#, fuzzy
 msgid "r:declet,p:declets"
-msgstr "r:centeuro,p:centseuro"
+msgstr "r:declet,p:declets"
 
 #: data/units.xml.in:4786
 msgid "Word (16-bit)"
@@ -12705,7 +12611,7 @@ msgstr "Mot (16 bits)"
 
 #: data/units.xml.in:4787
 msgid "r:word,p:words"
-msgstr ""
+msgstr "mot,p:mots,r:word,p:words"
 
 #: data/units.xml.in:4795
 msgid "Kilobyte"
@@ -12793,77 +12699,77 @@ msgid ""
 "typographic unit commonly used in computer software and for digital "
 "printing. It is known as the big point (bp) in TeX."
 msgstr ""
+"Le point PostScript, ou point PAO, est l'unité typographique indépendante de "
+"l'écran couramment utilisée dans les logiciels et pour l'impression "
+"numérique. Il est appelé big point (bp) dans TeX."
 
 #: data/units.xml.in:4962
 msgid "ar:pt,a:pts,point,p:points,as:bp_tex,ao:tex_bp"
-msgstr ""
+msgstr "ar:pt,a:pts,point,p:points,as:bp_tex,ao:tex_bp"
 
 #: data/units.xml.in:4970
-#, fuzzy
 msgid "TeX Point"
-msgstr "Point de fusion"
+msgstr "Point TeX"
 
 #: data/units.xml.in:4971
 msgid "r:tex_point,as:pt_TeX,ao:tex_pt,p:tex_points"
-msgstr ""
+msgstr "r:tex_point,as:pt_TeX,ao:tex_pt,p:tex_points"
 
 #: data/units.xml.in:4979
 msgid "TeX Scaled Point"
-msgstr ""
+msgstr "Point TeX mis à l'échelle"
 
 #: data/units.xml.in:4980
 msgid "r:tex_scaled_point,as:sp_TeX,ao:tex_sp,p:tex_scaled_points"
-msgstr ""
+msgstr "r:tex_scaled_point,as:sp_TeX,ao:tex_sp,p:tex_scaled_points"
 
 #: data/units.xml.in:4988
 msgid "PostScript Pica"
-msgstr ""
+msgstr "Pica PostScript"
 
 #: data/units.xml.in:4989
 msgid "r:pica,p:picas"
-msgstr ""
+msgstr "r:pica,p:picas"
 
 #: data/units.xml.in:4997
 msgid "Twip"
-msgstr ""
+msgstr "Twip"
 
 #: data/units.xml.in:4998
 msgid "r:twip,p:twips"
-msgstr ""
+msgstr "r:twip,p:twips"
 
 #: data/units.xml.in:5006
 msgid "Agate"
-msgstr ""
+msgstr "Agate"
 
 #: data/units.xml.in:5007
-#, fuzzy
 msgid "r:agate,p:agates"
-msgstr "ar:a,are,p:ares"
+msgstr "r:agate,p:agates"
 
 #: data/units.xml.in:5015
 msgid "Johnson Pica"
-msgstr ""
+msgstr "Pica Johnson"
 
 #: data/units.xml.in:5016
 msgid "johnson_pica,ro:ata_pica,po:ata_picas"
-msgstr ""
+msgstr "johnson_pica,ro:ata_pica,po:ata_picas"
 
 #: data/units.xml.in:5024
-#, fuzzy
 msgid "American Point"
-msgstr "Point de fusion"
+msgstr "Point américain"
 
 #: data/units.xml.in:5025
 msgid "US_point,ro:ata_point,as:pt_US,ao:ata_pt,p:US_points,po:ata_points"
-msgstr ""
+msgstr "US_point,ro:ata_point,as:pt_US,ao:ata_pt,p:US_points,po:ata_points"
 
 #: data/units.xml.in:5033
 msgid "New Didot Point"
-msgstr ""
+msgstr "Nouveau point Didot"
 
 #: data/units.xml.in:5034
 msgid "r:new_didot"
-msgstr ""
+msgstr "r:new_didot"
 
 #: data/units.xml.in:5042
 msgid "Didot Point"
@@ -12891,7 +12797,7 @@ msgstr "Pour mille"
 
 #: data/variables.xml.in:7
 msgid "r:permille,au:‰"
-msgstr ""
+msgstr "r:permille,au:‰"
 
 #: data/variables.xml.in:10
 msgid "Per Myriad"
@@ -12910,62 +12816,44 @@ msgid "a:%,r:percent"
 msgstr "a:%,r:pourcent"
 
 #: data/variables.xml.in:18
-#, fuzzy
-#| msgid "Per Mille"
 msgid "Per Cent Mille"
-msgstr "Pour mille"
+msgstr "Pour cent mille"
 
 #: data/variables.xml.in:19
 msgid "r:pcm"
-msgstr ""
+msgstr "r:pcm"
 
 #: data/variables.xml.in:23
-#, fuzzy
-#| msgid "Per Mille"
 msgid "Per Million"
-msgstr "Pour mille"
+msgstr "Partie par million"
 
 #: data/variables.xml.in:24
-#, fuzzy
-#| msgid "r:ppmt"
 msgid "r:ppm"
-msgstr "r:ppmt"
+msgstr "r:ppm"
 
 #: data/variables.xml.in:28
-#, fuzzy
-#| msgid "Billion"
 msgid "Per Billion"
-msgstr "Milliard"
+msgstr "Partie par milliard"
 
 #: data/variables.xml.in:29
-#, fuzzy
-#| msgid "r:ppmt"
 msgid "r:ppb"
-msgstr "r:ppmt"
+msgstr "r:ppb"
 
 #: data/variables.xml.in:33
-#, fuzzy
-#| msgid "Trillion"
 msgid "Per Trillion"
-msgstr "Billion"
+msgstr "Partie par billion"
 
 #: data/variables.xml.in:34
-#, fuzzy
-#| msgid "r:ppmt"
 msgid "r:ppt"
-msgstr "r:ppmt"
+msgstr "r:ppt"
 
 #: data/variables.xml.in:38
-#, fuzzy
-#| msgid "Quadrillion"
 msgid "Per Quadrillon"
-msgstr "Trilliard"
+msgstr "Partie par billiard"
 
 #: data/variables.xml.in:39
-#, fuzzy
-#| msgid "r:ppmt"
 msgid "r:ppq"
-msgstr "r:ppmt"
+msgstr "r:ppq"
 
 #: data/variables.xml.in:44
 msgid "Large Numbers"
@@ -12973,19 +12861,19 @@ msgstr "Grands nombres"
 
 #: data/variables.xml.in:46
 msgid "Googolplex"
-msgstr ""
+msgstr "Gogolplex"
 
 #: data/variables.xml.in:47
 msgid "r:googolplex"
-msgstr ""
+msgstr "r:googolplex"
 
 #: data/variables.xml.in:51
 msgid "Googol"
-msgstr ""
+msgstr "Gogol"
 
 #: data/variables.xml.in:52
 msgid "r:googol"
-msgstr ""
+msgstr "r:googol"
 
 #: data/variables.xml.in:56
 msgid "Centillion"
@@ -12997,139 +12885,139 @@ msgstr ""
 
 #: data/variables.xml.in:61
 msgid "Vigintillion"
-msgstr ""
+msgstr "Décilliard"
 
 #: data/variables.xml.in:62
 msgid "-r:vigintillion"
-msgstr ""
+msgstr "décilliard,p:décilliards"
 
 #: data/variables.xml.in:66
 msgid "Novemdecillion"
-msgstr ""
+msgstr "Décillion"
 
 #: data/variables.xml.in:67
 msgid "-r:novemdecillion"
-msgstr ""
+msgstr "décillion,p:décillions"
 
 #: data/variables.xml.in:71
 msgid "Octodecillion"
-msgstr ""
+msgstr "Nonilliard"
 
 #: data/variables.xml.in:72
 msgid "-r:octodecillion"
-msgstr ""
+msgstr "nonilliard,p:nonilliards"
 
 #: data/variables.xml.in:76
 msgid "Septendecillion"
-msgstr ""
+msgstr "Nonillion"
 
 #: data/variables.xml.in:77
 msgid "-r:septendecillion"
-msgstr ""
+msgstr "nonillion,p:nonillions"
 
 #: data/variables.xml.in:81
 msgid "Sexdecillion"
-msgstr ""
+msgstr "Octilliard"
 
 #: data/variables.xml.in:82
 msgid "-r:sexdecillion"
-msgstr ""
+msgstr "octilliard,p:octilliards"
 
 #: data/variables.xml.in:86
 msgid "Quindecillion"
-msgstr ""
+msgstr "Octillion"
 
 #: data/variables.xml.in:87
 msgid "-r:quindecillion"
-msgstr ""
+msgstr "octillion,p:octillions"
 
 #: data/variables.xml.in:91
 msgid "Quattuordecillion"
-msgstr ""
+msgstr "Septilliard"
 
 #: data/variables.xml.in:92
 msgid "-r:quattuordecillion"
-msgstr ""
+msgstr "septilliard,p:septilliards"
 
 #: data/variables.xml.in:96
 msgid "Tredecillion"
-msgstr ""
+msgstr "Septillion"
 
 #: data/variables.xml.in:97
 msgid "-r:tredecillion"
-msgstr ""
+msgstr "septillion,p:septillions"
 
 #: data/variables.xml.in:101
 msgid "Duodecillion"
-msgstr ""
+msgstr "Sextilliard"
 
 #: data/variables.xml.in:102
 msgid "-r:duodecillion"
-msgstr ""
+msgstr "sextilliard,p:sextilliards"
 
 #: data/variables.xml.in:106
 msgid "Undecillion"
-msgstr ""
+msgstr "Sextillion"
 
 #: data/variables.xml.in:107
 msgid "-r:undecillion"
-msgstr ""
+msgstr "sextillion,p:sextillions"
 
 #: data/variables.xml.in:111
 msgid "Decillion"
-msgstr ""
+msgstr "Quintilliard"
 
 #: data/variables.xml.in:112
 msgid "-r:decillion"
-msgstr ""
+msgstr "quintilliard,p:quintilliards"
 
 #: data/variables.xml.in:116
 msgid "Nonillion"
-msgstr ""
+msgstr "Quintillion"
 
 #: data/variables.xml.in:117
 msgid "-r:nonillion"
-msgstr ""
+msgstr "quintillion,p:quintillions"
 
 #: data/variables.xml.in:121
 msgid "Octillion"
-msgstr ""
+msgstr "Quadrilliard"
 
 #: data/variables.xml.in:122
 msgid "-r:octillion"
-msgstr ""
+msgstr "quadrilliard,p:quadrilliards"
 
 #: data/variables.xml.in:126
 msgid "Septillion"
-msgstr ""
+msgstr "Quadrillion"
 
 #: data/variables.xml.in:127
 msgid "-r:septillion"
-msgstr ""
+msgstr "quadrillion,p:quadrillions"
 
 #: data/variables.xml.in:131
 msgid "Sextillion"
-msgstr "Quadrilliard"
+msgstr "Trilliard"
 
 #: data/variables.xml.in:132
 msgid "-r:sextillion"
-msgstr "quadrilliard"
+msgstr "trilliard,p:trilliards"
 
 #: data/variables.xml.in:136
 msgid "Quintillion"
-msgstr "Quadrillion"
+msgstr "Trillion"
 
 #: data/variables.xml.in:137
 msgid "-r:quintillion"
-msgstr "quadrilllion"
+msgstr "trillion,p:trillions"
 
 #: data/variables.xml.in:141
 msgid "Quadrillion"
-msgstr "Trilliard"
+msgstr "Billiard"
 
 #: data/variables.xml.in:142
 msgid "-r:quadrillion"
-msgstr "trilliard"
+msgstr "billiard,p:billiards"
 
 #: data/variables.xml.in:146
 msgid "Trillion"
@@ -13137,7 +13025,7 @@ msgstr "Billion"
 
 #: data/variables.xml.in:147
 msgid "-r:trillion"
-msgstr "billion"
+msgstr "billion,p:billions"
 
 #: data/variables.xml.in:151
 msgid "Billion"
@@ -13145,7 +13033,7 @@ msgstr "Milliard"
 
 #: data/variables.xml.in:152
 msgid "-r:billion"
-msgstr "milliard"
+msgstr "milliard,p:milliards"
 
 #: data/variables.xml.in:156
 msgid "Million"
@@ -13153,7 +13041,7 @@ msgstr "Million"
 
 #: data/variables.xml.in:157
 msgid "r:million"
-msgstr "million"
+msgstr "million,p:millions"
 
 #: data/variables.xml.in:161
 msgid "Thousand"
@@ -13165,92 +13053,87 @@ msgstr "mille"
 
 #: data/variables.xml.in:166
 msgid "Hundred"
-msgstr ""
+msgstr "Cent"
 
 #: data/variables.xml.in:167
 msgid "r:hundred"
-msgstr ""
+msgstr "r:hundred"
 
 #: data/variables.xml.in:171
 msgid "Lakh"
-msgstr ""
+msgstr "Lakh"
 
 #: data/variables.xml.in:172
 msgid "r:lakh"
-msgstr ""
+msgstr "r:lakh"
 
 #: data/variables.xml.in:176
 msgid "Crore"
-msgstr ""
+msgstr "Crore"
 
 #: data/variables.xml.in:177
-#, fuzzy
-#| msgid "r:cross"
 msgid "r:crore"
-msgstr "r:cross"
+msgstr "r:crore"
 
 #: data/variables.xml.in:182
-#, fuzzy
 msgid "Traditional Numbers"
-msgstr "Nombres aléatoires"
+msgstr "Nombres traditionnels"
 
 #: data/variables.xml.in:184
 msgid "Dozen"
-msgstr ""
+msgstr "Douzaine"
 
 #: data/variables.xml.in:185
 msgid "-r:dozen,a:dz,a:doz"
-msgstr ""
+msgstr "douzaine,p:douzaines,a:dz"
 
 #: data/variables.xml.in:189
 msgid "Baker's Dozen"
-msgstr ""
+msgstr "Douzaine du boulanger"
 
 #: data/variables.xml.in:190
 msgid "-r:bakers_dozen"
-msgstr ""
+msgstr "-r:bakers_dozen"
 
 #: data/variables.xml.in:194
 msgid "Score"
-msgstr ""
+msgstr "Score (vingt)"
 
 #: data/variables.xml.in:195
 msgid "-r:score"
-msgstr ""
+msgstr "-r:score"
 
 #: data/variables.xml.in:199
-#, fuzzy
 msgid "Long Hundred"
-msgstr "Magnitude"
+msgstr "Grand cent (cent vingt)"
 
 #: data/variables.xml.in:200
 msgid "-r:long_hundred,great_hundred,twelfty"
-msgstr ""
+msgstr "-r:long_hundred,great_hundred,twelfty"
 
 #: data/variables.xml.in:204
-#, fuzzy
 msgid "Gross"
-msgstr "r:cross"
+msgstr "Grosse"
 
 #: data/variables.xml.in:205
 msgid "-r:gross,a:gro"
-msgstr ""
+msgstr "grosse,p:grosses"
 
 #: data/variables.xml.in:209
 msgid "Long Thousand"
-msgstr ""
+msgstr "Grand mille (mille deux cents)"
 
 #: data/variables.xml.in:210
 msgid "-r:long_thousand"
-msgstr ""
+msgstr "-r:long_thousand"
 
 #: data/variables.xml.in:214
 msgid "Great Gross"
-msgstr ""
+msgstr "Grande grosse"
 
 #: data/variables.xml.in:215
 msgid "-r:great_gross"
-msgstr ""
+msgstr "grande_grosse,p:grandes_grosses"
 
 #: data/variables.xml.in:220
 msgid "Physical Constants"
@@ -13274,7 +13157,7 @@ msgstr "Constante magnétique (perméabilité du vide)"
 
 #: data/variables.xml.in:239
 msgid "Planck Constant"
-msgstr "Constantes de Planck"
+msgstr "Constante de Planck"
 
 #: data/variables.xml.in:244
 msgid "Reduced Planck Constant (Dirac constant)"
@@ -13326,7 +13209,7 @@ msgstr "Constant de Josephson (valeur conventionnelle)"
 
 #: data/variables.xml.in:302
 msgid "Magnetic Flux Quantum"
-msgstr ""
+msgstr "Quantum de flux magnétique"
 
 #: data/variables.xml.in:307
 msgid "Nuclear Magneton"
@@ -13538,7 +13421,7 @@ msgstr "Rayon de Bohr"
 
 #: data/variables.xml.in:557
 msgid "Classical Electron Radius"
-msgstr ""
+msgstr "Rayon classique de l'électron"
 
 #: data/variables.xml.in:562
 msgid "Fermi Coupling Constant"
@@ -13554,11 +13437,11 @@ msgstr "Hartree (constante)"
 
 #: data/variables.xml.in:577
 msgid "Quantum of Circulation"
-msgstr ""
+msgstr "Quantum de circulation"
 
 #: data/variables.xml.in:582
 msgid "Quantum of Circulation times 2"
-msgstr ""
+msgstr "Quantum de circulation multiplié par 2"
 
 #: data/variables.xml.in:587
 msgid "Rydberg Constant"
@@ -13566,12 +13449,11 @@ msgstr "Constante de Rydberg"
 
 #: data/variables.xml.in:592
 msgid "Thomson cross section"
-msgstr ""
+msgstr "Section efficace de Thomson"
 
 #: data/variables.xml.in:597
-#, fuzzy
 msgid "Weak Mixing Angle (sin²θw)"
-msgstr "Angle de Weinberg"
+msgstr "Angle de mélange faible (sin²θw)"
 
 #: data/variables.xml.in:602
 msgid "W to Z Mass Ratio"
@@ -13583,7 +13465,7 @@ msgstr "Constantes physico-chimiques"
 
 #: data/variables.xml.in:610
 msgid "Lattice Spacing of Ideal Silicon (220)"
-msgstr ""
+msgstr "Distance interréticulaire du silicium idéal (220)"
 
 #: data/variables.xml.in:615
 msgid "Atomic Mass Constant"
@@ -13611,11 +13493,11 @@ msgstr "Constante de Faraday"
 
 #: data/variables.xml.in:645
 msgid "First Radiation Constant"
-msgstr ""
+msgstr "Première constante de rayonnement"
 
 #: data/variables.xml.in:650
 msgid "First Radiation Constant for Spectral Radiance"
-msgstr ""
+msgstr "Première constante de rayonnement pour la luminance spectrale"
 
 #: data/variables.xml.in:655
 msgid "Gas Constant"
@@ -13623,7 +13505,7 @@ msgstr "Constante universelle des gaz parfaits"
 
 #: data/variables.xml.in:660
 msgid "Lattice Parameter of Silicon"
-msgstr ""
+msgstr "Paramètre de maille du silicium"
 
 #: data/variables.xml.in:665
 msgid "Loschmidt Constant (273.15 K, 100 kPa)"
@@ -13635,7 +13517,7 @@ msgstr "Constante de Loschmidt (273.15 K, 101.325 kPa)"
 
 #: data/variables.xml.in:675
 msgid "Molar Planck Constant"
-msgstr "Constantes de Planck"
+msgstr "Constante de Planck molaire"
 
 #: data/variables.xml.in:680
 msgid "Molar Volume of Ideal Gas (273.15 K, 100 kPa)"
@@ -13655,7 +13537,7 @@ msgstr "Constante de Sackur-Tetrode (1 K, 101.325 kPa)"
 
 #: data/variables.xml.in:700
 msgid "Second Radiation Constant"
-msgstr ""
+msgstr "Deuxième constante de rayonnement"
 
 #: data/variables.xml.in:705
 msgid "Stefan-Boltzmann Constant"
@@ -13663,87 +13545,87 @@ msgstr "Constante de Stefan-Boltzmann"
 
 #: data/variables.xml.in:710
 msgid "Wien frequency displacement law constant"
-msgstr ""
+msgstr "Constante de la loi du déplacement de Wien (fréquence)"
 
 #: data/variables.xml.in:715
 msgid "Wien wavelength displacement law constant"
-msgstr ""
+msgstr "Constante de la loi du déplacement de Wien (longueur d'onde)"
 
 #: data/variables.xml.in:721
 msgid "Conversion factors for energy equivalents"
-msgstr ""
+msgstr "Facteurs de conversion des équivalents énergétiques"
 
 #: data/variables.xml.in:723
 msgid "Hertz - Inverse Meter Relationship"
-msgstr ""
+msgstr "Rapport Hertz - Mètre inverse"
 
 #: data/variables.xml.in:728
 msgid "Hertz - Joule Relationship"
-msgstr ""
+msgstr "Rapport Hertz - Joule"
 
 #: data/variables.xml.in:733
 msgid "Hertz - Kelvin Relationship"
-msgstr ""
+msgstr "Rapport Hertz - Kelvin"
 
 #: data/variables.xml.in:738
 msgid "Hertz - Kilogram Relationship"
-msgstr ""
+msgstr "Rapport Hertz - Kilogramme"
 
 #: data/variables.xml.in:743
 msgid "Inverse Meter - Hertz Relationship"
-msgstr ""
+msgstr "Rapport Mètre inverse - Hertz"
 
 #: data/variables.xml.in:748
 msgid "Inverse Meter - Joule Relationship"
-msgstr ""
+msgstr "Rapport Mètre inverse - Joule"
 
 #: data/variables.xml.in:753
 msgid "Inverse Meter - Kelvin Relationship"
-msgstr ""
+msgstr "Rapport Mètre inverse - Kelvin"
 
 #: data/variables.xml.in:758
 msgid "Inverse Meter - Kilogram Relationship"
-msgstr ""
+msgstr "Rapport Mètre inverse - Kilogramme"
 
 #: data/variables.xml.in:763
 msgid "Joule - Hertz Relationship"
-msgstr ""
+msgstr "Rapport Joule - Hertz"
 
 #: data/variables.xml.in:768
 msgid "Joule - Inverse Meter Relationship"
-msgstr ""
+msgstr "Rapport Joule - Mètre inverse"
 
 #: data/variables.xml.in:773
 msgid "Joule - Kelvin Relationship"
-msgstr ""
+msgstr "Rapport Joule - Kelvin"
 
 #: data/variables.xml.in:778
 msgid "Joule - Kilogram Relationship"
-msgstr ""
+msgstr "Rapport Joule - Kilogramme"
 
 #: data/variables.xml.in:783
 msgid "Kelvin - Hertz Relationship"
-msgstr ""
+msgstr "Rapport Kelvin - Hertz"
 
 #: data/variables.xml.in:788
 msgid "Kelvin - Inverse Meter Relationship"
-msgstr ""
+msgstr "Rapport Kelvin - Mètre inverse"
 
 #: data/variables.xml.in:793
 msgid "Kelvin - Joule Relationship"
-msgstr ""
+msgstr "Rapport Kelvin - Joule"
 
 #: data/variables.xml.in:798
 msgid "Kelvin - Kilogram Relationship"
-msgstr ""
+msgstr "Rapport Kelvin - Kilogramme"
 
 #: data/variables.xml.in:803
 msgid "Kilogram - Hertz Relationship"
-msgstr ""
+msgstr "Rapport Kilogramme - Hertz"
 
 #: data/variables.xml.in:808
 msgid "Kilogram - Inverse Meter Relationship"
-msgstr ""
+msgstr "Rapport Kilogramme - Mètre inverse"
 
 #: data/variables.xml.in:813
 msgid "Kilogram - Joule Relationship"
@@ -13819,7 +13701,7 @@ msgstr "Infini négatif"
 
 #: data/variables.xml.in:885
 msgid "r:minus_infinity"
-msgstr ""
+msgstr "r:minus_infinity"
 
 #: data/variables.xml.in:888
 msgid "Undefined"
@@ -13827,7 +13709,7 @@ msgstr "Indéfini"
 
 #: data/variables.xml.in:889
 msgid "r:undefined"
-msgstr ""
+msgstr "r:undefined"
 
 #: data/variables.xml.in:892
 msgid "False"
@@ -13851,7 +13733,7 @@ msgstr "Matrice de Pauli 0"
 
 #: data/variables.xml.in:906
 msgid "rs:pauli_0,aus:σ_0"
-msgstr ""
+msgstr "rs:pauli_0,aus:σ_0"
 
 #: data/variables.xml.in:910
 msgid "Pauli Matrix 1"
@@ -13859,7 +13741,7 @@ msgstr "Matrice de Pauli 1"
 
 #: data/variables.xml.in:911
 msgid "rs:pauli_1,aus:σ_1"
-msgstr ""
+msgstr "rs:pauli_1,aus:σ_1"
 
 #: data/variables.xml.in:915
 msgid "Pauli Matrix 2"
@@ -13867,7 +13749,7 @@ msgstr "Matrice de Pauli 2"
 
 #: data/variables.xml.in:916
 msgid "rs:pauli_2,aus:σ_2"
-msgstr ""
+msgstr "rs:pauli_2,aus:σ_2"
 
 #: data/variables.xml.in:920
 msgid "Pauli Matrix 3"
@@ -13875,7 +13757,7 @@ msgstr "Matrice de Pauli 3"
 
 #: data/variables.xml.in:921
 msgid "rs:pauli_3,aus:σ_3"
-msgstr ""
+msgstr "rs:pauli_3,aus:σ_3"
 
 #: data/variables.xml.in:929
 msgid "r:precision"
@@ -13887,7 +13769,7 @@ msgstr "Durée de fonctionnement du système"
 
 #: data/variables.xml.in:933
 msgid "r:uptime"
-msgstr ""
+msgstr "r:uptime"
 
 #: data/variables.xml.in:937
 msgid "Unknowns"
