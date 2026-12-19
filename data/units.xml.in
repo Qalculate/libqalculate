@@ -319,8 +319,8 @@
       </base>
     </unit>
     <unit type="alias">
-      <title>Pied du roi (French Royal Foot)</title>
-      <names>r:pied_du_roi,p:pieds_du_roi</names>
+      <title>Pied du roi (Paris Foot)</title>
+      <names>a:pied,r:pied_du_roi,p:pieds_du_roi</names>
       <base>
         <unit>m</unit>
         <relation>9000/27706</relation>
@@ -328,8 +328,8 @@
       </base>
     </unit>
     <unit type="alias">
-      <title>Pouce (French Royal Inch)</title>
-      <names>r:pouce,p:pouces</names>
+      <title>Pouce (Paris Inch)</title>
+      <names>r:pouce_du_roi,p:pouces_du_roi</names>
       <base>
         <unit>pied_du_roi</unit>
         <relation>1/12</relation>
@@ -340,7 +340,7 @@
       <title>Ligne</title>
       <names>r:ligne,p:lignes</names>
       <base>
-        <unit>pouce</unit>
+        <unit>pouce_du_roi</unit>
         <relation>1/12</relation>
         <exponent>1</exponent>
       </base>
@@ -5042,7 +5042,7 @@
       <title>Didot Point</title>
       <names>r:didot,a:dd</names>
       <base>
-        <unit>pouce</unit>
+        <unit>pouce_du_roi</unit>
         <relation>1/72</relation>
         <exponent>1</exponent>
       </base>
