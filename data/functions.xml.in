@@ -4930,7 +4930,7 @@ Type defines the due date. 1 for payment at the beginning of a period and 0 (def
       <description>Calculates the amount of a payment of an annuity going towards principal.
 
 Type defines the due date. 1 for payment at the beginning of a period and 0 (default) for payment at the end of a period.</description>
-      <expression>((-\a*(pow(1+\x,\z))-\B{0})/((1+\x*\C{0})*((pow(1+\x,\z)-1)/\x)))+(\a*pow(1+\x,(\y-1))+((-\a*(pow(1+\x,\z))-\B)/((1+\x*\C)*((pow(1+\x,\z)-1)/\x)))*((pow(1+\x,(\y-1))-1)/\x))*\x</expression>
+      <expression>pmt(\x,\z,\a,\B{0},\C{0})-ipmt(\x,\y,\z,\a,\B,\C)</expression>
       <argument type="free" index="1">
         <title>Periodic interest rate</title>
       </argument>
@@ -5026,7 +5026,7 @@ If type = 1 then the payment is made at the beginning of the period. If type = 0
       <description>Calculates the amount of a payment of an annuity going towards interest.
 
 Type defines the due date. 1 for payment at the beginning of a period and 0 (default) for payment at the end of a period.</description>
-      <expression>-(\a*pow(1+\x,(\y-1))+((-\a*(pow(1+\x,\z))-\B)/((1+\x*\C)*((pow(1+\x,\z)-1)/\x)))*((pow(1+\x,(\y-1))-1)/\x))*\x</expression>
+      <expression>if(\C{0}&amp;&amp;\y=1,0,-(\a*pow(1+\x,(\y-1))+((-\a*(pow(1+\x,\z))-\B{0})/((pow(1+\x,\z)-1)/\x))*((pow(1+\x,(\y-1))-1)/\x))*\x/(1+\x*\C))</expression>
       <argument type="free" index="1">
         <title>Periodic interest rate</title>
       </argument>
