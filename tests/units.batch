@@ -32,3 +32,20 @@
 
 500 megabit/s * 2 h to b?byte
 	419.0951586 GiB
+
+6000 rpm * 100 N*m
+	62.83185307 kW
+10000 N*m * 250 rpm to W
+	261799.3878 W
+62.83 kW / 6000 rpm
+	99.99705074 J
+6000 rpm * 100 N*m to W*rad
+	62831.85307 W*rad
+6000 rpm to Hz
+	628.3185307 Hz*rad
+6000 rpm * 1 min
+	6000 tr
+10 rad/s * 2 s
+	20 rad
+100 N*m * 2 rad
+	200 J*rad
