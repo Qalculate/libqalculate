@@ -13,7 +13,8 @@ noinst_PROGRAMS = @QALCULATE_DEFS2DOC@ @QALCULATE_TEST@ @QALCULATE_UNITTEST@
 EXTRA_PROGRAMS = qalc defs2doc test unittest
 check_PROGRAMS = threadtest
 TESTS_ENVIRONMENT = QALCULATE_DEFINITIONS_DIR=$(abs_top_builddir)/data
-TESTS = unittest threadtest
+TESTS = unittest threadtest ratio-units.sh
+EXTRA_DIST = ratio-units.sh
 
 qalc_SOURCES = qalc.cc
 
