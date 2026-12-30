@@ -514,13 +514,17 @@ void convert_unchanged_quantity_with_unit(const MathStructure &mp, MathStructure
 			}
 		}
 	}
-	// A prefix on a logarithmic ratio may have moved into the coefficient
-	// (e.g. 1 centibel -> 0.01 bel). Keep the same conversion and warning
-	// as for the equivalent unprefixed quantity.
+	// A prefix or unary minus on a logarithmic ratio may have moved into
+	// the coefficient (e.g. -centibel -> -0.01 bel). Keep the same
+	// conversion and warning as for the equivalent numeric quantity.
 	if(!b) {
-		const MathStructure &input = mp.isMultiplication() && mp.size() == 2 && (mp[0].isNumber() || (mp[0].isNegate() && mp[0][0].isNumber())) ? mp[1] : mp;
+		const MathStructure &quantity = mp.isNegate() ? mp[0] : mp;
+		bool has_coefficient = quantity.isMultiplication() && quantity.size() == 2 &&
+			(quantity[0].isNumber() || (quantity[0].isNegate() && quantity[0][0].isNumber()));
+		const MathStructure &input = has_coefficient ? quantity[1] : quantity;
 		const MathStructure &output = mr.isMultiplication() && mr.size() == 2 && mr[0].isNumber() ? mr[1] : mr;
-		b = input.isUnit() && input.prefix() && output.isUnit() && input.unit() == output.unit() && input.unit()->baseUnit()->referenceName() == "Np";
+		b = input.isUnit() && (input.prefix() || mp.isNegate()) && output.isUnit() &&
+			input.unit() == output.unit() && input.unit()->baseUnit()->referenceName() == "Np";
 	}
 	if(b) {
 		Unit *u = NULL;

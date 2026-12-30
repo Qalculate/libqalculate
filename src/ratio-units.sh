@@ -18,6 +18,11 @@ check_ratio optimal 1centibel 1
 check_ratio optimal 100centibel 1
 check_ratio optimal kilobel 1
 check_ratio optimal -1centibel 1
+check_ratio optimal -centibel 1
+check_ratio optimal -bel 1
 check_ratio optimal 1kNp 0
+check_ratio optimal -kNp 0
 check_ratio optimal 1cm 0
+check_ratio optimal -cm 0
 check_ratio none 1centibel 0
+check_ratio none -centibel 0
