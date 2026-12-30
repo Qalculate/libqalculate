@@ -756,7 +756,7 @@ bool Calculator::loadLocalDefinitions() {
 					}
 
 static const char *definition_linguas[] = {"ca", "es", "fr", "nl", "pl", "ru", "sv", "uk", "zh_CN", "zh_TW"};
-size_t n_definition_linguas = 9;
+size_t n_definition_linguas = sizeof(definition_linguas) / sizeof(definition_linguas[0]);
 
 string set_definition_language(const string &s) {
 	if(s == "C" || s == "POSIX") return "en";
