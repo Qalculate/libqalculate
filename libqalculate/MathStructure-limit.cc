@@ -323,6 +323,15 @@ bool is_plus_minus_infinity(const MathStructure &mstruct) {
 	return mstruct.isInfinite(false) || (mstruct.isPower() && mstruct[0].isZero() && mstruct[1].representsNegative()) || (mstruct.isMultiplication() && mstruct.size() == 2 && mstruct[0].representsReal() && mstruct[1].isPower() && mstruct[1][0].isZero() && mstruct[1][1].representsNegative());
 }
 
+static int square_root_coefficient_sign(const MathStructure &m) {
+	if(m.isPower() && m[1].equals(nr_half)) return 1;
+	if(m.isMultiplication() && m.size() == 2 && m[0].isNumber() && m[1].isPower() && m[1][1].equals(nr_half)) {
+		if(m[0].number().isPositive()) return 1;
+		if(m[0].number().isNegative()) return -1;
+	}
+	return 0;
+}
+
 bool calculate_limit_sub(MathStructure &mstruct, const MathStructure &x_var, const MathStructure &nr_limit, const EvaluationOptions &eo, int approach_direction, Number *polydeg = NULL, int lhop_depth = 0, int depth = 0, bool keep_inf_x = false, bool reduce_addition = true) {
 	if(CALCULATOR->aborted()) return false;
 	if(mstruct == x_var) {
@@ -604,6 +613,25 @@ bool calculate_limit_sub(MathStructure &mstruct, const MathStructure &x_var, con
 				}
 			}
 			if(!b_possible_zero && !b_fail && lhop_depth < 5 && !mzero.isOne() && !minfp.isOne() && mzero.countTotalChildren(false) + minfp.countTotalChildren(false) < 250) {
+				// Rationalize a vanishing difference of square roots before
+				// differentiation. The conjugate tends to twice the common root.
+				if(!b_li && !b_inf && mzero.isAddition() && mzero.size() == 2) {
+					int sign = square_root_coefficient_sign(mzero[0]);
+					if(sign && sign == -square_root_coefficient_sign(mzero[1])) {
+						MathStructure root(mzero[sign > 0 ? 0 : 1]);
+						if(calculate_limit_sub(root, x_var, nr_limit, eo, approach_direction, NULL, lhop_depth, depth + 1) &&
+						   root.representsPositive() && !root.containsInfinity(true) && !root.contains(x_var, true)) {
+							MathStructure a(mzero[sign > 0 ? 0 : 1]), b(mzero[sign > 0 ? 1 : 0]);
+							a.calculateRaise(nr_two, eo);
+							b.calculateRaise(nr_two, eo);
+							a.calculateSubtract(b, eo);
+							mzero.set(a);
+							root.calculateInverse(eo);
+							root.calculateMultiply(nr_half, eo);
+							mleft.addChild(root);
+						}
+					}
+				}
 				//L'Hôpital's rule
 				MathStructure mden, mnum;
 				for(size_t i2 = 0; i2 < 2; i2++) {
