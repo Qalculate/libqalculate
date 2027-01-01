@@ -2476,6 +2476,35 @@ void Calculator::expressionItemDeleted(ExpressionItem *item) {
 		}
 	}
 }
+
+size_t accent_length(const string &str) {
+	size_t n = 0;
+	for(size_t i = 1; i < str.length(); i++) {
+		if((unsigned char) str[i - 1] == 0xC4) {
+			if((unsigned char) str[i] >= 0x80 && (unsigned char) str[i] <= 0x85) n++;
+			else if((unsigned char) str[i] >= 0x86 && (unsigned char) str[i] <= 0x8D) n++;
+			else if((unsigned char) str[i] >= 0x92 && (unsigned char) str[i] <= 0x9B) n++;
+			else if((unsigned char) str[i] >= 0x9C && (unsigned char) str[i] <= 0xA3) n++;
+		} else if((unsigned char) str[i - 1] == 0xC5) {
+			if((unsigned char) str[i] == 0x82) n++;
+			else if((unsigned char) str[i] >= 0x83 && (unsigned char) str[i] <= 0x8B) n++;
+			else if((unsigned char) str[i] >= 0x94 && (unsigned char) str[i] <= 0x99) n++;
+			else if((unsigned char) str[i] >= 0x9A && (unsigned char) str[i] <= 0xA1) n++;
+			else if((unsigned char) str[i] >= 0xB9 && (unsigned char) str[i] <= 0xBE) n++;
+		} else if((unsigned char) str[i - 1] == 0xC3) {
+			if((unsigned char) str[i] == 0xA7) n++;
+			else if((unsigned char) str[i] == 0xB1) n++;
+			else if((unsigned char) str[i] == 0x0F) n++;
+			else if((unsigned char) str[i] >= 0xA8 && (unsigned char) str[i] <= 0xAB) n++;
+			else if((unsigned char) str[i] >= 0xA0 && (unsigned char) str[i] <= 0xA3) n++;
+			else if((unsigned char) str[i] >= 0xB9 && (unsigned char) str[i] <= 0xBA) n++;
+			else if((unsigned char) str[i] >= 0xB2 && (unsigned char) str[i] <= 0xB3) n++;
+			else if((unsigned char) str[i] >= 0xAC && (unsigned char) str[i] <= 0xAD) n++;
+		}
+	}
+	return n;
+}
+
 void Calculator::nameChanged(ExpressionItem *item, bool new_item) {
 	if(!item->isActive() || item->countNames() == 0) return;
 	if(item->type() == TYPE_UNIT && ((Unit*) item)->subtype() == SUBTYPE_COMPOSITE_UNIT) {
@@ -2488,81 +2517,87 @@ void Calculator::nameChanged(ExpressionItem *item, bool new_item) {
 	else if(item->type() == TYPE_UNIT) itype = 2;
 	for(size_t i2 = 1; i2 <= item->countNames(); i2++) {
 		l2 = item->getName(i2).name.length();
-		size_t i_us = 0;
+		size_t i_us = 0, i_acc = 0;
 		while(true) {
-			if(l2 > UFV_LENGTHS) {
-				size_t i = 0, l = 0;
-				for(vector<void*>::iterator it = ufvl.begin(); ; ++it) {
-					if(it != ufvl.end()) {
-						if(ufvl_t[i] == 'f' || ufvl_t[i] == 'u' || ufvl_t[i] == 'v') l = ((ExpressionItem*) (*it))->getName(ufvl_i[i]).name.length();
-						else if(ufvl_t[i] == 'p' || ufvl_t[i] == 'P') l = ((Prefix*) (*it))->getName(ufvl_i[i]).name.length();
-						l -= priv->ufvl_us[i];
-					}
-					if(it == ufvl.end()) {
-						ufvl.push_back((void*) item);
-						switch(item->type()) {
-							case TYPE_VARIABLE: {ufvl_t.push_back('v'); break;}
-							case TYPE_FUNCTION: {ufvl_t.push_back('f'); break;}
-							case TYPE_UNIT: {ufvl_t.push_back('u'); break;}
+			while(true) {
+				if(l2 > UFV_LENGTHS) {
+					size_t i = 0, l = 0;
+					for(vector<void*>::iterator it = ufvl.begin(); ; ++it) {
+						if(it != ufvl.end()) {
+							if(ufvl_t[i] == 'f' || ufvl_t[i] == 'u' || ufvl_t[i] == 'v') l = ((ExpressionItem*) (*it))->getName(ufvl_i[i]).name.length();
+							else if(ufvl_t[i] == 'p' || ufvl_t[i] == 'P') l = ((Prefix*) (*it))->getName(ufvl_i[i]).name.length();
+							l -= priv->ufvl_us[i];
 						}
-						priv->ufvl_us.push_back(i_us);
-						ufvl_i.push_back(i2);
-						break;
-					} else {
-						if(l < l2 || (i_us == 0 && priv->ufvl_us[i] > 0) || ((i_us == 0 || priv->ufvl_us[i] > 0) && (
-						(item->type() == TYPE_VARIABLE && l == l2 && ufvl_t[i] == 'v')
-						|| (item->type() == TYPE_FUNCTION && l == l2 && (ufvl_t[i] != 'p' && ufvl_t[i] != 'P'))
-						|| (item->type() == TYPE_UNIT && l == l2 && (ufvl_t[i] != 'p' && ufvl_t[i] != 'P' && ufvl_t[i] != 'f'))
-						))) {
-							ufvl.insert(it, (void*) item);
+						if(it == ufvl.end()) {
+							ufvl.push_back((void*) item);
 							switch(item->type()) {
-								case TYPE_VARIABLE: {ufvl_t.insert(ufvl_t.begin() + i, 'v'); break;}
-								case TYPE_FUNCTION: {ufvl_t.insert(ufvl_t.begin() + i, 'f'); break;}
-								case TYPE_UNIT: {ufvl_t.insert(ufvl_t.begin() + i, 'u'); break;}
+								case TYPE_VARIABLE: {ufvl_t.push_back('v'); break;}
+								case TYPE_FUNCTION: {ufvl_t.push_back('f'); break;}
+								case TYPE_UNIT: {ufvl_t.push_back('u'); break;}
 							}
-							priv->ufvl_us.insert(priv->ufvl_us.begin() + i, i_us);
-							ufvl_i.insert(ufvl_i.begin() + i, i2);
+							priv->ufvl_us.push_back(i_us);
+							ufvl_i.push_back(i2);
 							break;
+						} else {
+							if(l < l2 || (i_us == 0 && priv->ufvl_us[i] > 0) || ((i_us == 0 || priv->ufvl_us[i] > 0) && (
+							(item->type() == TYPE_VARIABLE && l == l2 && ufvl_t[i] == 'v')
+							|| (item->type() == TYPE_FUNCTION && l == l2 && (ufvl_t[i] != 'p' && ufvl_t[i] != 'P'))
+							|| (item->type() == TYPE_UNIT && l == l2 && (ufvl_t[i] != 'p' && ufvl_t[i] != 'P' && ufvl_t[i] != 'f'))
+							))) {
+								ufvl.insert(it, (void*) item);
+								switch(item->type()) {
+									case TYPE_VARIABLE: {ufvl_t.insert(ufvl_t.begin() + i, 'v'); break;}
+									case TYPE_FUNCTION: {ufvl_t.insert(ufvl_t.begin() + i, 'f'); break;}
+									case TYPE_UNIT: {ufvl_t.insert(ufvl_t.begin() + i, 'u'); break;}
+								}
+								priv->ufvl_us.insert(priv->ufvl_us.begin() + i, i_us);
+								ufvl_i.insert(ufvl_i.begin() + i, i2);
+								break;
+							}
 						}
-					}
-					i++;
-				}
-			} else if(l2 > 0) {
-				l2--;
-				if(i_us == 0) {
-					size_t i = 0;
-					for(vector<size_t>::reverse_iterator it = priv->ufv_us[itype][l2].rbegin(); ; ++it) {
 						i++;
-						if(it == priv->ufv_us[itype][l2].rend()) {
-							ufv[itype][l2].insert(ufv[itype][l2].begin(), (void*) item);
-							ufv_i[itype][l2].insert(ufv_i[itype][l2].begin(), i2);
-							priv->ufv_us[itype][l2].insert(priv->ufv_us[itype][l2].begin(), 0);
-							break;
-						}
-						if((*it) == 0) {
-							if(it == priv->ufv_us[itype][l2].rbegin()) {
-								ufv[itype][l2].push_back((void*) item);
-								ufv_i[itype][l2].push_back(i2);
-								priv->ufv_us[itype][l2].push_back(0);
-							} else {
-								ufv[itype][l2].insert(ufv[itype][l2].end() - i, (void*) item);
-								ufv_i[itype][l2].insert(ufv_i[itype][l2].end() - i, i2);
-								priv->ufv_us[itype][l2].insert(priv->ufv_us[itype][l2].end() - i, 0);
-							}
-							break;
-						}
 					}
-				} else {
-					ufv[itype][l2].push_back((void*) item);
-					ufv_i[itype][l2].push_back(i2);
-					priv->ufv_us[itype][l2].push_back(i_us);
+				} else if(l2 > 0) {
+					l2--;
+					if(i_us == 0) {
+						size_t i = 0;
+						for(vector<size_t>::reverse_iterator it = priv->ufv_us[itype][l2].rbegin(); ; ++it) {
+							i++;
+							if(it == priv->ufv_us[itype][l2].rend()) {
+								ufv[itype][l2].insert(ufv[itype][l2].begin(), (void*) item);
+								ufv_i[itype][l2].insert(ufv_i[itype][l2].begin(), i2);
+								priv->ufv_us[itype][l2].insert(priv->ufv_us[itype][l2].begin(), 0);
+								break;
+							}
+							if((*it) == 0) {
+								if(it == priv->ufv_us[itype][l2].rbegin()) {
+									ufv[itype][l2].push_back((void*) item);
+									ufv_i[itype][l2].push_back(i2);
+									priv->ufv_us[itype][l2].push_back(0);
+								} else {
+									ufv[itype][l2].insert(ufv[itype][l2].end() - i, (void*) item);
+									ufv_i[itype][l2].insert(ufv_i[itype][l2].end() - i, i2);
+									priv->ufv_us[itype][l2].insert(priv->ufv_us[itype][l2].end() - i, 0);
+								}
+								break;
+							}
+						}
+					} else {
+						ufv[itype][l2].push_back((void*) item);
+						ufv_i[itype][l2].push_back(i2);
+						priv->ufv_us[itype][l2].push_back(i_us);
+					}
+					l2++;
 				}
-				l2++;
+				if(i_us > 0 || l2 < 3) break;
+				i_us = item->getName(i2).underscoreRemovalAllowed();
+				if(i_us == 0) break;
+				l2 -= i_us;
 			}
-			if(i_us > 0 || l2 < 3) break;
-			i_us = item->getName(i2).underscoreRemovalAllowed();
-			if(i_us == 0) break;
-			l2 -= i_us;
+			if(i_acc > 0 || l2 < 3 || item->getName(i2).case_sensitive) break;
+			i_acc = accent_length(item->getName(i2).name);
+			if(i_acc == 0) break;
+			l2 = item->getName(i2).name.length() - i_acc;
 		}
 	}
 }

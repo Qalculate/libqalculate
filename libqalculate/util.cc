@@ -883,12 +883,36 @@ char *utf8_strdown(const char *str, int l) {
 	int32_t length = ucasemap_utf8ToLower(ucm, buffer, outlength, str, inlength, &err);
 	if(U_SUCCESS(err)) {
 		//basic accent removal
-		if(strcmp(buffer, "á") == 0 || strcmp(buffer, "à") == 0) {buffer[0] = 'a'; buffer[1] = '\0';}
-		else if(strcmp(buffer, "é") == 0 || strcmp(buffer, "è") == 0) {buffer[0] = 'e'; buffer[1] = '\0';}
-		else if(strcmp(buffer, "í") == 0 || strcmp(buffer, "ì") == 0) {buffer[0] = 'i'; buffer[1] = '\0';}
-		else if(strcmp(buffer, "ú") == 0 || strcmp(buffer, "ù") == 0) {buffer[0] = 'u'; buffer[1] = '\0';}
-		else if(strcmp(buffer, "ó") == 0 || strcmp(buffer, "ò") == 0 || strcmp(buffer, "õ") == 0) {buffer[0] = 'o'; buffer[1] = '\0';}
-		else if(strcmp(buffer, "ñ") == 0) {buffer[0] = 'n'; buffer[1] = '\0';}
+		for(size_t i = 1; i < strlen(buffer); i++) {
+			bool b = false;
+			if((unsigned char) buffer[i - 1] == 0xC4) {
+				if((unsigned char) buffer[i] >= 0x80 && (unsigned char) buffer[i] <= 0x85) {buffer[i - 1] = 'a'; b = true;}
+				else if((unsigned char) buffer[i] >= 0x86 && (unsigned char) buffer[i] <= 0x8D) {buffer[i - 1] = 'c'; b = true;}
+				else if((unsigned char) buffer[i] >= 0x92 && (unsigned char) buffer[i] <= 0x9B) {buffer[i - 1] = 'e'; b = true;}
+				else if((unsigned char) buffer[i] >= 0x9C && (unsigned char) buffer[i] <= 0xA3) {buffer[i - 1] = 'g'; b = true;}
+			} else if((unsigned char) buffer[i - 1] == 0xC5) {
+				if((unsigned char) buffer[i] == 0x82) {buffer[i - 1] = 'l'; b = true;}
+				else if((unsigned char) buffer[i] >= 0x83 && (unsigned char) buffer[i] <= 0x8B) {buffer[i - 1] = 'n'; b = true;}
+				else if((unsigned char) buffer[i] >= 0x94 && (unsigned char) buffer[i] <= 0x99) {buffer[i - 1] = 'r'; b = true;}
+				else if((unsigned char) buffer[i] >= 0x9A && (unsigned char) buffer[i] <= 0xA1) {buffer[i - 1] = 's'; b = true;}
+				else if((unsigned char) buffer[i] >= 0xB9 && (unsigned char) buffer[i] <= 0xBE) {buffer[i - 1] = 'z'; b = true;}
+			} else if((unsigned char) buffer[i - 1] == 0xC3) {
+				if((unsigned char) buffer[i] == 0xA7) {buffer[i - 1] = 'c'; b = true;}
+				else if((unsigned char) buffer[i] == 0xB1) {buffer[i - 1] = 'n'; b = true;}
+				else if((unsigned char) buffer[i] == 0x0F) {buffer[i - 1] = 's'; buffer[i] = 's';}
+				else if((unsigned char) buffer[i] >= 0xA8 && (unsigned char) buffer[i] <= 0xAB) {buffer[i - 1] = 'e'; b = true;}
+				else if((unsigned char) buffer[i] >= 0xA0 && (unsigned char) buffer[i] <= 0xA3) {buffer[i - 1] = 'a'; b = true;}
+				else if((unsigned char) buffer[i] >= 0xB9 && (unsigned char) buffer[i] <= 0xBA) {buffer[i - 1] = 'u'; b = true;}
+				else if((unsigned char) buffer[i] >= 0xB2 && (unsigned char) buffer[i] <= 0xB3) {buffer[i - 1] = 'o'; b = true;}
+				else if((unsigned char) buffer[i] >= 0xAC && (unsigned char) buffer[i] <= 0xAD) {buffer[i - 1] = 'i'; b = true;}
+			}
+			if(b) {
+				for(size_t i2 = i + 1; i2 < strlen(buffer); i2++) {
+					buffer[i2 - 1] = buffer[i2];
+				}
+				buffer[strlen(buffer) - 1] = '\0';
+			}
+		}
 		return buffer;
 	} else if(err == U_BUFFER_OVERFLOW_ERROR) {
 		outlength = length + 4;
