@@ -5213,7 +5213,7 @@ Allowed frequencies are 1 - annual, 2 - semi-annual or 4 - quarterly. Basis is t
       <description>Returns the number of coupons to be paid between the settlement and the maturity.
 
 Basis is the type of day counting you want to use: 0: US 30/360 (default), 1: real days, 2: real days/360, 3: real days/365 or 4: European 30/360.</description>
-      <expression>trunc(yearfrac(\x,\y,\A{0},1)*\z)</expression>
+      <expression>ceil(yearfrac(\x,\y,0,1)*\z)+\A{0}*0</expression>
       <argument type="date" index="1">
         <title>Settlement date</title>
       </argument>
