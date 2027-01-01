@@ -34,6 +34,17 @@ bool contains_x_root(const MathStructure &mstruct, const MathStructure &x_var) {
 	return false;
 }
 
+// At positive infinity, log(b^((ln x)^p)) / log(x^a) tends to zero
+// for constant b > 1, 0 < p < 1 and a > 0.
+static bool slower_than_power(const MathStructure &m, const MathStructure &power, const MathStructure &x_var) {
+	if(power != x_var && !(power.isPower() && power[0] == x_var && power[1].isNumber() && !power[1].isInfinite(false) && power[1].number().isPositive())) return false;
+	if(!m.isPower() || !m[1].isPower()) return false;
+	if(!(m[0].isVariable() && m[0].variable()->id() == VARIABLE_ID_E) && !(m[0].isNumber() && !m[0].isInfinite(false) && m[0].number().isGreaterThan(1))) return false;
+	const MathStructure &p = m[1][1];
+	return p.isNumber() && p.number().isPositive() && p.number().isLessThan(1) &&
+	       m[1][0].isFunction() && m[1][0].function()->id() == FUNCTION_ID_LOG && m[1][0][0] == x_var;
+}
+
 int limit_inf_cmp(const MathStructure &mstruct, const MathStructure &mcmp, const MathStructure &x_var) {
 	if(mstruct.equals(mcmp)) return 0;
 	bool b_multi1 = false, b_multi2 = false;
@@ -504,6 +515,10 @@ bool calculate_limit_sub(MathStructure &mstruct, const MathStructure &x_var, con
 				calculate_limit_sub(mden, x_var, nr_limit, eo, approach_direction, NULL, lhop_depth, depth + 1, true);
 				if(mnum.contains(x_var, true) && mden.contains(x_var, true)) {
 					int cmp = limit_inf_cmp(mnum, mden, x_var);
+					if(cmp == -2 && nr_limit.isNumber() && nr_limit.number().isPlusInfinity()) {
+						if(slower_than_power(mnum, mden, x_var)) cmp = -1;
+						else if(slower_than_power(mden, mnum, x_var)) cmp = 1;
+					}
 					if(cmp == 0) {
 						mstruct.set(mnum);
 						EvaluationOptions eo2 = eo;
