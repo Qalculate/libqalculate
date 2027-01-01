@@ -4025,7 +4025,7 @@ string MathStructure::print(const PrintOptions &po, bool format, int colorize, i
 						print_str += "</small></sub>";
 					}
 				}
-				if(!exp.empty() && !EXP_MODE_10 && po.base == 10) {
+				if(!exp.empty() && !EXP_MODE_10 && po.exp_display != EXP_BIG_NUMBER_VARIABLE && po.base == 10) {
 					if(colorize) print_str += "</span>";
 					if(po.exp_display == EXP_UPPERCASE_E) print_str += "<small>E</small>";
 					else print_str += "e";
@@ -4036,6 +4036,23 @@ string MathStructure::print(const PrintOptions &po, bool format, int colorize, i
 					}
 					print_str += exp;
 				} else if(!exp.empty()) {
+					if(po.exp_display == EXP_BIG_NUMBER_VARIABLE && !exp.empty() && !exp_minus && po.base == BASE_DECIMAL) {
+						Variable *v1000 = CALCULATOR->getActiveVariable("thousand");
+						if(v1000) {
+							for(size_t i = 0; i < CALCULATOR->variables.size(); i++) {
+								if(CALCULATOR->variables[i]->category() == v1000->category() && CALCULATOR->variables[i]->isKnown() && ((KnownVariable*) CALCULATOR->variables[i])->expression() == string("1E") + exp) {
+									MathStructure m(*this);
+									m.number().divide(Number(((KnownVariable*) CALCULATOR->variables[i])->expression()));
+									m.multiply(CALCULATOR->variables[i]);
+									m[1].setPlural(!m[0].number().isOne() && (print_str.length() - i_number != 1 || print_str[i_number] != '1'));
+									PrintOptions po2 = po;
+									po2.min_exp = 0;
+									po2.exp_display = EXP_POWER_OF_10;
+									return m.print(po2, format, colorize, tagtype, ips);
+								}
+							}
+						}
+					}
 					gsub(" ", "&nbsp;", exp);
 					if(print_str.length() - i_number == 1 && print_str[i_number] == '1') {
 						print_str.erase(i_number, 1);
@@ -4085,7 +4102,7 @@ string MathStructure::print(const PrintOptions &po, bool format, int colorize, i
 					}
 				}
 			} else {
-				if(po.exp_display == EXP_POWER_OF_10) {
+				if(po.exp_display == EXP_POWER_OF_10 || po.exp_display == EXP_BIG_NUMBER_VARIABLE) {
 					PrintOptions po2 = po;
 					string exp;
 					bool exp_minus = false;
@@ -4094,6 +4111,23 @@ string MathStructure::print(const PrintOptions &po, bool format, int colorize, i
 					print_str += o_number.print(po2, ips_n);
 					i_number_end = print_str.length();
 					if(!exp.empty()) {
+						if(po.exp_display == EXP_BIG_NUMBER_VARIABLE && !exp_minus && po.base == BASE_DECIMAL) {
+							Variable *v1000 = CALCULATOR->getActiveVariable("thousand");
+							if(v1000) {
+								for(size_t i = 0; i < CALCULATOR->variables.size(); i++) {
+									if(CALCULATOR->variables[i]->category() == v1000->category() && CALCULATOR->variables[i]->isKnown() && ((KnownVariable*) CALCULATOR->variables[i])->expression() == string("1E") + exp) {
+										MathStructure m(*this);
+										m.number().divide(Number(((KnownVariable*) CALCULATOR->variables[i])->expression()));
+										m.multiply(CALCULATOR->variables[i]);
+										m[1].setPlural(!m[0].number().isOne() && (print_str.length() - i_number != 1 || print_str[i_number] != '1'));
+										PrintOptions po2 = po;
+										po2.min_exp = 0;
+										po2.exp_display = EXP_POWER_OF_10;
+										return m.print(po2, format, colorize, tagtype, ips);
+									}
+								}
+							}
+						}
 						if(print_str.length() - i_number == 1 && print_str[i_number] == '1') {
 							print_str.erase(i_number, 1);
 						} else {
@@ -4959,7 +4993,7 @@ string MathStructure::print(const PrintOptions &po, bool format, int colorize, i
 				print_str += get_latex_name(o_variable, po);
 				break;
 			}
-			const ExpressionName *ename = &o_variable->preferredDisplayName(po.abbreviate_names, po.use_unicode_signs, false, po.use_reference_names, po.can_display_unicode_string_function, po.can_display_unicode_string_arg);
+			const ExpressionName *ename = &o_variable->preferredDisplayName(po.abbreviate_names, po.use_unicode_signs, b_plural, po.use_reference_names, po.can_display_unicode_string_function, po.can_display_unicode_string_arg);
 			bool b_nous = false;
 			if(b_nous) {
 				size_t i = print_str.rfind("<sub>");

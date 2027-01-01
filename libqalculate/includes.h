@@ -428,7 +428,8 @@ typedef enum {
 	EXP_DEFAULT,
 	EXP_UPPERCASE_E,
 	EXP_LOWERCASE_E,
-	EXP_POWER_OF_10
+	EXP_POWER_OF_10,
+	EXP_BIG_NUMBER_VARIABLE
 } ExpDisplay;
 
 typedef enum {

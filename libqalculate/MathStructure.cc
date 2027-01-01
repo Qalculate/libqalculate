@@ -677,7 +677,7 @@ bool MathStructure::isPlural() const {
 	return b_plural;
 }
 void MathStructure::setPlural(bool is_plural) {
-	if(isUnit()) b_plural = is_plural;
+	if(isUnit() || isVariable()) b_plural = is_plural;
 }
 void MathStructure::setFunction(MathFunction *f) {
 	if(f) f->ref();

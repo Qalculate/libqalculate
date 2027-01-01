@@ -449,7 +449,8 @@ void update_message_print_options() {
 	message_printoptions.base = 10;
 	if(printops.min_exp < -10 || printops.min_exp > 10) message_printoptions.min_exp = 10;
 	else if(printops.min_exp == EXP_NONE) message_printoptions.min_exp = EXP_PRECISION;
-	message_printoptions.exp_display = printops.exp_display;
+	if(printops.exp_display == EXP_BIG_NUMBER_VARIABLE) message_printoptions.exp_display = EXP_UPPERCASE_E;
+	else message_printoptions.exp_display = printops.exp_display;
 	if(PRECISION > 10) {
 		message_printoptions.use_max_decimals = true;
 		message_printoptions.max_decimals = 10;
@@ -2192,11 +2193,14 @@ void set_option(string str) {
 		else if(!display && EQUALS_IGNORECASE_AND_LOCAL(svalue, "pure", _("pure"))) v = EXP_PURE;
 		else if(!display && (empty_value || svalue == "sci" || EQUALS_IGNORECASE_AND_LOCAL(svalue, "scientific", _("scientific")))) v = EXP_SCIENTIFIC;
 		else if(!display && (svalue == "eng" || EQUALS_IGNORECASE_AND_LOCAL(svalue, "engineering", _("engineering")))) v = EXP_BASE_3;
-		else if(svalue == "E" || (display && empty_value && printops.exp_display == EXP_POWER_OF_10)) {v = EXP_UPPERCASE_E; display = true;}
+		else if(svalue == "E" || (display && empty_value && (printops.exp_display == EXP_POWER_OF_10 || printops.exp_display == EXP_BIG_NUMBER_VARIABLE))) {v = EXP_UPPERCASE_E; display = true;}
 		else if(svalue == "e") {v = EXP_LOWERCASE_E; display = true;}
 		//scientific notation
 		else if((display && svalue == "10") || (display && empty_value && printops.exp_display != EXP_POWER_OF_10) || svalue == "pow" || svalue == "pow10" || EQUALS_IGNORECASE_AND_LOCAL(svalue, "power", _("power")) || EQUALS_IGNORECASE_AND_LOCAL(svalue, "power of 10", _("power of 10"))) {
 			v = EXP_POWER_OF_10;
+			display = true;
+		} else if(EQUALS_IGNORECASE_AND_LOCAL(svalue, "text", _("text"))) {
+			v = EXP_BIG_NUMBER_VARIABLE;
 			display = true;
 		} else if(svalue.find_first_not_of(SPACES NUMBERS MINUS) == string::npos) {
 			v = s2i(svalue);
@@ -2204,10 +2208,11 @@ void set_option(string str) {
 		} else {
 			valid = false;
 		}
-		if(display && valid && (v >= EXP_UPPERCASE_E && v <= EXP_POWER_OF_10)) {
+		if(display && valid && (v >= EXP_UPPERCASE_E && v <= EXP_BIG_NUMBER_VARIABLE)) {
 			printops.exp_display = (ExpDisplay) v;
 			result_display_updated();
 		} else if(!display && valid) {
+			if(printops.exp_display == EXP_BIG_NUMBER_VARIABLE) printops.exp_display = EXP_UPPERCASE_E;
 			printops.min_exp = v;
 			result_format_updated();
 		} else {
@@ -2689,7 +2694,7 @@ bool show_set_help(string set_option = "") {
 		CHECK_IF_SCREEN_FILLED_PUTS(str.c_str());
 		SET_OPTION_FOUND
 	}
-	STR_AND_TABS_2("exp display", "edisp", _("Determines how scientific notation are displayed (e.g. 3E6, 3e6, or 3 * 10^6)."), printops.exp_display - 1, "E", "e", "10");
+	STR_AND_TABS_3("exp display", "edisp", _("Determines how scientific notation are displayed (e.g. 3E6, 3e6, or 3 * 10^6)."), printops.exp_display - 1, "E", "e", "10", _("text"));
 	int nff = printops.number_fraction_format;
 	Variable *var = NULL;
 	if(dual_fraction < 0) nff = -1;
@@ -6485,6 +6490,7 @@ int main(int argc, char *argv[]) {
 			CHECK_IF_SCREEN_FILLED_PUTS(str.c_str())
 			PRINT_AND_COLON_TABS(_("exp display"), "edisp");
 			switch(printops.exp_display) {
+				case EXP_BIG_NUMBER_VARIABLE: {str += _("text");}
 				case EXP_POWER_OF_10: {str += "10";}
 				case EXP_LOWERCASE_E: {str += "e";}
 				default: {str += "E";}
@@ -6736,6 +6742,11 @@ int main(int argc, char *argv[]) {
 			puts("");
 		//qalc command
 		} else if(EQUALS_IGNORECASE_AND_LOCAL(str, "help", _("help")) || str == "?") {
+#define FPUTS_COMMAND(x, o) FPUTS_UNICODE(_(x), o); if(strcmp(x, _(x)) != 0) {FPUTS_UNICODE(" (" x ")", o)}
+#define PUTS_COMMAND(x) FPUTS_COMMAND(x, stdout) puts("");
+#define FPUTS_COMMAND2(x, y, o) FPUTS_UNICODE(_(x), o); fputs("/", o); FPUTS_UNICODE(y, o); if(strcmp(x, _(x)) != 0) {FPUTS_UNICODE(" (" x ")", o)}
+#define PUTS_COMMAND2(x, y) FPUTS_COMMAND2(x, y, stdout) puts("");
+#define FPUTS_COMMAND3(x, y, z, o) FPUTS_UNICODE(_(x), o); fputs("/", o); FPUTS_UNICODE(y, o); fputs("/", o); FPUTS_UNICODE(z, o); if(strcmp(x, _(x)) != 0) {FPUTS_UNICODE(" (" x ")", o)}
 			INIT_SCREEN_CHECK
 			CHECK_IF_SCREEN_FILLED_PUTS("");
 			CHECK_IF_SCREEN_FILLED_PUTS(_("Enter a mathematical expression or a command and press enter."));
@@ -6743,48 +6754,46 @@ int main(int argc, char *argv[]) {
 			CHECK_IF_SCREEN_FILLED_PUTS("");
 			CHECK_IF_SCREEN_FILLED_PUTS(_("Available commands are:"));
 			CHECK_IF_SCREEN_FILLED_PUTS("");
-			PUTS_UNICODE(_("approximate")); CHECK_IF_SCREEN_FILLED
-			FPUTS_UNICODE(_("assume"), stdout); fputs(" ", stdout); PUTS_UNICODE(_("ASSUMPTIONS")); CHECK_IF_SCREEN_FILLED
-			FPUTS_UNICODE(_("base"), stdout); fputs(" ", stdout); PUTS_UNICODE(_("BASE")); CHECK_IF_SCREEN_FILLED
-			PUTS_UNICODE(_("clear")); CHECK_IF_SCREEN_FILLED
+			PUTS_COMMAND("approximate"); CHECK_IF_SCREEN_FILLED
+			FPUTS_COMMAND("assume", stdout); fputs(" ", stdout); PUTS_UNICODE(_("ASSUMPTIONS")); CHECK_IF_SCREEN_FILLED
+			FPUTS_COMMAND("base", stdout); fputs(" ", stdout); PUTS_UNICODE(_("BASE")); CHECK_IF_SCREEN_FILLED
+			PUTS_COMMAND("clear"); CHECK_IF_SCREEN_FILLED
 #ifdef HAVE_LIBREADLINE
-			PUTS_UNICODE(_("clear history")); CHECK_IF_SCREEN_FILLED
+			PUTS_COMMAND("clear history"); CHECK_IF_SCREEN_FILLED
 #endif
-			FPUTS_UNICODE(_("delete"), stdout); fputs(" ", stdout); PUTS_UNICODE(_("NAME")); CHECK_IF_SCREEN_FILLED
-			PUTS_UNICODE(_("exact")); CHECK_IF_SCREEN_FILLED
-			PUTS_UNICODE(_("expand")); CHECK_IF_SCREEN_FILLED
-			if(canfetch) {
-				FPUTS_UNICODE(_("exrates"), stdout);
-			}
-			puts(""); CHECK_IF_SCREEN_FILLED
-			PUTS_UNICODE(_("factor")); CHECK_IF_SCREEN_FILLED
-			FPUTS_UNICODE(_("find"), stdout); fputs("/", stdout); FPUTS_UNICODE(_("list"), stdout); fputs(" [", stdout); FPUTS_UNICODE(_("NAME"), stdout); puts("]"); CHECK_IF_SCREEN_FILLED;
-			FPUTS_UNICODE(_("function"), stdout); fputs(" ", stdout); FPUTS_UNICODE(_("NAME"), stdout); fputs(" ", stdout); PUTS_UNICODE(_("EXPRESSION")); CHECK_IF_SCREEN_FILLED
-			FPUTS_UNICODE(_("help"), stdout); fputs(" [", stdout); FPUTS_UNICODE(_("COMMAND"), stdout); puts("]"); CHECK_IF_SCREEN_FILLED
+			FPUTS_COMMAND("delete", stdout); fputs(" ", stdout); PUTS_UNICODE(_("NAME")); CHECK_IF_SCREEN_FILLED
+			PUTS_COMMAND("exact"); CHECK_IF_SCREEN_FILLED
+			PUTS_COMMAND("expand"); CHECK_IF_SCREEN_FILLED
+			if(canfetch) {PUTS_COMMAND("exrates"); CHECK_IF_SCREEN_FILLED}
+			PUTS_COMMAND("factor"); CHECK_IF_SCREEN_FILLED
+			FPUTS_COMMAND2("find", "list", stdout); fputs(" [", stdout); FPUTS_UNICODE(_("NAME"), stdout); puts("]"); CHECK_IF_SCREEN_FILLED;
+			FPUTS_COMMAND("function", stdout); fputs(" ", stdout); FPUTS_UNICODE(_("NAME"), stdout); fputs(" ", stdout); PUTS_UNICODE(_("EXPRESSION")); CHECK_IF_SCREEN_FILLED
+			FPUTS_COMMAND("help", stdout); fputs(" [", stdout); FPUTS_UNICODE(_("COMMAND"), stdout); puts("]"); CHECK_IF_SCREEN_FILLED
 #ifdef HAVE_LIBREADLINE
-			PUTS_UNICODE(_("history")); CHECK_IF_SCREEN_FILLED
+			PUTS_COMMAND("history"); CHECK_IF_SCREEN_FILLED
 #endif
-			FPUTS_UNICODE(_("info"), stdout); fputs(" ", stdout); PUTS_UNICODE(_("NAME")); CHECK_IF_SCREEN_FILLED
-			FPUTS_UNICODE(_("keep"), stdout); fputs(" ", stdout); PUTS_UNICODE(_("NAME")); CHECK_IF_SCREEN_FILLED
+			FPUTS_COMMAND("info", stdout); fputs(" ", stdout); PUTS_UNICODE(_("NAME")); CHECK_IF_SCREEN_FILLED
+			FPUTS_COMMAND("keep", stdout); fputs(" ", stdout); PUTS_UNICODE(_("NAME")); CHECK_IF_SCREEN_FILLED
 			PUTS_UNICODE(_("MC/MS/M+/M- (memory operations)")); CHECK_IF_SCREEN_FILLED
-			PUTS_UNICODE(_("mode")); CHECK_IF_SCREEN_FILLED
-			PUTS_UNICODE(_("partial fraction")); CHECK_IF_SCREEN_FILLED
-			FPUTS_UNICODE(_("save"), stdout); fputs("/", stdout); FPUTS_UNICODE(_("store"), stdout); fputs(" ", stdout); FPUTS_UNICODE(_("NAME"), stdout); fputs(" [", stdout); FPUTS_UNICODE(_("CATEGORY"), stdout); fputs("] [", stdout); FPUTS_UNICODE(_("TITLE"), stdout); puts("]"); CHECK_IF_SCREEN_FILLED
-			PUTS_UNICODE(_("save definitions")); CHECK_IF_SCREEN_FILLED
-			PUTS_UNICODE(_("save mode")); CHECK_IF_SCREEN_FILLED
-			FPUTS_UNICODE(_("set"), stdout); fputs(" ", stdout); FPUTS_UNICODE(_("OPTION"), stdout); fputs(" ", stdout); PUTS_UNICODE(_("VALUE")); CHECK_IF_SCREEN_FILLED
-			FPUTS_UNICODE(_("to"), stdout); fputs("/", stdout); FPUTS_UNICODE(_("convert"), stdout); fputs("/->", stdout); fputs(" ", stdout); PUTS_UNICODE(_("UNIT or \"TO\" COMMAND")); CHECK_IF_SCREEN_FILLED
-			FPUTS_UNICODE(_("variable"), stdout); fputs(" ", stdout); FPUTS_UNICODE(_("NAME"), stdout); fputs(" ", stdout); FPUTS_UNICODE(_("EXPRESSION"), stdout); CHECK_IF_SCREEN_FILLED_PUTS("");
-			FPUTS_UNICODE(_("quit"), stdout); fputs("/", stdout); PUTS_UNICODE(_("exit")); CHECK_IF_SCREEN_FILLED_PUTS("");
+			PUTS_COMMAND("mode"); CHECK_IF_SCREEN_FILLED
+			PUTS_COMMAND("partial fraction"); CHECK_IF_SCREEN_FILLED
+			FPUTS_COMMAND2("save", "store", stdout); fputs(" ", stdout); FPUTS_UNICODE(_("NAME"), stdout); fputs(" [", stdout); FPUTS_UNICODE(_("CATEGORY"), stdout); fputs("] [", stdout); FPUTS_UNICODE(_("TITLE"), stdout); puts("]"); CHECK_IF_SCREEN_FILLED
+			PUTS_COMMAND("save definitions"); CHECK_IF_SCREEN_FILLED
+			PUTS_COMMAND("save mode"); CHECK_IF_SCREEN_FILLED
+			FPUTS_COMMAND("set", stdout); fputs(" ", stdout); FPUTS_UNICODE(_("OPTION"), stdout); fputs(" ", stdout); PUTS_UNICODE(_("VALUE")); CHECK_IF_SCREEN_FILLED
+			FPUTS_COMMAND3("to", "convert", "->", stdout); fputs(" ", stdout); PUTS_UNICODE(_("UNIT or \"TO\" COMMAND")); CHECK_IF_SCREEN_FILLED
+			FPUTS_COMMAND("variable", stdout); fputs(" ", stdout); FPUTS_UNICODE(_("NAME"), stdout); fputs(" ", stdout); FPUTS_UNICODE(_("EXPRESSION"), stdout); CHECK_IF_SCREEN_FILLED_PUTS("");
+			FPUTS_COMMAND2("quit", "exit", stdout); CHECK_IF_SCREEN_FILLED_PUTS("");
+			CHECK_IF_SCREEN_FILLED_PUTS("");
 			PUTS_UNICODE(_("Commands for RPN mode:")); CHECK_IF_SCREEN_FILLED
-			FPUTS_UNICODE(_("rpn"), stdout); fputs(" ", stdout); PUTS_UNICODE(_("STATE")); CHECK_IF_SCREEN_FILLED
-			PUTS_UNICODE(_("stack")); CHECK_IF_SCREEN_FILLED
-			PUTS_UNICODE(_("clear stack")); CHECK_IF_SCREEN_FILLED
-			FPUTS_UNICODE(_("copy"), stdout); fputs(" [", stdout); FPUTS_UNICODE(_("INDEX"), stdout); puts("]"); CHECK_IF_SCREEN_FILLED
-			FPUTS_UNICODE(_("move"), stdout); fputs(" ", stdout); FPUTS_UNICODE(_("INDEX 1"), stdout); fputs(" [", stdout); FPUTS_UNICODE(_("INDEX 2"), stdout); puts("]"); CHECK_IF_SCREEN_FILLED
-			FPUTS_UNICODE(_("pop"), stdout); fputs(" [", stdout); FPUTS_UNICODE(_("INDEX"), stdout); puts("]"); CHECK_IF_SCREEN_FILLED
-			FPUTS_UNICODE(_("rotate"), stdout); fputs(" [", stdout); FPUTS_UNICODE(_("DIRECTION"), stdout); puts("]"); CHECK_IF_SCREEN_FILLED
-			FPUTS_UNICODE(_("swap"), stdout); fputs(" [", stdout); FPUTS_UNICODE(_("INDEX 1"), stdout); fputs("] [", stdout); FPUTS_UNICODE(_("INDEX 2"), stdout); puts("]"); CHECK_IF_SCREEN_FILLED
+			FPUTS_COMMAND("rpn", stdout); fputs(" ", stdout); PUTS_UNICODE(_("STATE")); CHECK_IF_SCREEN_FILLED
+			PUTS_COMMAND("stack"); CHECK_IF_SCREEN_FILLED
+			PUTS_COMMAND("clear stack"); CHECK_IF_SCREEN_FILLED
+			FPUTS_COMMAND("copy", stdout); fputs(" [", stdout); FPUTS_UNICODE(_("INDEX"), stdout); puts("]"); CHECK_IF_SCREEN_FILLED
+			FPUTS_COMMAND("move", stdout); fputs(" ", stdout); FPUTS_UNICODE(_("INDEX 1"), stdout); fputs(" [", stdout); FPUTS_UNICODE(_("INDEX 2"), stdout); puts("]"); CHECK_IF_SCREEN_FILLED
+			FPUTS_COMMAND("pop", stdout); fputs(" [", stdout); FPUTS_UNICODE(_("INDEX"), stdout); puts("]"); CHECK_IF_SCREEN_FILLED
+			FPUTS_COMMAND("rotate", stdout); fputs(" [", stdout); FPUTS_UNICODE(_("DIRECTION"), stdout); puts("]"); CHECK_IF_SCREEN_FILLED
+			FPUTS_COMMAND("swap", stdout); fputs(" [", stdout); FPUTS_UNICODE(_("INDEX 1"), stdout); fputs("] [", stdout); FPUTS_UNICODE(_("INDEX 2"), stdout); puts("]"); CHECK_IF_SCREEN_FILLED
 			CHECK_IF_SCREEN_FILLED_PUTS("");
 			CHECK_IF_SCREEN_FILLED_PUTS(_("Type help COMMAND for more information (example: help save)."));
 			CHECK_IF_SCREEN_FILLED_PUTS(_("Type info NAME for information about a function, variable, unit, or prefix (example: info sin)."));
@@ -7363,6 +7372,11 @@ void view_thread_func(MathStructure *mresult, MathStructure *mparse, bool *is_ap
 	po = printops;
 
 	po.allow_non_usable = DO_FORMAT;
+	if(po.exp_display == EXP_BIG_NUMBER_VARIABLE) {
+		if(po.min_exp <= 2) po.min_exp = -3;
+		if(po.min_exp % 3 != 0) po.min_exp += (3 - po.min_exp % 3);
+		if(po.min_exp > 0) po.min_exp = -po.min_exp;
+	}
 
 	print_dual(*mresult, original_expression, mparse ? *mparse : *parsed_mstruct, mstruct_exact, result_text, alt_results, po, evalops, dual_fraction < 0 ? AUTOMATIC_FRACTION_AUTO : (dual_fraction > 0 ? AUTOMATIC_FRACTION_DUAL : AUTOMATIC_FRACTION_OFF), dual_approximation < 0 ? AUTOMATIC_APPROXIMATION_AUTO : (dual_approximation > 0 ? AUTOMATIC_APPROXIMATION_DUAL : AUTOMATIC_APPROXIMATION_OFF), complex_angle_form, &exact_comparison, mparse != NULL, DO_FORMAT || output_format != TAG_TYPE_TERMINAL, DO_COLOR, output_format, -1, had_to_expression);
 
@@ -10535,7 +10549,7 @@ void load_preferences() {
 				} else if(svar == "duodecimal_symbols") {
 					printops.duodecimal_symbols = v;
 				} else if(svar == "exp_display") {
-					if(v >= EXP_UPPERCASE_E && v <= EXP_POWER_OF_10) printops.exp_display = (ExpDisplay) v;
+					if(v >= EXP_UPPERCASE_E && v <= EXP_BIG_NUMBER_VARIABLE) printops.exp_display = (ExpDisplay) v;
 				} else if(svar == "lower_case_e") {
 					if(v) printops.exp_display = EXP_LOWERCASE_E;
 				} else if(svar == "imaginary_j") {
