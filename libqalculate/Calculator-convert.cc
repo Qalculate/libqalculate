@@ -1962,25 +1962,28 @@ MathStructure Calculator::convertToOptimalUnit(const MathStructure &mstruct, con
 					old_minus = true;
 				}
 				MathStructure mstruct_new(mstruct);
+				CALCULATOR->beginTemporaryStopMessages();
 				bool eru_bak = b_exchange_rates_used;
 				if(u->baseUnit()->subtype() == SUBTYPE_COMPOSITE_UNIT) {
 					mstruct_new.convertToBaseUnits(true, NULL, true, eo2, true);
 					if(mstruct_new.equals(mstruct, true, true)) {
 						b_exchange_rates_used = eru_bak;
+						CALCULATOR->endTemporaryStopMessages();
 						return mstruct;
 					} else {
 						mstruct_new.eval(eo2);
 					}
 					mstruct_new = convertToOptimalUnit(mstruct_new, eo, convert_to_si_units);
-					if(mstruct_new.equals(mstruct, true, true)) {b_exchange_rates_used = eru_bak; return mstruct;}
+					if(mstruct_new.equals(mstruct, true, true)) {b_exchange_rates_used = eru_bak; CALCULATOR->endTemporaryStopMessages(); return mstruct;}
 				} else {
 					Unit *u_new = NULL;
 					if(mstruct_new.isUnit()) {
 						u_new = getOptimalUnit(u, false, eo.local_currency_conversion);
-						if(u_new == u) {b_exchange_rates_used = eru_bak; return mstruct;}
+						if(u_new == u) {b_exchange_rates_used = eru_bak; CALCULATOR->endTemporaryStopMessages(); return mstruct;}
 						if(eo.approximation == APPROXIMATION_EXACT && u->hasApproximateRelationTo(u_new, true)) {
 							if(!u_new->isRegistered()) delete u_new;
 							b_exchange_rates_used = eru_bak;
+							CALCULATOR->endTemporaryStopMessages();
 							return mstruct;
 						}
 					} else {
@@ -1990,12 +1993,14 @@ MathStructure Calculator::convertToOptimalUnit(const MathStructure &mstruct, con
 						if(u_new == cu) {
 							delete cu;
 							b_exchange_rates_used = eru_bak;
+							CALCULATOR->endTemporaryStopMessages();
 							return mstruct;
 						}
 						if(eo.approximation == APPROXIMATION_EXACT && cu->hasApproximateRelationTo(u_new, true)) {
 							if(!u_new->isRegistered()) delete u_new;
 							delete cu;
 							b_exchange_rates_used = eru_bak;
+							CALCULATOR->endTemporaryStopMessages();
 							return mstruct;
 						}
 						delete cu;
@@ -2050,8 +2055,10 @@ MathStructure Calculator::convertToOptimalUnit(const MathStructure &mstruct, con
 				}
 				if(new_points == 0 || (new_points > old_points && (!convert_to_si_units || is_si_units || !new_is_si_units)) || (new_points == old_points && (new_minus || !old_minus) && (!is_currency || !eo.local_currency_conversion) && (!convert_to_si_units || !new_is_si_units))) {
 					b_exchange_rates_used = eru_bak;
+					CALCULATOR->endTemporaryStopMessages();
 					return mstruct;
 				}
+				CALCULATOR->endTemporaryStopMessages(true);
 				return mstruct_new;
 			}
 		}
@@ -2153,6 +2160,7 @@ MathStructure Calculator::convertToOptimalUnit(const MathStructure &mstruct, con
 			}
 			MathStructure mstruct_new(mstruct_old);
 			int eru_bak = b_exchange_rates_used;
+			CALCULATOR->beginTemporaryStopMessages();
 			if(!is_currency || old_points != 1) mstruct_new.convertToBaseUnits(true, NULL, true, eo2, true);
 			if(!mstruct_new.equals(mstruct, true, true)) {
 				mstruct_new.eval(eo2);
@@ -2167,6 +2175,7 @@ MathStructure Calculator::convertToOptimalUnit(const MathStructure &mstruct, con
 					if(aborted()) {
 						delete cu;
 						b_exchange_rates_used = eru_bak;
+						CALCULATOR->endTemporaryStopMessages();
 						return mstruct_old;
 					}
 					if(mstruct_new.getChild(i)->isUnit()) {
@@ -2192,12 +2201,14 @@ MathStructure Calculator::convertToOptimalUnit(const MathStructure &mstruct, con
 				delete cu;
 				if((!b || !is_converted) && (!convert_to_si_units || is_si_units)) {
 					b_exchange_rates_used = eru_bak;
+					CALCULATOR->endTemporaryStopMessages();
 					CONVERT_MULTISUB(mstruct_old)
 					return mstruct_old;
 				}
 			}
 			if(((eo.approximation == APPROXIMATION_EXACT && !mstruct_old.isApproximate()) && (mstruct_new.isApproximate() || (mstruct_old.containsInterval(true, true, false, 0, true) <= 0 && mstruct_new.containsInterval(true, true, false, 0, true) > 0))) || mstruct_new.equals(mstruct_old, true, true)) {
 				b_exchange_rates_used = eru_bak;
+				CALCULATOR->endTemporaryStopMessages();
 				CONVERT_MULTISUB(mstruct_old)
 				return mstruct_old;
 			}
@@ -2209,6 +2220,7 @@ MathStructure Calculator::convertToOptimalUnit(const MathStructure &mstruct, con
 				for(size_t i = 1; i <= mstruct_new.countChildren(); i++) {
 					if(aborted()) {
 						b_exchange_rates_used = eru_bak;
+						CALCULATOR->endTemporaryStopMessages();
 						return mstruct_old;
 					}
 					if(mstruct_new.getChild(i)->isUnit()) {
@@ -2250,9 +2262,11 @@ MathStructure Calculator::convertToOptimalUnit(const MathStructure &mstruct, con
 			}
 			if(new_points == 0 || (new_points > old_points && (!convert_to_si_units || is_si_units || !new_is_si_units)) || (new_points == old_points && (new_minus || !old_minus) && (!new_is_currency || !eo.local_currency_conversion) && (!convert_to_si_units || !new_is_si_units))) {
 				b_exchange_rates_used = eru_bak;
+				CALCULATOR->endTemporaryStopMessages();
 				CONVERT_MULTISUB(mstruct_old)
 				return mstruct_old;
 			}
+			CALCULATOR->endTemporaryStopMessages(true);
 			CONVERT_MULTISUB_N(mstruct_new)
 			return mstruct_new;
 		}
