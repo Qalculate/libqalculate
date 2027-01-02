@@ -3621,6 +3621,60 @@ void replace_control_characters(string &str) {
 	}
 }
 
+// Helper functions for removal of left over radians from the result, when no angle unit was used in the expression (e.g. "6000 rpm × 100 N·m" = "62.83 kW" instead of "62.83 kW·rad")
+
+// Returns true if m contains an angle unit or a unit relative to an angle unit (e.g. rpm)
+bool contains_angle_related_unit(const MathStructure &m) {
+	if(m.isUnit()) return m.unit() == CALCULATOR->getRadUnit() || m.unit()->containsRelativeTo(CALCULATOR->getRadUnit());
+	for(size_t i = 0; i < m.size(); i++) {
+		if(contains_angle_related_unit(m[i])) return true;
+	}
+	return false;
+}
+bool is_leftover_rad_factor(const MathStructure &m) {
+	return (m.isUnit() && m.unit() == CALCULATOR->getRadUnit()) || (m.isPower() && m[0].isUnit() && m[0].unit() == CALCULATOR->getRadUnit());
+}
+// Checks the units of the result (ignoring function arguments); time units are not included in has_other
+void check_leftover_rad_units(const MathStructure &m, bool &has_rad, bool &has_other_angle, bool &has_other) {
+	if(m.isUnit()) {
+		Unit *u = m.unit();
+		if(u == CALCULATOR->getRadUnit()) has_rad = true;
+		else if(u->containsRelativeTo(CALCULATOR->getRadUnit())) has_other_angle = true;
+		else if(u->baseUnit()->referenceName() != "s") has_other = true;
+		return;
+	}
+	if(m.isFunction()) return;
+	for(size_t i = 0; i < m.size(); i++) {
+		check_leftover_rad_units(m[i], has_rad, has_other_angle, has_other);
+	}
+}
+// Removes radians (ignoring function arguments)
+bool remove_leftover_rad_unit(MathStructure &m) {
+	if(m.isFunction()) return false;
+	if(is_leftover_rad_factor(m)) {
+		m.set(1, 1, 0, true);
+		return true;
+	}
+	bool b = false;
+	if(m.isMultiplication()) {
+		for(size_t i = m.size(); i > 0; i--) {
+			if(is_leftover_rad_factor(m[i - 1])) {
+				m.delChild(i);
+				b = true;
+			} else if(remove_leftover_rad_unit(m[i - 1])) {
+				b = true;
+			}
+		}
+		if(m.size() == 1) m.setToChild(1, true);
+		else if(m.size() == 0) m.set(1, 1, 0, true);
+		return b;
+	}
+	for(size_t i = 0; i < m.size(); i++) {
+		if(remove_leftover_rad_unit(m[i])) b = true;
+	}
+	return b;
+}
+
 MathStructure Calculator::calculate(string str, const EvaluationOptions &eo, MathStructure *parsed_struct, MathStructure *to_struct, bool make_to_division) {
 
 	if(eo.parse_options.base != BASE_UNICODE && (eo.parse_options.base != BASE_CUSTOM || priv->custom_input_base_i <= 62)) replace_control_characters(str);
@@ -3927,6 +3981,9 @@ MathStructure Calculator::calculate(string str, const EvaluationOptions &eo, Mat
 	// perform expression parsing
 	parse(&mstruct, str, eo.parse_options);
 
+	// left over radians are only removed from the result if the expression does not contain an angle unit (units relative to an angle unit, e.g. rpm, are not included)
+	bool angle_in_input = contains_angle_unit(mstruct, eo.parse_options) > 0;
+
 	if(parsed_struct) {
 		// set parsed_struct to parsed expression with preserved formatting
 		beginTemporaryStopMessages();
@@ -4022,11 +4079,15 @@ MathStructure Calculator::calculate(string str, const EvaluationOptions &eo, Mat
 
 	current_stage = MESSAGE_STAGE_UNSET;
 
+	// set to true if the unit expression of a conversion contains an angle unit or a unit relative to an angle unit
+	bool angle_in_target = false;
+
 	if(!aborted()) {
 		// do unit conversion
 		bool b_units = mstruct.containsType(STRUCT_UNIT, true);
 		if(u) {
 			// convert to unit provided in to_struct
+			angle_in_target = u == getRadUnit() || u->containsRelativeTo(getRadUnit());
 			if(to_struct) to_struct->set(u);
 			if(b_units) {
 				current_stage = MESSAGE_STAGE_CONVERSION;
@@ -4037,6 +4098,7 @@ MathStructure Calculator::calculate(string str, const EvaluationOptions &eo, Mat
 			// conversion using "to" expression
 			if(provided_to) {
 				mstruct.set(convert(mstruct, str2, eo, to_struct, false, parsed_struct));
+				angle_in_target = contains_angle_related_unit(*to_struct);
 			} else {
 				if(parsed_struct && !b_units && str.length() > 2) {
 					size_t i = str.rfind(":");
@@ -4058,9 +4120,14 @@ MathStructure Calculator::calculate(string str, const EvaluationOptions &eo, Mat
 						MathStructure mto;
 						mto.setUndefined();
 						mstruct.set(convert(mstruct, str2, eo, &mto, true, parsed_struct));
+						if(contains_angle_related_unit(mto)) angle_in_target = true;
 						if(!mto.isUndefined()) to_struct->multiply(mto, true);
 					} else {
-						mstruct.set(convert(mstruct, str2, eo, to_struct, true, parsed_struct));
+						// use local structure, if to_struct is NULL, to check the unit expression for angle units
+						MathStructure mto;
+						mto.setUndefined();
+						mstruct.set(convert(mstruct, str2, eo, to_struct ? to_struct : &mto, true, parsed_struct));
+						if(contains_angle_related_unit(to_struct ? *to_struct : mto)) angle_in_target = true;
 					}
 					if(str2b.empty()) break;
 					str2 = str2b;
@@ -4087,6 +4154,13 @@ MathStructure Calculator::calculate(string str, const EvaluationOptions &eo, Mat
 			}
 			if(eo.mixed_units_conversion != MIXED_UNITS_CONVERSION_NONE) mstruct.set(convertToMixedUnits(mstruct, eo));
 		}
+	}
+
+	// remove radians, left over from a unit relative to an angle unit (e.g. rpm), from the result (e.g. "6000 rpm × 100 N·m" = "62.83 kW" instead of "62.83 kW·rad"), if no angle unit was used in the expression or in the unit expression of a conversion; the result is left unchanged if it is a pure angle, contains other angle units, if only time units would be left (e.g. Hz·rad or rad/s, since rad/s and Hz are not equivalent), or if it contains a comparison (which has already been evaluated with the radians)
+	if(!aborted() && !angle_in_input && !angle_in_target && mstruct.containsType(STRUCT_COMPARISON) <= 0) {
+		bool has_rad = false, has_other_angle = false, has_other = false;
+		check_leftover_rad_units(mstruct, has_rad, has_other_angle, has_other);
+		if(has_rad && has_other && !has_other_angle) remove_leftover_rad_unit(mstruct);
 	}
 
 	// clean up all new messages (removes "wide interval" warning if final value does not contains any wide interval)
