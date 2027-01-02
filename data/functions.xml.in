@@ -2435,7 +2435,7 @@ Note that you must use units for weight (ex. 59kg) and length (ex. 174cm).</desc
       <function>
         <title>Trimmed Mean</title>
         <names>r:trimmean</names>
-        <expression>mean(limits(sort(\x),round(dimension(\x)/100*\y)+1,round(dimension(\x)/100*(100-\y))))</expression>
+        <expression>mean(limits(sort(\x),round(dimension(\x)/100*\y)+1,dimension(\x)-round(dimension(\x)/100*\y)))</expression>
         <argument type="vector" index="1">
           <title>Data</title>
         </argument>
