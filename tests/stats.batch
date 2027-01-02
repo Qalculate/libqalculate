@@ -35,6 +35,8 @@ rms(libqalculate_tests_vector)
 	24.22585458
 trimmean(libqalculate_tests_vector, 10)
 	6.788959652
+trimmean([1; 2; 3; 4; 100]; 10)
+	3
 winsormean(libqalculate_tests_vector, 10)
 	6.774860902
 weighmean(libqalculate_tests_vector, genvector(2;1;100))
